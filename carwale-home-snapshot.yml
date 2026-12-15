@@ -1,0 +1,1251 @@
+- generic [ref=e2] [box=0,0,1265,5754]:
+  - banner [ref=e4] [box=0,0,1265,56]:
+    - generic [ref=e5] [box=0,0,1265,56]:
+      - link [ref=e8] [cursor=pointer] [box=24,16,136,25]:
+        - /url: ""
+        - img "CarWale" [ref=e9] [box=24,16,136,22]
+      - navigation [ref=e10] [box=272,0,456,56]:
+        - list [ref=e11] [box=272,0,404,56]:
+          - listitem [ref=e12] [box=272,0,77,56]:
+            - generic [ref=e13] [cursor=pointer] [box=272,2,77,54]: NEW CARS
+          - listitem [ref=e14] [box=409,0,80,56]:
+            - generic [ref=e15] [cursor=pointer] [box=409,2,80,54]: USED CARS
+          - listitem [ref=e16] [box=549,0,126,56]:
+            - generic [ref=e17] [cursor=pointer] [box=549,2,126,54]: REVIEWS & NEWS
+      - generic [ref=e18] [box=752,6,489,45]:
+        - generic "Search" [ref=e19] [cursor=pointer] [box=752,6,293,45]:
+          - textbox "Input field" [ref=e24] [box=752,6,293,45]:
+            - /placeholder: Search
+        - button "Theme" [ref=e27] [cursor=pointer] [box=1069,15,24,27]
+        - generic "Location" [ref=e29] [cursor=pointer] [box=1117,15,24,27]
+        - generic [ref=e37] [cursor=pointer] [box=1217,15,24,27]
+  - main [ref=e39] [box=0,60,1265,5314]:
+    - generic [ref=e40] [box=0,60,1265,5314]:
+      - generic [ref=e50] [box=179,526,906,204]:
+        - generic [ref=e51] [box=219,550,826,27]:
+          - heading "Find Your Right Car" [level=1] [ref=e52] [box=219,550,708,27]
+          - generic [ref=e53] [box=927,550,106,27]: Select City
+        - generic [ref=e57] [box=219,597,826,109]:
+          - generic [ref=e61] [box=219,597,826,52]:
+            - generic [box=355,615,223,19]:
+              - generic [box=355,615,162,19]: Type to select car name
+              - text: Type model name, e.g, Used Alto
+            - switch "New New Used" [checked] [ref=e64] [box=223,602,120,42]:
+              - generic [ref=e65] [cursor=pointer] [box=227,606,55,34]: New
+              - generic [ref=e66] [cursor=pointer] [box=227,606,55,34]: New
+              - generic [ref=e67] [cursor=pointer] [box=282,606,58,34]: Used
+            - textbox "Input field" [ref=e68] [box=219,597,826,52]
+            - group "Type to select car name Type model name, e.g, Used Alto" [box=219,592,826,57]
+          - generic [ref=e71] [box=219,649,826,57]:
+            - button "Budget" [ref=e72] [cursor=pointer] [box=231,669,101,37]
+            - button "Body Type" [ref=e76] [cursor=pointer] [box=340,669,122,37]
+            - button "Fuel Type" [ref=e80] [cursor=pointer] [box=470,669,116,37]
+            - button "Transmission" [ref=e84] [cursor=pointer] [box=594,669,139,37]
+            - button "All Filters" [ref=e88] [cursor=pointer] [box=740,669,116,37]
+          - generic [box=219,706,826,0]:
+            - generic [ref=e92] [box=219,706,111,28]: Buy Used Cars in
+            - list [ref=e96] [box=342,714,450,64]:
+              - listitem [ref=e97] [box=354,730,92,32]:
+                - generic [ref=e98] [cursor=pointer] [box=354,730,88,32]: Mumbai
+              - listitem [ref=e101] [box=450,730,107,32]:
+                - generic [ref=e102] [cursor=pointer] [box=454,730,99,32]: Bangalore
+              - listitem [ref=e105] [box=562,730,80,32]:
+                - generic [ref=e106] [cursor=pointer] [box=566,730,72,32]: Delhi
+              - listitem [ref=e109] [box=646,730,79,32]:
+                - generic [ref=e110] [cursor=pointer] [box=650,730,71,32]: Pune
+              - listitem [ref=e113] [box=728,730,121,32]:
+                - generic [ref=e114] [cursor=pointer] [box=732,730,117,32]: Navi Mumbai
+            - generic [ref=e117] [box=816,730,214,2]:
+              - generic [box=816,730,214,0]:
+                - link "Sell Car" [ref=e118] [cursor=pointer] [box=816,735,50,18]:
+                  - /url: used/sell-car/?originId=8
+                - text: "|"
+                - link "Check Car Valuation" [ref=e119] [cursor=pointer] [box=896,735,134,18]:
+                  - /url: used/carvaluation/
+      - generic [ref=e120] [box=179,758,906,270]:
+        - generic [ref=e121] [box=179,758,906,124]:
+          - generic [ref=e122] [box=195,774,874,19]: Trending Cars
+          - generic [ref=e126] [box=195,793,874,89]:
+            - generic [ref=e129] [box=197,807,172,61]:
+              - img "Volkswagen Taigun" [ref=e131] [box=197,807,110,61]
+              - link "Taigun" [ref=e132] [cursor=pointer] [box=307,823,62,29]:
+                - /url: volkswagen-cars/taigun/
+              - generic [ref=e134] [box=356,809,11,11]: Ad
+            - generic [ref=e137] [box=384,806,225,61]:
+              - img "Volkswagen Virtus Facelift" [ref=e139] [box=384,806,110,61]
+              - link "Virtus Facelift" [ref=e140] [cursor=pointer] [box=494,822,115,29]:
+                - /url: volkswagen-cars/virtus-facelift/
+            - generic [ref=e144] [box=622,806,228,61]:
+              - img "Mahindra XEV 9e Stiluxe" [ref=e146] [box=622,806,110,61]
+              - link "XEV 9e Stiluxe" [ref=e147] [cursor=pointer] [box=732,822,118,29]:
+                - /url: mahindra-cars/xev-9e/
+            - generic [ref=e151] [box=863,806,234,61]:
+              - img "Toyota Innova Hycross" [ref=e153] [box=863,806,110,61]
+              - link "Innova Hycross" [ref=e154] [cursor=pointer] [box=973,822,124,29]:
+                - /url: toyota-cars/innova-hycross/
+            - generic [ref=e158] [box=1110,806,182,61]:
+              - img "JSW Combat" [ref=e160] [box=1110,806,110,61]
+              - link "Combat" [ref=e161] [cursor=pointer] [box=1220,822,72,29]:
+                - /url: jsw-cars/combat/
+            - generic [ref=e165] [box=1305,806,167,61]:
+              - img "Honda Alpha" [ref=e167] [box=1305,806,110,61]
+              - link "Alpha" [ref=e168] [cursor=pointer] [box=1415,822,57,29]:
+                - /url: honda-cars/alpha/
+            - generic [ref=e172] [box=1485,806,163,61]:
+              - img "Tata Aeris" [ref=e174] [box=1485,806,110,61]
+              - link "Aeris" [ref=e175] [cursor=pointer] [box=1595,822,53,29]:
+                - /url: tata-cars/aeris/
+            - generic [ref=e179] [box=1662,806,168,61]:
+              - img "Renault Triber" [ref=e181] [box=1662,806,110,61]
+              - link "Triber" [ref=e182] [cursor=pointer] [box=1772,822,58,29]:
+                - /url: renault-cars/triber/
+            - generic [ref=e186] [box=1843,806,175,61]:
+              - img "Maruti Suzuki Baleno" [ref=e188] [box=1843,806,110,61]
+              - link "Baleno" [ref=e189] [cursor=pointer] [box=1953,822,65,29]:
+                - /url: maruti-suzuki-cars/baleno/
+            - generic [ref=e193] [box=2031,806,188,61]:
+              - img "Maruti Suzuki Alto K10" [ref=e195] [box=2031,806,110,61]
+              - link "Alto K10" [ref=e196] [cursor=pointer] [box=2141,822,78,29]:
+                - /url: maruti-suzuki-cars/alto-k10/
+            - link "Car Icon Explore New Cars" [ref=e199] [cursor=pointer] [box=2232,805,170,65]:
+              - /url: new-cars/
+              - generic [ref=e200] [box=2233,812,169,52]:
+                - img "Car Icon" [ref=e202] [box=2241,829,32,18]
+                - generic [ref=e203] [box=2273,830,83,17]: Explore New
+                - generic [ref=e204] [box=2356,830,38,17]: Cars
+        - generic [ref=e207] [box=179,882,906,142]:
+          - generic [ref=e208] [box=195,886,874,19]: Trending News
+          - generic [ref=e212] [box=195,906,874,119]:
+            - 'link "Volkswagen Virtus Facelift: Live Launch Updates 17 minutes ago" [ref=e214] [cursor=pointer] [box=195,918,208,95]':
+              - /url: news/live/volkswagen-virtus-facelift-live-launch-updates/
+              - generic [ref=e215] [box=208,926,183,58]: "Volkswagen Virtus Facelift: Live Launch Updates"
+              - time [ref=e216] [box=208,988,183,15]: 17 minutes ago
+            - link "JSW MG Motor to Raise Prices By up to 5 per cent 1 hour ago" [ref=e218] [cursor=pointer] [box=415,918,208,95]:
+              - /url: news/jsw-mg-motor-to-raise-prices-by-up-to-5-per-cent/
+              - generic [ref=e219] [box=428,926,183,39]: JSW MG Motor to Raise Prices By up to 5 per cent
+              - time [ref=e220] [box=428,969,183,15]: 1 hour ago
+            - link "Hyundai To Open New R&D Centre in India 13 hours ago" [ref=e222] [cursor=pointer] [box=635,918,208,95]:
+              - /url: news/hyundai-to-open-new-rd-centre-in-india/
+              - generic [ref=e223] [box=648,926,183,39]: Hyundai To Open New R&D Centre in India
+              - time [ref=e224] [box=648,969,183,15]: 13 hours ago
+            - link [ref=e226] [cursor=pointer] [box=855,918,208,95]:
+              - /url: news/
+              - img "View All News" [ref=e229] [box=881,949,32,32]
+              - generic [ref=e230] [box=921,955,117,19]: View All News
+      - generic [ref=e232] [box=128,1040,1008,2409]:
+        - generic [ref=e234] [box=136,1040,992,801]:
+          - heading "Popular Cars By Budget" [level=2] [ref=e236] [box=136,1060,992,27]
+          - generic [ref=e237] [box=136,1107,992,734]:
+            - generic [ref=e238] [box=136,1107,992,326]:
+              - generic [ref=e239] [box=136,1107,992,26]: Cars Under 10 Lakh
+              - generic [ref=e241] [box=136,1147,992,286]:
+                - list [ref=e244] [box=136,1147,992,36]:
+                  - listitem [ref=e245] [box=136,1147,148,32]:
+                    - generic [ref=e246] [cursor=pointer] [box=136,1147,144,32]: Sub Compact SUV
+                  - listitem [ref=e248] [box=289,1147,111,32]:
+                    - generic [ref=e249] [cursor=pointer] [box=293,1147,103,32]: Hatchback
+                  - listitem [ref=e251] [box=403,1147,134,32]:
+                    - generic [ref=e252] [cursor=pointer] [box=407,1147,130,32]: Sedan & Others
+                - generic [ref=e257] [box=136,1183,992,250]:
+                  - generic [ref=e260] [box=130,1191,251,234]:
+                    - generic [ref=e266] [box=136,1191,239,234]:
+                      - generic "Tata Punch" [ref=e267] [box=137,1192,238,134]:
+                        - img "Tata Punch" [ref=e269] [box=137,1192,238,134]
+                      - generic [ref=e270] [box=137,1325,238,99]:
+                        - link "Tata Punch" [ref=e271] [cursor=pointer] [box=137,1325,110,38]:
+                          - /url: tata-cars/punch/
+                        - generic [ref=e273] [box=137,1363,168,19]: Rs. 5.80 - 10.84 Lakh
+                        - link "View Price Breakup" [ref=e275] [cursor=pointer] [box=137,1395,153,18]:
+                          - /url: tata-cars/punch/price-in-mumbai/
+                    - generic [ref=e281] [box=387,1191,239,234]:
+                      - generic "Tata Nexon" [ref=e282] [box=388,1192,238,134]:
+                        - img "Tata Nexon" [ref=e284] [box=388,1192,238,134]
+                      - generic [ref=e285] [box=388,1325,238,99]:
+                        - link "Tata Nexon" [ref=e286] [cursor=pointer] [box=388,1325,112,38]:
+                          - /url: tata-cars/nexon/
+                        - generic [ref=e288] [box=388,1363,168,19]: Rs. 7.45 - 14.57 Lakh
+                        - link "View Price Breakup" [ref=e290] [cursor=pointer] [box=388,1395,153,18]:
+                          - /url: tata-cars/nexon/price-in-mumbai/
+                    - generic [ref=e296] [box=638,1191,239,234]:
+                      - generic "Maruti Suzuki Brezza" [ref=e297] [box=639,1192,238,134]:
+                        - img "Maruti Suzuki Brezza" [ref=e299] [box=639,1192,238,134]
+                      - generic [ref=e300] [box=639,1325,238,99]:
+                        - link "Maruti Brezza" [ref=e301] [cursor=pointer] [box=639,1325,136,38]:
+                          - /url: maruti-suzuki-cars/brezza/
+                        - generic [ref=e303] [box=639,1363,168,19]: Rs. 7.55 - 13.76 Lakh
+                        - link "View Price Breakup" [ref=e305] [cursor=pointer] [box=639,1395,153,18]:
+                          - /url: maruti-suzuki-cars/brezza/price-in-mumbai/
+                    - generic [ref=e311] [box=889,1191,239,234]:
+                      - generic "Maruti Suzuki Fronx" [ref=e312] [box=890,1192,238,134]:
+                        - img "Maruti Suzuki Fronx" [ref=e314] [box=890,1192,238,134]
+                      - generic [ref=e315] [box=890,1325,238,99]:
+                        - link "Maruti Fronx" [ref=e316] [cursor=pointer] [box=890,1325,128,38]:
+                          - /url: maruti-suzuki-cars/fronx/
+                        - generic [ref=e318] [box=890,1363,168,19]: Rs. 6.95 - 12.08 Lakh
+                        - link "View Price Breakup" [ref=e320] [cursor=pointer] [box=890,1395,153,18]:
+                          - /url: maruti-suzuki-cars/fronx/price-in-mumbai/
+                    - generic [ref=e326] [box=1140,1191,239,234]:
+                      - generic "Mahindra XUV 3XO" [ref=e327] [box=1141,1192,238,134]:
+                        - img "Mahindra XUV 3XO" [ref=e329] [box=1141,1192,238,134]
+                      - generic [ref=e330] [box=1141,1325,238,99]:
+                        - link "Mahindra XUV 3XO" [ref=e331] [cursor=pointer] [box=1141,1325,180,38]:
+                          - /url: mahindra-cars/xuv-3xo/
+                        - generic [ref=e333] [box=1141,1363,168,19]: Rs. 7.79 - 15.04 Lakh
+                        - link "View Price Breakup" [ref=e335] [cursor=pointer] [box=1141,1395,153,18]:
+                          - /url: mahindra-cars/xuv-3xo/price-in-mumbai/
+                    - generic [ref=e341] [box=1391,1191,239,234]:
+                      - generic "Hyundai Venue" [ref=e342] [box=1392,1192,238,134]:
+                        - img "Hyundai Venue" [ref=e344] [box=1392,1192,238,134]
+                      - generic [ref=e345] [box=1392,1325,238,99]:
+                        - link "Hyundai Venue" [ref=e346] [cursor=pointer] [box=1392,1325,144,38]:
+                          - /url: hyundai-cars/venue/
+                        - generic [ref=e348] [box=1392,1363,168,19]: Rs. 8.00 - 15.90 Lakh
+                        - link "View Price Breakup" [ref=e350] [cursor=pointer] [box=1392,1395,153,18]:
+                          - /url: hyundai-cars/venue/price-in-mumbai/
+                    - generic [ref=e356] [box=1642,1191,239,234]:
+                      - generic "Kia Sonet" [ref=e357] [box=1643,1192,238,134]:
+                        - img "Kia Sonet" [ref=e359] [box=1643,1192,238,134]
+                      - generic [ref=e360] [box=1643,1325,238,99]:
+                        - link "Kia Sonet" [ref=e361] [cursor=pointer] [box=1643,1325,99,38]:
+                          - /url: kia-cars/sonet/
+                        - generic [ref=e363] [box=1643,1363,168,19]: Rs. 7.45 - 14.47 Lakh
+                        - link "View Price Breakup" [ref=e365] [cursor=pointer] [box=1643,1395,153,18]:
+                          - /url: kia-cars/sonet/price-in-mumbai/
+                    - generic [ref=e371] [box=1893,1191,239,234]:
+                      - generic "Skoda Kylaq" [ref=e372] [box=1894,1192,238,134]:
+                        - img "Skoda Kylaq" [ref=e374] [box=1894,1192,238,134]
+                      - generic [ref=e375] [box=1894,1325,238,99]:
+                        - link "Skoda Kylaq" [ref=e376] [cursor=pointer] [box=1894,1325,120,38]:
+                          - /url: skoda-cars/kylaq/
+                        - generic [ref=e378] [box=1894,1363,168,19]: Rs. 7.59 - 13.09 Lakh
+                        - link "View Price Breakup" [ref=e380] [cursor=pointer] [box=1894,1395,153,18]:
+                          - /url: skoda-cars/kylaq/price-in-mumbai/
+                    - generic [ref=e386] [box=2144,1191,239,234]:
+                      - generic "Hyundai Exter" [ref=e387] [box=2145,1192,238,134]:
+                        - img "Hyundai Exter" [ref=e389] [box=2145,1192,238,134]
+                      - generic [ref=e390] [box=2145,1325,238,99]:
+                        - link "Hyundai Exter" [ref=e391] [cursor=pointer] [box=2145,1325,137,38]:
+                          - /url: hyundai-cars/exter/
+                        - generic [ref=e393] [box=2145,1363,159,19]: Rs. 5.81 - 9.68 Lakh
+                        - link "View Price Breakup" [ref=e395] [cursor=pointer] [box=2145,1395,153,18]:
+                          - /url: hyundai-cars/exter/price-in-mumbai/
+                    - generic [ref=e399] [cursor=pointer] [box=2395,1191,239,233]:
+                      - img "car-image-icon" [ref=e402] [box=2491,1245,48,27]
+                      - generic [ref=e403] [box=2396,1325,238,99]: All Sub Compact SUV Cars Under 10 Lakh
+                  - generic [ref=e406] [cursor=pointer] [box=1108,1292,32,32]
+            - generic [ref=e408] [box=136,1445,992,372]:
+              - generic [ref=e409] [box=136,1445,992,26]: Cars Above 10 Lakh
+              - generic [ref=e411] [box=136,1475,992,342]:
+                - list [ref=e414] [box=136,1475,992,43]:
+                  - listitem [ref=e415] [box=136,1475,90,43]:
+                    - generic [ref=e416] [cursor=pointer] [box=136,1475,86,43]: 10 - 20 Lakh
+                  - listitem [ref=e419] [box=230,1475,102,43]:
+                    - generic [ref=e420] [cursor=pointer] [box=234,1475,94,43]: 20 - 30 Lakh
+                  - listitem [ref=e422] [box=335,1475,96,43]:
+                    - generic [ref=e423] [cursor=pointer] [box=339,1475,92,43]: Luxury Cars
+                - generic [ref=e428] [box=136,1519,992,298]:
+                  - list [ref=e431] [box=136,1519,992,48]:
+                    - listitem [ref=e432] [box=136,1531,71,32]:
+                      - generic [ref=e433] [cursor=pointer] [box=136,1531,67,32]: SUV
+                    - listitem [ref=e435] [box=211,1531,152,32]:
+                      - generic [ref=e436] [cursor=pointer] [box=215,1531,144,32]: Sub Compact SUV
+                    - listitem [ref=e438] [box=367,1531,134,32]:
+                      - generic [ref=e439] [cursor=pointer] [box=371,1531,130,32]: Sedan & Others
+                  - generic [ref=e444] [box=136,1567,992,250]:
+                    - generic [ref=e447] [box=130,1575,251,234]:
+                      - generic [ref=e453] [box=136,1575,239,234]:
+                        - generic "Volkswagen Taigun" [ref=e454] [box=137,1576,238,134]
+                        - generic [ref=e458] [box=137,1710,238,99]
+                      - generic [ref=e470] [box=387,1575,239,234]:
+                        - generic "Mahindra Scorpio N" [ref=e471] [box=388,1576,238,134]
+                        - generic [ref=e474] [box=388,1710,238,99]
+                      - generic [ref=e485] [box=638,1575,239,234]:
+                        - generic "Kia Seltos" [ref=e486] [box=639,1576,238,134]
+                        - generic [ref=e489] [box=639,1710,238,99]
+                      - generic [ref=e500] [box=889,1575,239,234]:
+                        - generic "Mahindra XUV 7XO" [ref=e501] [box=890,1576,238,134]
+                        - generic [ref=e504] [box=890,1710,238,99]
+                      - generic [ref=e515] [box=1140,1575,239,234]:
+                        - generic "Hyundai Creta" [ref=e516] [box=1141,1576,238,134]
+                        - generic [ref=e519] [box=1141,1710,238,99]
+                      - generic [ref=e530] [box=1391,1575,239,234]:
+                        - generic "Maruti Suzuki Victoris" [ref=e531] [box=1392,1576,238,134]
+                        - generic [ref=e534] [box=1392,1710,238,99]
+                      - generic [ref=e545] [box=1642,1575,239,234]:
+                        - generic "Mahindra Thar Roxx" [ref=e546] [box=1643,1576,238,134]
+                        - generic [ref=e549] [box=1643,1710,238,99]
+                      - generic [ref=e560] [box=1893,1575,239,234]:
+                        - generic "Toyota Urban Cruiser Hyryder" [ref=e561] [box=1894,1576,238,134]
+                        - generic [ref=e564] [box=1894,1710,238,99]
+                      - generic [ref=e575] [box=2144,1575,239,234]:
+                        - generic "Tata Sierra" [ref=e576] [box=2145,1576,238,134]
+                        - generic [ref=e579] [box=2145,1710,238,99]
+                      - generic [ref=e590] [box=2395,1575,239,234]:
+                        - generic "Maruti Suzuki Grand Vitara" [ref=e591] [box=2396,1576,238,134]
+                        - generic [ref=e594] [box=2396,1710,238,99]
+                      - generic [ref=e603] [cursor=pointer] [box=2646,1575,239,233]:
+                        - img "car-image-icon" [ref=e606] [box=2742,1629,48,27]
+                        - generic [ref=e607] [box=2647,1709,238,99]: All SUV Cars Between 10 - 20 Lakh
+                    - generic [ref=e610] [cursor=pointer] [box=1108,1677,32,32]
+            - generic [ref=e612] [box=136,1818,992,15]:
+              - text: Showing Avg. Ex-Showroom Price, Select City
+              - generic [ref=e613] [cursor=pointer] [box=393,1820,16,15]
+        - generic [ref=e616] [box=136,1841,992,318]:
+          - heading "Get Offers on Popular Cars" [level=2] [ref=e618] [box=136,1861,992,27]
+          - generic [ref=e621] [box=136,1904,992,236]:
+            - generic [ref=e624] [box=130,1904,251,232]:
+              - generic [ref=e630] [box=136,1904,234,232]:
+                - generic "Jeep Compass" [ref=e631] [box=137,1904,233,131]:
+                  - img "Jeep Compass" [ref=e633] [box=137,1904,233,131]
+                - generic [ref=e634] [box=137,2035,233,99]:
+                  - link "Jeep Compass" [ref=e635] [cursor=pointer] [box=137,2035,136,38]:
+                    - /url: jeep-cars/compass/
+                  - generic [ref=e638] [box=149,2073,150,19]:
+                    - text: Rs. 18.29 Lakh
+                    - generic [ref=e639] [box=254,2077,45,15]: onwards
+                  - link "Check On Road Price" [ref=e640] [cursor=pointer] [box=137,2105,162,18]:
+                    - /url: jeep-cars/compass/price-in-mumbai/
+              - generic [ref=e646] [box=387,1904,234,232]:
+                - generic "Tata Harrier EV" [ref=e647] [box=388,1904,233,131]:
+                  - img "Tata Harrier EV" [ref=e649] [box=388,1904,233,131]
+                - generic [ref=e650] [box=388,2035,233,99]:
+                  - link "Tata Harrier EV" [ref=e651] [cursor=pointer] [box=388,2035,146,38]:
+                    - /url: tata-cars/harrier-ev/
+                  - generic [ref=e654] [box=400,2073,150,19]:
+                    - text: Rs. 18.19 Lakh
+                    - generic [ref=e655] [box=505,2077,45,15]: onwards
+                  - link "Check On Road Price" [ref=e656] [cursor=pointer] [box=388,2105,162,18]:
+                    - /url: tata-cars/harrier-ev/price-in-mumbai/
+              - generic [ref=e662] [box=638,1904,234,232]:
+                - generic "Volkswagen Virtus" [ref=e663] [box=639,1904,233,131]:
+                  - img "Volkswagen Virtus" [ref=e665] [box=639,1904,233,131]
+                - generic [ref=e666] [box=639,2035,233,99]:
+                  - link "Volkswagen Virtus" [ref=e667] [cursor=pointer] [box=639,2035,171,38]:
+                    - /url: volkswagen-cars/virtus/
+                  - generic [ref=e670] [box=651,2073,150,19]:
+                    - text: Rs. 10.71 Lakh
+                    - generic [ref=e671] [box=756,2077,45,15]: onwards
+                  - link "Check On Road Price" [ref=e672] [cursor=pointer] [box=639,2105,162,18]:
+                    - /url: volkswagen-cars/virtus/price-in-mumbai/
+              - generic [ref=e678] [box=889,1904,234,232]:
+                - generic "Renault Kiger" [ref=e679] [box=890,1904,233,131]:
+                  - img "Renault Kiger" [ref=e681] [box=890,1904,233,131]
+                - generic [ref=e682] [box=890,2035,233,99]:
+                  - link "Renault Kiger" [ref=e683] [cursor=pointer] [box=890,2035,132,38]:
+                    - /url: renault-cars/kiger/
+                  - generic [ref=e686] [box=902,2073,141,19]:
+                    - text: Rs. 5.81 Lakh
+                    - generic [ref=e687] [box=998,2077,45,15]: onwards
+                  - link "Check On Road Price" [ref=e688] [cursor=pointer] [box=890,2105,162,18]:
+                    - /url: renault-cars/kiger/price-in-mumbai/
+              - generic [ref=e694] [box=1140,1904,234,232]:
+                - generic "Renault Triber" [ref=e695] [box=1141,1904,233,131]:
+                  - img "Renault Triber" [ref=e697] [box=1141,1904,233,131]
+                - generic [ref=e698] [box=1141,2035,233,99]:
+                  - link "Renault Triber" [ref=e699] [cursor=pointer] [box=1141,2035,137,38]:
+                    - /url: renault-cars/triber/
+                  - generic [ref=e702] [box=1153,2073,141,19]:
+                    - text: Rs. 5.81 Lakh
+                    - generic [ref=e703] [box=1249,2077,45,15]: onwards
+                  - link "Check On Road Price" [ref=e704] [cursor=pointer] [box=1141,2105,162,18]:
+                    - /url: renault-cars/triber/price-in-mumbai/
+              - generic [ref=e710] [box=1391,1904,234,232]:
+                - generic "Citroen C3 X" [ref=e711] [box=1392,1904,233,131]:
+                  - img "Citroen C3 X" [ref=e713] [box=1392,1904,233,131]
+                - generic [ref=e714] [box=1392,2035,233,99]:
+                  - link "Citroen C3 X" [ref=e715] [cursor=pointer] [box=1392,2035,126,38]:
+                    - /url: citroen-cars/c3-x/
+                  - generic [ref=e718] [box=1404,2073,141,19]:
+                    - text: Rs. 4.99 Lakh
+                    - generic [ref=e719] [box=1500,2077,45,15]: onwards
+                  - link "Check On Road Price" [ref=e720] [cursor=pointer] [box=1392,2105,162,18]:
+                    - /url: citroen-cars/c3-x/price-in-mumbai/
+              - generic [ref=e726] [box=1642,1904,234,232]:
+                - generic "Toyota Urban Cruiser Hyryder" [ref=e727] [box=1643,1904,233,131]:
+                  - img "Toyota Urban Cruiser Hyryder" [ref=e729] [box=1643,1904,233,131]
+                - generic [ref=e730] [box=1643,2035,233,99]:
+                  - link "Toyota Urban Cruiser Hyryder" [ref=e731] [cursor=pointer] [box=1643,2035,233,38]:
+                    - /url: toyota-cars/hyryder/
+                  - generic [ref=e734] [box=1655,2073,150,19]:
+                    - text: Rs. 12.82 Lakh
+                    - generic [ref=e735] [box=1760,2077,45,15]: onwards
+                  - link "Check On Road Price" [ref=e736] [cursor=pointer] [box=1643,2105,162,18]:
+                    - /url: toyota-cars/hyryder/price-in-mumbai/
+              - generic [ref=e742] [box=1893,1904,234,232]:
+                - generic "Toyota Glanza" [ref=e743] [box=1894,1904,233,131]:
+                  - img "Toyota Glanza" [ref=e745] [box=1894,1904,233,131]
+                - generic [ref=e746] [box=1894,2035,233,99]:
+                  - link "Toyota Glanza" [ref=e747] [cursor=pointer] [box=1894,2035,135,38]:
+                    - /url: toyota-cars/glanza/
+                  - generic [ref=e750] [box=1906,2073,141,19]:
+                    - text: Rs. 6.99 Lakh
+                    - generic [ref=e751] [box=2002,2077,45,15]: onwards
+                  - link "Check On Road Price" [ref=e752] [cursor=pointer] [box=1894,2105,162,18]:
+                    - /url: toyota-cars/glanza/price-in-mumbai/
+            - generic [ref=e753] [cursor=pointer] [box=1108,2005,32,32]
+        - generic [ref=e756] [box=136,2159,992,346]:
+          - heading "All Brands" [level=2] [ref=e758] [box=136,2179,992,27]
+          - generic [ref=e760] [box=136,2222,992,263]:
+            - list [ref=e764] [box=137,2223,991,212]:
+              - listitem [ref=e765] [box=137,2223,165,106]:
+                - link "Maruti Suzuki Cars Maruti Suzuki" [ref=e766] [cursor=pointer] [box=170,2239,97,77]:
+                  - /url: maruti-suzuki-cars/
+                  - img "Maruti Suzuki Cars" [ref=e769] [box=175,2239,88,50]
+                  - generic [ref=e770] [box=170,2297,97,19]: Maruti Suzuki
+              - listitem [ref=e771] [box=302,2223,165,106]:
+                - link "Mahindra Cars Mahindra" [ref=e772] [cursor=pointer] [box=340,2239,88,77]:
+                  - /url: mahindra-cars/
+                  - img "Mahindra Cars" [ref=e775] [box=340,2239,88,50]
+                  - generic [ref=e776] [box=340,2297,88,19]: Mahindra
+              - listitem [ref=e777] [box=467,2223,165,106]:
+                - link "Tata Cars Tata" [ref=e778] [cursor=pointer] [box=505,2239,88,77]:
+                  - /url: tata-cars/
+                  - img "Tata Cars" [ref=e781] [box=505,2239,88,50]
+                  - generic [ref=e782] [box=505,2297,88,19]: Tata
+              - listitem [ref=e783] [box=632,2223,165,106]:
+                - link "Hyundai Cars Hyundai" [ref=e784] [cursor=pointer] [box=671,2239,88,77]:
+                  - /url: hyundai-cars/
+                  - img "Hyundai Cars" [ref=e787] [box=671,2239,88,50]
+                  - generic [ref=e788] [box=671,2297,88,19]: Hyundai
+              - listitem [ref=e789] [box=797,2223,165,106]:
+                - link "Toyota Cars Toyota" [ref=e790] [cursor=pointer] [box=836,2239,88,77]:
+                  - /url: toyota-cars/
+                  - img "Toyota Cars" [ref=e793] [box=836,2239,88,50]
+                  - generic [ref=e794] [box=836,2297,88,19]: Toyota
+              - listitem [ref=e795] [box=963,2223,165,106]:
+                - link "Kia Cars Kia" [ref=e796] [cursor=pointer] [box=1001,2239,88,77]:
+                  - /url: kia-cars/
+                  - img "Kia Cars" [ref=e799] [box=1001,2239,88,50]
+                  - generic [ref=e800] [box=1001,2297,88,19]: Kia
+              - listitem [ref=e801] [box=137,2329,165,106]:
+                - link "Honda Cars Honda" [ref=e802] [cursor=pointer] [box=175,2345,88,77]:
+                  - /url: honda-cars/
+                  - img "Honda Cars" [ref=e805] [box=175,2345,88,50]
+                  - generic [ref=e806] [box=175,2403,88,19]: Honda
+              - listitem [ref=e807] [box=302,2329,165,106]:
+                - link "Skoda Cars Skoda" [ref=e808] [cursor=pointer] [box=340,2345,88,77]:
+                  - /url: skoda-cars/
+                  - img "Skoda Cars" [ref=e811] [box=340,2345,88,50]
+                  - generic [ref=e812] [box=340,2403,88,19]: Skoda
+              - listitem [ref=e813] [box=467,2329,165,106]:
+                - link "JSW Cars JSW" [ref=e814] [cursor=pointer] [box=505,2345,88,77]:
+                  - /url: jsw-cars/
+                  - img "JSW Cars" [ref=e817] [box=505,2345,88,50]
+                  - generic [ref=e818] [box=505,2403,88,19]: JSW
+              - listitem [ref=e819] [box=632,2329,165,106]:
+                - link "BMW Cars BMW" [ref=e820] [cursor=pointer] [box=671,2345,88,77]:
+                  - /url: bmw-cars/
+                  - img "BMW Cars" [ref=e823] [box=671,2345,88,50]
+                  - generic [ref=e824] [box=671,2403,88,19]: BMW
+              - listitem [ref=e825] [box=797,2329,165,106]:
+                - link "MG Cars MG" [ref=e826] [cursor=pointer] [box=836,2345,88,77]:
+                  - /url: mg-cars/
+                  - img "MG Cars" [ref=e829] [box=836,2345,88,50]
+                  - generic [ref=e830] [box=836,2403,88,19]: MG
+              - listitem [ref=e831] [box=963,2329,165,106]:
+                - link "Renault Cars Renault" [ref=e832] [cursor=pointer] [box=1001,2345,88,77]:
+                  - /url: renault-cars/
+                  - img "Renault Cars" [ref=e835] [box=1001,2345,88,50]
+                  - generic [ref=e836] [box=1001,2403,88,19]: Renault
+            - button "[object Object]" [ref=e837] [cursor=pointer] [box=137,2433,991,52]:
+              - generic [ref=e838] [box=568,2449,130,19]: View More Brands
+        - generic [ref=e842] [box=136,2525,992,155]:
+          - generic [ref=e843] [box=137,2526,991,103]:
+            - heading "Check New Car On-Road Price" [level=2] [ref=e844] [box=157,2526,951,59]
+            - generic [ref=e846] [box=157,2585,951,44]:
+              - textbox "Input field" [ref=e853] [box=157,2585,352,45]:
+                - /placeholder: Type to select car name
+              - button "Select City" [ref=e854] [cursor=pointer] [box=529,2585,352,44]
+          - generic [ref=e857] [box=137,2641,991,39]: Accurate On-Road prices across 1538 cities, sourced directly from 798 dealers and verified by CarWale.
+        - generic [ref=e859] [box=136,2700,992,326]:
+          - heading "Find The Cars Of Your Choice" [level=2] [ref=e861] [box=136,2720,992,27]
+          - generic [ref=e864] [box=136,2763,992,208]:
+            - generic [ref=e865] [box=140,2787,988,37]:
+              - generic [ref=e866] [box=148,2796,51,19]: Budget
+              - generic [ref=e867] [box=207,2787,471,37]:
+                - link "Under 5 Lakh" [ref=e868] [cursor=pointer] [box=207,2787,143,37]:
+                  - /url: new/best-cars-under-5-lakh/
+                - link "Under 10 Lakh" [ref=e873] [cursor=pointer] [box=362,2787,152,37]:
+                  - /url: new/best-cars-under-10-lakh/
+                - link "Under 15 Lakh" [ref=e878] [cursor=pointer] [box=526,2787,152,37]:
+                  - /url: new/best-cars-under-15-lakh/
+            - generic [ref=e883] [box=140,2848,988,37]:
+              - generic [ref=e884] [box=148,2857,73,19]: Body Type
+              - generic [ref=e885] [box=229,2848,321,37]:
+                - link "SUV" [ref=e886] [cursor=pointer] [box=229,2848,80,37]:
+                  - /url: new/best-suvs/
+                - link "Hatchback" [ref=e891] [cursor=pointer] [box=322,2848,125,37]:
+                  - /url: new/best-hatchbacks/
+                - link "Sedan" [ref=e896] [cursor=pointer] [box=458,2848,92,37]:
+                  - /url: new/sedan-cars/
+            - generic [ref=e901] [box=140,2909,988,37]:
+              - generic [ref=e902] [box=148,2918,133,19]: Fuel Type & Others
+              - generic [ref=e903] [box=290,2909,563,37]:
+                - link "Electric" [ref=e904] [cursor=pointer] [box=290,2909,103,37]:
+                  - /url: new/electric-cars/
+                - link "Hybrid" [ref=e909] [cursor=pointer] [box=404,2909,98,37]:
+                  - /url: new/hybrid-cars/
+                - link "CNG" [ref=e914] [cursor=pointer] [box=514,2909,84,37]:
+                  - /url: new/cng-cars/
+                - link "7 Seater" [ref=e919] [cursor=pointer] [box=610,2909,107,37]:
+                  - /url: new/7-seater-cars/
+                - link "Automatic" [ref=e924] [cursor=pointer] [box=730,2909,123,37]:
+                  - /url: new/best-automatic-cars/
+          - generic [ref=e929] [box=136,2979,992,35]: View More Filters
+        - generic [ref=e934] [box=136,3026,992,424]:
+          - heading "Upcoming and Recently Launched Cars" [level=2] [ref=e936] [box=136,3046,992,27]
+          - generic [ref=e939] [box=136,3081,992,349]:
+            - list [ref=e942] [box=136,3081,992,51]:
+              - listitem [ref=e943] [box=136,3081,123,51]:
+                - generic [ref=e944] [cursor=pointer] [box=136,3081,119,51]: Upcoming Cars
+              - listitem [ref=e947] [box=263,3081,151,51]:
+                - generic [ref=e948] [cursor=pointer] [box=267,3081,147,51]: Just Launched Cars
+            - generic [ref=e952] [box=136,3133,992,297]:
+              - generic [ref=e953] [box=136,3133,992,246]:
+                - generic [ref=e956] [box=130,3141,251,230]:
+                  - generic [ref=e960] [box=136,3141,239,230]:
+                    - generic [ref=e962] [box=136,3141,239,230]:
+                      - generic "Volkswagen Virtus Facelift" [ref=e963] [box=137,3141,238,134]:
+                        - img "Volkswagen Virtus Facelift" [ref=e965] [box=137,3141,238,134]
+                      - generic [ref=e966] [box=137,3275,238,95]:
+                        - link "Volkswagen Virtus Facelift" [ref=e967] [cursor=pointer] [box=137,3275,233,38]:
+                          - /url: volkswagen-cars/virtus-facelift/
+                        - generic [ref=e969] [box=137,3313,177,19]: Rs. 10.50 - 19.00 Lakh
+                        - generic [ref=e971] [box=149,3344,98,18]: 11th Dec 2026
+                    - generic [ref=e972] [box=144,3149,87,23]: Launch Today
+                  - generic [ref=e979] [box=387,3141,239,230]:
+                    - generic "BMW M5 Touring" [ref=e980] [box=388,3141,238,134]:
+                      - img "BMW M5 Touring" [ref=e982] [box=388,3141,238,134]
+                    - generic [ref=e983] [box=388,3275,238,95]:
+                      - link "BMW M5 Touring" [ref=e984] [cursor=pointer] [box=388,3275,164,38]:
+                        - /url: bmw-cars/m5-touring/
+                      - generic [ref=e986] [box=388,3313,166,19]: Rs. 2.70 - 3.00 Crore
+                      - generic [ref=e988] [box=400,3344,137,18]: Dec 2026 (Tentative)
+                  - generic [ref=e994] [box=638,3141,239,230]:
+                    - generic "BYD Seal U DM-i" [ref=e995] [box=639,3141,238,134]:
+                      - img "BYD Seal U DM-i" [ref=e997] [box=639,3141,238,134]
+                    - generic [ref=e998] [box=639,3275,238,95]:
+                      - link "BYD Seal U DM-i" [ref=e999] [cursor=pointer] [box=639,3275,158,38]:
+                        - /url: byd-cars/seal-u-dm-i/
+                      - generic [ref=e1001] [box=639,3313,177,19]: Rs. 60.00 - 70.00 Lakh
+                      - generic [ref=e1003] [box=651,3344,137,18]: Dec 2026 (Tentative)
+                  - generic [ref=e1007] [box=889,3141,239,230]:
+                    - generic [ref=e1009] [box=889,3141,239,230]:
+                      - generic "Hyundai Ioniq P" [ref=e1010] [box=890,3141,238,134]:
+                        - img "Hyundai Ioniq P" [ref=e1012] [box=890,3141,238,134]
+                      - generic [ref=e1013] [box=890,3275,238,95]:
+                        - link "Hyundai Ioniq P" [ref=e1014] [cursor=pointer] [box=890,3275,149,38]:
+                          - /url: hyundai-cars/ioniq-p/
+                        - generic [ref=e1016] [box=890,3313,177,19]: Rs. 12.00 - 17.50 Lakh
+                        - generic [ref=e1018] [box=902,3344,133,18]: Jan 2027 (Tentative)
+                    - generic [ref=e1019] [box=897,3149,140,23]: Unveiling On 16 Jan '27
+                  - generic [ref=e1026] [box=1140,3141,239,230]:
+                    - generic "Mahindra Vision S Compact SUV" [ref=e1027] [box=1141,3141,238,134]:
+                      - img "Mahindra Vision S Compact SUV" [ref=e1029] [box=1141,3141,238,134]
+                    - generic [ref=e1030] [box=1141,3275,238,95]:
+                      - link "Mahindra Vision S Compact SUV" [ref=e1031] [cursor=pointer] [box=1141,3275,238,38]:
+                        - /url: mahindra-cars/vision-s-compact-suv/
+                      - generic [ref=e1033] [box=1141,3313,177,19]: Rs. 10.50 - 17.50 Lakh
+                      - generic [ref=e1035] [box=1153,3344,133,18]: Jan 2027 (Tentative)
+                  - generic [ref=e1041] [box=1391,3141,239,230]:
+                    - generic "Mahindra BE.07" [ref=e1042] [box=1392,3141,238,134]:
+                      - img "Mahindra BE.07" [ref=e1044] [box=1392,3141,238,134]
+                    - generic [ref=e1045] [box=1392,3275,238,95]:
+                      - link "Mahindra BE.07" [ref=e1046] [cursor=pointer] [box=1392,3275,151,38]:
+                        - /url: mahindra-cars/be07/
+                      - generic [ref=e1048] [box=1392,3313,177,19]: Rs. 25.00 - 30.00 Lakh
+                      - generic [ref=e1050] [box=1404,3344,138,18]: Mar 2027 (Tentative)
+                  - generic [ref=e1056] [box=1642,3141,239,230]:
+                    - generic "Tata Safari EV" [ref=e1057] [box=1643,3141,238,134]:
+                      - img "Tata Safari EV" [ref=e1059] [box=1643,3141,238,134]
+                    - generic [ref=e1060] [box=1643,3275,238,95]:
+                      - link "Tata Safari EV" [ref=e1061] [cursor=pointer] [box=1643,3275,133,38]:
+                        - /url: tata-cars/safari-ev/
+                      - generic [ref=e1063] [box=1643,3313,177,19]: Rs. 26.00 - 30.00 Lakh
+                      - generic [ref=e1065] [box=1655,3344,133,18]: Jan 2027 (Tentative)
+                  - generic [ref=e1071] [box=1893,3141,239,230]:
+                    - generic "Tata Avinya" [ref=e1072] [box=1894,3141,238,134]:
+                      - img "Tata Avinya" [ref=e1074] [box=1894,3141,238,134]
+                    - generic [ref=e1075] [box=1894,3275,238,95]:
+                      - link "Tata Avinya" [ref=e1076] [cursor=pointer] [box=1894,3275,114,38]:
+                        - /url: tata-cars/avinya/
+                      - generic [ref=e1078] [box=1894,3313,177,19]: Rs. 45.00 - 60.00 Lakh
+                      - generic [ref=e1080] [box=1906,3344,135,18]: Feb 2027 (Tentative)
+                  - generic [ref=e1086] [box=2144,3141,239,230]:
+                    - generic "Hyundai Palisade" [ref=e1087] [box=2145,3141,238,134]:
+                      - img "Hyundai Palisade" [ref=e1089] [box=2145,3141,238,134]
+                    - generic [ref=e1090] [box=2145,3275,238,95]:
+                      - link "Hyundai Palisade" [ref=e1091] [cursor=pointer] [box=2145,3275,159,38]:
+                        - /url: hyundai-cars/palisade/
+                      - generic [ref=e1093] [box=2145,3313,177,19]: Rs. 40.00 - 50.00 Lakh
+                      - generic [ref=e1095] [box=2157,3344,135,18]: Feb 2027 (Tentative)
+                - generic [ref=e1096] [cursor=pointer] [box=1108,3240,32,32]
+              - generic [ref=e1098] [box=136,3379,992,15]: Showing Estimated Prices
+              - link "All Upcoming Cars" [ref=e1100] [cursor=pointer] [box=136,3410,992,19]:
+                - /url: upcoming-cars/
+      - generic [ref=e1103] [box=128,3450,1008,1924]:
+        - generic [ref=e1105] [box=136,3450,992,428]:
+          - heading "Cars by Fuel Type" [level=2] [ref=e1107] [box=136,3470,992,27]
+          - generic [ref=e1110] [box=136,3504,992,353]:
+            - list [ref=e1113] [box=136,3504,992,51]:
+              - listitem [ref=e1114] [box=136,3504,105,51]:
+                - generic [ref=e1115] [cursor=pointer] [box=136,3504,101,51]: Electric Cars
+              - listitem [ref=e1118] [box=245,3504,116,51]:
+                - generic [ref=e1119] [cursor=pointer] [box=249,3504,108,51]: Hybrid Cars
+              - listitem [ref=e1121] [box=365,3504,86,51]:
+                - generic [ref=e1122] [cursor=pointer] [box=369,3504,82,51]: CNG Cars
+            - generic [ref=e1126] [box=136,3556,992,301]:
+              - generic [ref=e1127] [box=136,3556,992,250]:
+                - generic [ref=e1130] [box=130,3564,251,234]:
+                  - generic [ref=e1136] [box=136,3564,239,234]:
+                    - generic "Mahindra XEV 9e Stiluxe" [ref=e1137] [box=137,3565,238,134]:
+                      - img "Mahindra XEV 9e Stiluxe" [ref=e1139] [box=137,3565,238,134]
+                    - generic [ref=e1140] [box=137,3699,238,99]:
+                      - link "Mahindra XEV 9e Stiluxe" [ref=e1141] [cursor=pointer] [box=137,3699,218,38]:
+                        - /url: mahindra-cars/xev-9e/
+                      - generic [ref=e1143] [box=137,3737,177,19]: Rs. 18.20 - 31.20 Lakh
+                      - link "View Price Breakup" [ref=e1145] [cursor=pointer] [box=137,3768,153,18]:
+                        - /url: mahindra-cars/xev-9e/price-in-mumbai/
+                  - generic [ref=e1151] [box=387,3564,239,234]:
+                    - generic "Honda Alpha" [ref=e1152] [box=388,3565,238,134]:
+                      - img "Honda Alpha" [ref=e1154] [box=388,3565,238,134]
+                    - generic [ref=e1155] [box=388,3699,238,99]:
+                      - link "Honda Alpha" [ref=e1156] [cursor=pointer] [box=388,3699,126,38]:
+                        - /url: honda-cars/alpha/
+                      - generic [ref=e1158] [box=388,3737,177,19]: Rs. 14.94 - 16.94 Lakh
+                      - link "View Price Breakup" [ref=e1160] [cursor=pointer] [box=388,3768,153,18]:
+                        - /url: honda-cars/alpha/price-in-mumbai/
+                  - generic [ref=e1166] [box=638,3564,239,234]:
+                    - generic "Mahindra XEV 9S" [ref=e1167] [box=639,3565,238,134]:
+                      - img "Mahindra XEV 9S" [ref=e1169] [box=639,3565,238,134]
+                    - generic [ref=e1170] [box=639,3699,238,99]:
+                      - link "Mahindra XEV 9S" [ref=e1171] [cursor=pointer] [box=639,3699,162,38]:
+                        - /url: mahindra-cars/xev-9s/
+                      - generic [ref=e1173] [box=639,3737,177,19]: Rs. 16.64 - 30.90 Lakh
+                      - link "View Price Breakup" [ref=e1175] [cursor=pointer] [box=639,3768,153,18]:
+                        - /url: mahindra-cars/xev-9s/price-in-mumbai/
+                  - generic [ref=e1181] [box=889,3564,239,234]:
+                    - generic "Mahindra BE 6 Sporteq" [ref=e1182] [box=890,3565,238,134]:
+                      - img "Mahindra BE 6 Sporteq" [ref=e1184] [box=890,3565,238,134]
+                    - generic [ref=e1185] [box=890,3699,238,99]:
+                      - link "Mahindra BE 6 Sporteq" [ref=e1186] [cursor=pointer] [box=890,3699,206,38]:
+                        - /url: mahindra-cars/be-6-sporteq/
+                      - generic [ref=e1188] [box=890,3737,177,19]: Rs. 15.45 - 27.70 Lakh
+                      - link "View Price Breakup" [ref=e1190] [cursor=pointer] [box=890,3768,153,18]:
+                        - /url: mahindra-cars/be-6-sporteq/price-in-mumbai/
+                  - generic [ref=e1196] [box=1140,3564,239,234]:
+                    - generic "Tata Punch EV" [ref=e1197] [box=1141,3565,238,134]:
+                      - img "Tata Punch EV" [ref=e1199] [box=1141,3565,238,134]
+                    - generic [ref=e1200] [box=1141,3699,238,99]:
+                      - link "Tata Punch EV" [ref=e1201] [cursor=pointer] [box=1141,3699,136,38]:
+                        - /url: tata-cars/punch-ev/
+                      - generic [ref=e1203] [box=1141,3737,168,19]: Rs. 8.19 - 13.09 Lakh
+                      - link "View Price Breakup" [ref=e1205] [cursor=pointer] [box=1141,3768,153,18]:
+                        - /url: tata-cars/punch-ev/price-in-mumbai/
+                  - generic [ref=e1211] [box=1391,3564,239,234]:
+                    - generic "Tata Sierra EV" [ref=e1212] [box=1392,3565,238,134]:
+                      - img "Tata Sierra EV" [ref=e1214] [box=1392,3565,238,134]
+                    - generic [ref=e1215] [box=1392,3699,238,99]:
+                      - link "Tata Sierra EV" [ref=e1216] [cursor=pointer] [box=1392,3699,134,38]:
+                        - /url: tata-cars/sierra-ev/
+                      - generic [ref=e1218] [box=1392,3737,177,19]: Rs. 15.44 - 26.58 Lakh
+                      - link "View Price Breakup" [ref=e1220] [cursor=pointer] [box=1392,3768,153,18]:
+                        - /url: tata-cars/sierra-ev/price-in-mumbai/
+                  - generic [ref=e1226] [box=1642,3564,239,234]:
+                    - generic "MG Hector Tomahawk EV" [ref=e1227] [box=1643,3565,238,134]:
+                      - img "MG Hector Tomahawk EV" [ref=e1229] [box=1643,3565,238,134]
+                    - generic [ref=e1230] [box=1643,3699,238,99]:
+                      - link "MG Hector Tomahawk EV" [ref=e1231] [cursor=pointer] [box=1643,3699,227,38]:
+                        - /url: mg-cars/hector-tomahawk-ev/
+                      - generic [ref=e1233] [box=1643,3737,177,19]: Rs. 17.16 - 20.91 Lakh
+                      - link "View Price Breakup" [ref=e1235] [cursor=pointer] [box=1643,3768,153,18]:
+                        - /url: mg-cars/hector-tomahawk-ev/price-in-mumbai/
+                  - generic [ref=e1241] [box=1893,3564,239,234]:
+                    - generic "Tata Harrier EV" [ref=e1242] [box=1894,3565,238,134]:
+                      - img "Tata Harrier EV" [ref=e1244] [box=1894,3565,238,134]
+                    - generic [ref=e1245] [box=1894,3699,238,99]:
+                      - link "Tata Harrier EV" [ref=e1246] [cursor=pointer] [box=1894,3699,146,38]:
+                        - /url: tata-cars/harrier-ev/
+                      - generic [ref=e1248] [box=1894,3737,177,19]: Rs. 18.19 - 30.64 Lakh
+                      - link "View Price Breakup" [ref=e1250] [cursor=pointer] [box=1894,3768,153,18]:
+                        - /url: tata-cars/harrier-ev/price-in-mumbai/
+                  - generic [ref=e1256] [box=2144,3564,239,234]:
+                    - generic "Tata Tiago EV" [ref=e1257] [box=2145,3565,238,134]:
+                      - img "Tata Tiago EV" [ref=e1259] [box=2145,3565,238,134]
+                    - generic [ref=e1260] [box=2145,3699,238,99]:
+                      - link "Tata Tiago EV" [ref=e1261] [cursor=pointer] [box=2145,3699,131,38]:
+                        - /url: tata-cars/tiago-ev/
+                      - generic [ref=e1263] [box=2145,3737,168,19]: Rs. 5.84 - 10.19 Lakh
+                      - link "View Price Breakup" [ref=e1265] [cursor=pointer] [box=2145,3768,153,18]:
+                        - /url: tata-cars/tiago-ev/price-in-mumbai/
+                - generic [ref=e1266] [cursor=pointer] [box=1108,3665,32,32]
+              - generic [ref=e1268] [box=136,3807,992,15]:
+                - text: Showing Avg. Ex-Showroom Price, Select City
+                - generic [ref=e1269] [cursor=pointer] [box=393,3809,16,15]
+              - link "All Electric Cars" [ref=e1273] [cursor=pointer] [box=136,3838,992,19]:
+                - /url: new/electric-cars/
+        - generic [ref=e1277] [box=136,3877,992,367]:
+          - heading "Compare Cars" [level=2] [ref=e1279] [box=136,3897,992,27]
+          - generic [ref=e1281] [box=136,3940,992,249]:
+            - generic [ref=e1284] [box=130,3940,335,245]:
+              - generic [ref=e1290] [box=136,3940,323,245]:
+                - link "Mahindra XEV 9e Stiluxe Mahindra XEV 9e Stiluxe Rs. 18.20 Lakh onwards VS Tata Harrier EV Tata Harrier EV Rs. 18.19 Lakh onwards" [ref=e1291] [cursor=pointer] [box=137,3941,320,192]:
+                  - /url: compare-cars/mahindra-xev-9e-vs-tata-harrier-ev/
+                  - generic [ref=e1292] [box=137,3941,159,192]:
+                    - img "Mahindra XEV 9e Stiluxe" [ref=e1294] [box=137,3941,159,89]
+                    - generic [ref=e1295] [box=137,4030,159,91]:
+                      - generic [ref=e1296] [box=149,4046,135,32]:
+                        - generic [ref=e1297] [box=149,4046,135,15]: Mahindra
+                        - generic [ref=e1298] [box=149,4061,135,17]: XEV 9e Stiluxe
+                      - generic [ref=e1299] [box=149,4086,135,35]:
+                        - generic [ref=e1300] [box=149,4086,135,17]: Rs. 18.20 Lakh
+                        - generic [ref=e1301] [box=149,4106,135,15]: onwards
+                  - generic [ref=e1302] [box=296,3941,1,192]: VS
+                  - generic [ref=e1306] [box=297,3941,159,192]:
+                    - img "Tata Harrier EV" [ref=e1308] [box=297,3941,159,89]
+                    - generic [ref=e1309] [box=297,4030,159,91]:
+                      - generic [ref=e1310] [box=309,4046,135,32]:
+                        - generic [ref=e1311] [box=309,4046,135,15]: Tata
+                        - generic [ref=e1312] [box=309,4061,135,17]: Harrier EV
+                      - generic [ref=e1313] [box=309,4086,135,35]:
+                        - generic [ref=e1314] [box=309,4086,135,17]: Rs. 18.19 Lakh
+                        - generic [ref=e1315] [box=309,4106,135,15]: onwards
+                - link "Compare Now" [ref=e1317] [cursor=pointer] [box=149,4133,297,35]:
+                  - /url: compare-cars/mahindra-xev-9e-vs-tata-harrier-ev/
+              - generic [ref=e1324] [box=471,3940,323,245]:
+                - link "Maruti Suzuki Brezza Maruti Brezza Rs. 7.55 Lakh onwards VS Mahindra XUV 3XO Mahindra XUV 3XO Rs. 7.79 Lakh onwards" [ref=e1325] [cursor=pointer] [box=472,3941,320,192]:
+                  - /url: compare-cars/maruti-suzuki-brezza-vs-mahindra-xuv-3xo/
+                  - generic [ref=e1326] [box=472,3941,159,192]:
+                    - img "Maruti Suzuki Brezza" [ref=e1328] [box=472,3941,159,89]
+                    - generic [ref=e1329] [box=472,4030,159,91]:
+                      - generic [ref=e1330] [box=484,4046,135,32]:
+                        - generic [ref=e1331] [box=484,4046,135,15]: Maruti
+                        - generic [ref=e1332] [box=484,4061,135,17]: Brezza
+                      - generic [ref=e1333] [box=484,4086,135,35]:
+                        - generic [ref=e1334] [box=484,4086,135,17]: Rs. 7.55 Lakh
+                        - generic [ref=e1335] [box=484,4106,135,15]: onwards
+                  - generic [ref=e1336] [box=630,3941,1,192]: VS
+                  - generic [ref=e1340] [box=631,3941,159,192]:
+                    - img "Mahindra XUV 3XO" [ref=e1342] [box=631,3941,159,89]
+                    - generic [ref=e1343] [box=631,4030,159,91]:
+                      - generic [ref=e1344] [box=643,4046,135,32]:
+                        - generic [ref=e1345] [box=643,4046,135,15]: Mahindra
+                        - generic [ref=e1346] [box=643,4061,135,17]: XUV 3XO
+                      - generic [ref=e1347] [box=643,4086,135,35]:
+                        - generic [ref=e1348] [box=643,4086,135,17]: Rs. 7.79 Lakh
+                        - generic [ref=e1349] [box=643,4106,135,15]: onwards
+                - link "Compare Now" [ref=e1351] [cursor=pointer] [box=484,4133,297,35]:
+                  - /url: compare-cars/maruti-suzuki-brezza-vs-mahindra-xuv-3xo/
+              - generic [ref=e1358] [box=806,3940,323,245]:
+                - link "Mahindra Scorpio N Mahindra Scorpio N Rs. 13.69 Lakh onwards VS Mahindra XUV 7XO Mahindra XUV 7XO Rs. 13.99 Lakh onwards" [ref=e1359] [cursor=pointer] [box=806,3941,320,192]:
+                  - /url: compare-cars/mahindra-xuv-7xo-vs-mahindra-scorpio-n/
+                  - generic [ref=e1360] [box=806,3941,159,192]:
+                    - img "Mahindra Scorpio N" [ref=e1362] [box=806,3941,159,89]
+                    - generic [ref=e1363] [box=806,4030,159,91]:
+                      - generic [ref=e1364] [box=818,4046,135,32]:
+                        - generic [ref=e1365] [box=818,4046,135,15]: Mahindra
+                        - generic [ref=e1366] [box=818,4061,135,17]: Scorpio N
+                      - generic [ref=e1367] [box=818,4086,135,35]:
+                        - generic [ref=e1368] [box=818,4086,135,17]: Rs. 13.69 Lakh
+                        - generic [ref=e1369] [box=818,4106,135,15]: onwards
+                  - generic [ref=e1370] [box=965,3941,1,192]: VS
+                  - generic [ref=e1374] [box=966,3941,159,192]:
+                    - img "Mahindra XUV 7XO" [ref=e1376] [box=966,3941,159,89]
+                    - generic [ref=e1377] [box=966,4030,159,91]:
+                      - generic [ref=e1378] [box=978,4046,135,32]:
+                        - generic [ref=e1379] [box=978,4046,135,15]: Mahindra
+                        - generic [ref=e1380] [box=978,4061,135,17]: XUV 7XO
+                      - generic [ref=e1381] [box=978,4086,135,35]:
+                        - generic [ref=e1382] [box=978,4086,135,17]: Rs. 13.99 Lakh
+                        - generic [ref=e1383] [box=978,4106,135,15]: onwards
+                - link "Compare Now" [ref=e1385] [cursor=pointer] [box=818,4133,297,35]:
+                  - /url: compare-cars/mahindra-xuv-7xo-vs-mahindra-scorpio-n/
+              - generic [ref=e1392] [box=1140,3940,323,245]:
+                - link "JSW Combat JSW Combat Rs. 40.99 Lakh onwards VS Toyota Fortuner Toyota Fortuner Rs. 35.11 Lakh onwards" [ref=e1393] [cursor=pointer] [box=1141,3941,320,192]:
+                  - /url: compare-cars/jsw-combat-vs-toyota-fortuner/
+                  - generic [ref=e1394] [box=1141,3941,159,192]:
+                    - img "JSW Combat" [ref=e1396] [box=1141,3941,159,89]
+                    - generic [ref=e1397] [box=1141,4030,159,91]:
+                      - generic [ref=e1398] [box=1153,4046,135,32]:
+                        - generic [ref=e1399] [box=1153,4046,135,15]: JSW
+                        - generic [ref=e1400] [box=1153,4061,135,17]: Combat
+                      - generic [ref=e1401] [box=1153,4086,135,35]:
+                        - generic [ref=e1402] [box=1153,4086,135,17]: Rs. 40.99 Lakh
+                        - generic [ref=e1403] [box=1153,4106,135,15]: onwards
+                  - generic [ref=e1404] [box=1300,3941,1,192]: VS
+                  - generic [ref=e1408] [box=1301,3941,159,192]:
+                    - img "Toyota Fortuner" [ref=e1410] [box=1301,3941,159,89]
+                    - generic [ref=e1411] [box=1301,4030,159,91]:
+                      - generic [ref=e1412] [box=1313,4046,135,32]:
+                        - generic [ref=e1413] [box=1313,4046,135,15]: Toyota
+                        - generic [ref=e1414] [box=1313,4061,135,17]: Fortuner
+                      - generic [ref=e1415] [box=1313,4086,135,35]:
+                        - generic [ref=e1416] [box=1313,4086,135,17]: Rs. 35.11 Lakh
+                        - generic [ref=e1417] [box=1313,4106,135,15]: onwards
+                - link "Compare Now" [ref=e1419] [cursor=pointer] [box=1153,4133,297,35]:
+                  - /url: compare-cars/jsw-combat-vs-toyota-fortuner/
+              - generic [ref=e1426] [box=1475,3940,323,245]:
+                - link "Maruti Suzuki Fronx Maruti Fronx Rs. 6.95 Lakh onwards VS Toyota Urban Cruiser Taisor Toyota Urban Cruiser Taisor Rs. 7.43 Lakh onwards" [ref=e1427] [cursor=pointer] [box=1476,3941,320,192]:
+                  - /url: compare-cars/toyota-taisor-vs-maruti-suzuki-fronx/
+                  - generic [ref=e1428] [box=1476,3941,159,192]:
+                    - img "Maruti Suzuki Fronx" [ref=e1430] [box=1476,3941,159,89]
+                    - generic [ref=e1431] [box=1476,4030,159,91]:
+                      - generic [ref=e1432] [box=1488,4046,135,32]:
+                        - generic [ref=e1433] [box=1488,4046,135,15]: Maruti
+                        - generic [ref=e1434] [box=1488,4061,135,17]: Fronx
+                      - generic [ref=e1435] [box=1488,4086,135,35]:
+                        - generic [ref=e1436] [box=1488,4086,135,17]: Rs. 6.95 Lakh
+                        - generic [ref=e1437] [box=1488,4106,135,15]: onwards
+                  - generic [ref=e1438] [box=1634,3941,1,192]: VS
+                  - generic [ref=e1442] [box=1635,3941,159,192]:
+                    - img "Toyota Urban Cruiser Taisor" [ref=e1444] [box=1635,3941,159,89]
+                    - generic [ref=e1445] [box=1635,4030,159,91]:
+                      - generic [ref=e1446] [box=1647,4046,135,32]:
+                        - generic [ref=e1447] [box=1647,4046,135,15]: Toyota
+                        - generic [ref=e1448] [box=1647,4061,135,17]: Urban Cruiser Taisor
+                      - generic [ref=e1449] [box=1647,4086,135,35]:
+                        - generic [ref=e1450] [box=1647,4086,135,17]: Rs. 7.43 Lakh
+                        - generic [ref=e1451] [box=1647,4106,135,15]: onwards
+                - link "Compare Now" [ref=e1453] [cursor=pointer] [box=1488,4133,297,35]:
+                  - /url: compare-cars/toyota-taisor-vs-maruti-suzuki-fronx/
+              - generic [ref=e1460] [box=1810,3940,323,245]:
+                - link "Toyota Innova Hycross Toyota Innova Hycross Rs. 19.59 Lakh onwards VS Maruti Suzuki Invicto Maruti Invicto Rs. 25.27 Lakh onwards" [ref=e1461] [cursor=pointer] [box=1810,3941,320,192]:
+                  - /url: compare-cars/toyota-innova-hycross-vs-maruti-suzuki-invicto/
+                  - generic [ref=e1462] [box=1810,3941,159,192]:
+                    - img "Toyota Innova Hycross" [ref=e1464] [box=1810,3941,159,89]
+                    - generic [ref=e1465] [box=1810,4030,159,91]:
+                      - generic [ref=e1466] [box=1822,4046,135,32]:
+                        - generic [ref=e1467] [box=1822,4046,135,15]: Toyota
+                        - generic [ref=e1468] [box=1822,4061,135,17]: Innova Hycross
+                      - generic [ref=e1469] [box=1822,4086,135,35]:
+                        - generic [ref=e1470] [box=1822,4086,135,17]: Rs. 19.59 Lakh
+                        - generic [ref=e1471] [box=1822,4106,135,15]: onwards
+                  - generic [ref=e1472] [box=1969,3941,1,192]: VS
+                  - generic [ref=e1476] [box=1970,3941,159,192]:
+                    - img "Maruti Suzuki Invicto" [ref=e1478] [box=1970,3941,159,89]
+                    - generic [ref=e1479] [box=1970,4030,159,91]:
+                      - generic [ref=e1480] [box=1982,4046,135,32]:
+                        - generic [ref=e1481] [box=1982,4046,135,15]: Maruti
+                        - generic [ref=e1482] [box=1982,4061,135,17]: Invicto
+                      - generic [ref=e1483] [box=1982,4086,135,35]:
+                        - generic [ref=e1484] [box=1982,4086,135,17]: Rs. 25.27 Lakh
+                        - generic [ref=e1485] [box=1982,4106,135,15]: onwards
+                - link "Compare Now" [ref=e1487] [cursor=pointer] [box=1822,4133,297,35]:
+                  - /url: compare-cars/toyota-innova-hycross-vs-maruti-suzuki-invicto/
+              - generic [ref=e1494] [box=2144,3940,323,245]:
+                - link "Kia Seltos Kia Seltos Rs. 11.25 Lakh onwards VS Hyundai Creta Hyundai Creta Rs. 10.96 Lakh onwards" [ref=e1495] [cursor=pointer] [box=2145,3941,320,192]:
+                  - /url: compare-cars/kia-seltos-vs-hyundai-creta/
+                  - generic [ref=e1496] [box=2145,3941,159,192]:
+                    - img "Kia Seltos" [ref=e1498] [box=2145,3941,159,89]
+                    - generic [ref=e1499] [box=2145,4030,159,91]:
+                      - generic [ref=e1500] [box=2157,4046,135,32]:
+                        - generic [ref=e1501] [box=2157,4046,135,15]: Kia
+                        - generic [ref=e1502] [box=2157,4061,135,17]: Seltos
+                      - generic [ref=e1503] [box=2157,4086,135,35]:
+                        - generic [ref=e1504] [box=2157,4086,135,17]: Rs. 11.25 Lakh
+                        - generic [ref=e1505] [box=2157,4106,135,15]: onwards
+                  - generic [ref=e1506] [box=2304,3941,1,192]: VS
+                  - generic [ref=e1510] [box=2305,3941,159,192]:
+                    - img "Hyundai Creta" [ref=e1512] [box=2305,3941,159,89]
+                    - generic [ref=e1513] [box=2305,4030,159,91]:
+                      - generic [ref=e1514] [box=2317,4046,135,32]:
+                        - generic [ref=e1515] [box=2317,4046,135,15]: Hyundai
+                        - generic [ref=e1516] [box=2317,4061,135,17]: Creta
+                      - generic [ref=e1517] [box=2317,4086,135,35]:
+                        - generic [ref=e1518] [box=2317,4086,135,17]: Rs. 10.96 Lakh
+                        - generic [ref=e1519] [box=2317,4106,135,15]: onwards
+                - link "Compare Now" [ref=e1521] [cursor=pointer] [box=2157,4133,297,35]:
+                  - /url: compare-cars/kia-seltos-vs-hyundai-creta/
+              - generic [ref=e1528] [box=2479,3940,323,245]:
+                - link "Mahindra XUV 7XO Mahindra XUV 7XO Rs. 13.99 Lakh onwards VS Tata Safari Tata Safari Rs. 13.40 Lakh onwards" [ref=e1529] [cursor=pointer] [box=2480,3941,320,192]:
+                  - /url: compare-cars/mahindra-xuv-7xo-vs-tata-safari/
+                  - generic [ref=e1530] [box=2480,3941,159,192]:
+                    - img "Mahindra XUV 7XO" [ref=e1532] [box=2480,3941,159,89]
+                    - generic [ref=e1533] [box=2480,4030,159,91]:
+                      - generic [ref=e1534] [box=2492,4046,135,32]:
+                        - generic [ref=e1535] [box=2492,4046,135,15]: Mahindra
+                        - generic [ref=e1536] [box=2492,4061,135,17]: XUV 7XO
+                      - generic [ref=e1537] [box=2492,4086,135,35]:
+                        - generic [ref=e1538] [box=2492,4086,135,17]: Rs. 13.99 Lakh
+                        - generic [ref=e1539] [box=2492,4106,135,15]: onwards
+                  - generic [ref=e1540] [box=2638,3941,1,192]: VS
+                  - generic [ref=e1544] [box=2639,3941,159,192]:
+                    - img "Tata Safari" [ref=e1546] [box=2639,3941,159,89]
+                    - generic [ref=e1547] [box=2639,4030,159,91]:
+                      - generic [ref=e1548] [box=2651,4046,135,32]:
+                        - generic [ref=e1549] [box=2651,4046,135,15]: Tata
+                        - generic [ref=e1550] [box=2651,4061,135,17]: Safari
+                      - generic [ref=e1551] [box=2651,4086,135,35]:
+                        - generic [ref=e1552] [box=2651,4086,135,17]: Rs. 13.40 Lakh
+                        - generic [ref=e1553] [box=2651,4106,135,15]: onwards
+                - link "Compare Now" [ref=e1555] [cursor=pointer] [box=2492,4133,297,35]:
+                  - /url: compare-cars/mahindra-xuv-7xo-vs-tata-safari/
+              - generic [ref=e1562] [box=2814,3940,323,245]:
+                - link "Maruti Suzuki Victoris Maruti Victoris Rs. 10.60 Lakh onwards VS Maruti Suzuki Grand Vitara Maruti Grand Vitara Rs. 10.77 Lakh onwards" [ref=e1563] [cursor=pointer] [box=2814,3941,320,192]:
+                  - /url: compare-cars/maruti-suzuki-victoris-vs-maruti-suzuki-grand-vitara/
+                  - generic [ref=e1564] [box=2814,3941,159,192]:
+                    - img "Maruti Suzuki Victoris" [ref=e1566] [box=2814,3941,159,89]
+                    - generic [ref=e1567] [box=2814,4030,159,91]:
+                      - generic [ref=e1568] [box=2826,4046,135,32]:
+                        - generic [ref=e1569] [box=2826,4046,135,15]: Maruti
+                        - generic [ref=e1570] [box=2826,4061,135,17]: Victoris
+                      - generic [ref=e1571] [box=2826,4086,135,35]:
+                        - generic [ref=e1572] [box=2826,4086,135,17]: Rs. 10.60 Lakh
+                        - generic [ref=e1573] [box=2826,4106,135,15]: onwards
+                  - generic [ref=e1574] [box=2973,3941,1,192]: VS
+                  - generic [ref=e1578] [box=2974,3941,159,192]:
+                    - img "Maruti Suzuki Grand Vitara" [ref=e1580] [box=2974,3941,159,89]
+                    - generic [ref=e1581] [box=2974,4030,159,91]:
+                      - generic [ref=e1582] [box=2986,4046,135,32]:
+                        - generic [ref=e1583] [box=2986,4046,135,15]: Maruti
+                        - generic [ref=e1584] [box=2986,4061,135,17]: Grand Vitara
+                      - generic [ref=e1585] [box=2986,4086,135,35]:
+                        - generic [ref=e1586] [box=2986,4086,135,17]: Rs. 10.77 Lakh
+                        - generic [ref=e1587] [box=2986,4106,135,15]: onwards
+                - link "Compare Now" [ref=e1589] [cursor=pointer] [box=2826,4133,297,35]:
+                  - /url: compare-cars/maruti-suzuki-victoris-vs-maruti-suzuki-grand-vitara/
+            - generic [ref=e1591] [cursor=pointer] [box=1108,4049,32,32]
+          - link "Compare Cars of Your Choice" [ref=e1594] [cursor=pointer] [box=136,4205,992,19]:
+            - /url: compare-cars/
+        - generic [ref=e1597] [box=136,4244,992,246]:
+          - heading "Used Cars By City" [level=2] [ref=e1599] [box=136,4264,992,27]
+          - generic [ref=e1601] [box=136,4307,992,163]:
+            - generic [ref=e1604] [box=130,4307,167,159]:
+              - generic [ref=e1608] [cursor=pointer] [box=136,4307,151,159]:
+                - generic [ref=e1609] [box=137,4324,150,82]:
+                  - img "Used Cars in Delhi NCR" [ref=e1611] [box=168,4324,88,50]
+                  - link "Delhi" [ref=e1612] [box=145,4389,134,17]:
+                    - /url: used/delhi/
+                - generic [ref=e1613] [box=137,4406,150,43]:
+                  - paragraph [ref=e1614] [box=145,4414,134,17]: 11,100+ Cars
+                  - paragraph [ref=e1615] [box=145,4435,134,15]: From Rs. 50,000
+              - generic [ref=e1619] [cursor=pointer] [box=304,4307,151,159]:
+                - generic [ref=e1620] [box=304,4324,150,82]:
+                  - img "Used Cars in Mumbai" [ref=e1622] [box=335,4324,88,50]
+                  - link "Mumbai" [ref=e1623] [box=312,4389,134,17]:
+                    - /url: used/mumbai/
+                - generic [ref=e1624] [box=304,4406,150,43]:
+                  - paragraph [ref=e1625] [box=312,4414,134,17]: 9,600+ Cars
+                  - paragraph [ref=e1626] [box=312,4435,134,15]: From Rs. 45,000
+              - generic [ref=e1630] [cursor=pointer] [box=471,4307,151,159]:
+                - generic [ref=e1631] [box=472,4324,150,82]:
+                  - img "Used Cars in Bangalore" [ref=e1633] [box=503,4324,88,50]
+                  - link "Bangalore" [ref=e1634] [box=480,4389,134,17]:
+                    - /url: used/bangalore/
+                - generic [ref=e1635] [box=472,4406,150,43]:
+                  - paragraph [ref=e1636] [box=480,4414,134,17]: 6,300+ Cars
+                  - paragraph [ref=e1637] [box=480,4435,134,15]: From Rs. 50,000
+              - generic [ref=e1641] [cursor=pointer] [box=638,4307,151,159]:
+                - generic [ref=e1642] [box=639,4324,150,82]:
+                  - img "Used Cars in Pune" [ref=e1644] [box=670,4324,88,50]
+                  - link "Pune" [ref=e1645] [box=647,4389,134,17]:
+                    - /url: used/pune/
+                - generic [ref=e1646] [box=639,4406,150,43]:
+                  - paragraph [ref=e1647] [box=647,4414,134,17]: 4,500+ Cars
+                  - paragraph [ref=e1648] [box=647,4435,134,15]: From Rs. 30,000
+              - generic [ref=e1652] [cursor=pointer] [box=806,4307,151,159]:
+                - generic [ref=e1653] [box=806,4324,150,82]:
+                  - img "Used Cars in Hyderabad" [ref=e1655] [box=837,4324,88,50]
+                  - link "Hyderabad" [ref=e1656] [box=814,4389,134,17]:
+                    - /url: used/hyderabad/
+                - generic [ref=e1657] [box=806,4406,150,43]:
+                  - paragraph [ref=e1658] [box=814,4414,134,17]: 5,000+ Cars
+                  - paragraph [ref=e1659] [box=814,4435,134,15]: From Rs. 35,000
+              - generic [ref=e1663] [cursor=pointer] [box=973,4307,151,159]:
+                - generic [ref=e1664] [box=974,4324,150,82]:
+                  - img "Used Cars in Ahmedabad" [ref=e1666] [box=1005,4324,88,50]
+                  - link "Ahmedabad" [ref=e1667] [box=982,4389,134,17]:
+                    - /url: used/ahmedabad/
+                - generic [ref=e1668] [box=974,4406,150,43]:
+                  - paragraph [ref=e1669] [box=982,4414,134,17]: 4,000+ Cars
+                  - paragraph [ref=e1670] [box=982,4435,134,15]: From Rs. 60,000
+              - generic [ref=e1674] [cursor=pointer] [box=1140,4307,151,159]:
+                - generic [ref=e1675] [box=1141,4324,150,82]:
+                  - img "Used Cars in Chennai" [ref=e1677] [box=1172,4324,88,50]
+                  - link "Chennai" [ref=e1678] [box=1149,4389,134,17]:
+                    - /url: used/chennai/
+                - generic [ref=e1679] [box=1141,4406,150,43]:
+                  - paragraph [ref=e1680] [box=1149,4414,134,17]: 4,000+ Cars
+                  - paragraph [ref=e1681] [box=1149,4435,134,15]: From Rs. 45,000
+              - generic [ref=e1685] [cursor=pointer] [box=1308,4307,151,159]:
+                - generic [ref=e1686] [box=1308,4324,150,82]:
+                  - img "Used Cars in Kolkata" [ref=e1688] [box=1339,4324,88,50]
+                  - link "Kolkata" [ref=e1689] [box=1316,4389,134,17]:
+                    - /url: used/kolkata/
+                - generic [ref=e1690] [box=1308,4406,150,43]:
+                  - paragraph [ref=e1691] [box=1316,4414,134,17]: 2,600+ Cars
+                  - paragraph [ref=e1692] [box=1316,4435,134,15]: From Rs. 40,000
+              - generic [ref=e1696] [cursor=pointer] [box=1475,4307,151,159]:
+                - generic [ref=e1697] [box=1476,4324,150,82]:
+                  - img "Used Cars in Lucknow" [ref=e1699] [box=1507,4324,88,50]
+                  - link "Lucknow" [ref=e1700] [box=1484,4389,134,17]:
+                    - /url: used/lucknow/
+                - generic [ref=e1701] [box=1476,4406,150,43]:
+                  - paragraph [ref=e1702] [box=1484,4414,134,17]: 1,900+ Cars
+                  - paragraph [ref=e1703] [box=1484,4435,134,15]: From Rs. 30,000
+              - generic [ref=e1707] [cursor=pointer] [box=1642,4307,151,159]:
+                - generic [ref=e1708] [box=1643,4324,150,82]:
+                  - img "Used Cars in Jaipur" [ref=e1710] [box=1674,4324,88,50]
+                  - link "Jaipur" [ref=e1711] [box=1651,4389,134,17]:
+                    - /url: used/jaipur/
+                - generic [ref=e1712] [box=1643,4406,150,43]:
+                  - paragraph [ref=e1713] [box=1651,4414,134,17]: 1,600+ Cars
+                  - paragraph [ref=e1714] [box=1651,4435,134,15]: From Rs. 60,000
+              - generic [ref=e1718] [cursor=pointer] [box=1810,4307,151,159]:
+                - generic [ref=e1719] [box=1810,4324,150,82]:
+                  - img "Used Cars in Gurgaon" [ref=e1721] [box=1841,4324,88,50]
+                  - link "Gurgaon" [ref=e1722] [box=1818,4389,134,17]:
+                    - /url: used/gurgaon/
+                - generic [ref=e1723] [box=1810,4406,150,43]:
+                  - paragraph [ref=e1724] [box=1818,4414,134,17]: 4,200+ Cars
+                  - paragraph [ref=e1725] [box=1818,4435,134,15]: From Rs. 55,000
+              - generic [ref=e1729] [cursor=pointer] [box=1977,4307,151,159]:
+                - generic [ref=e1730] [box=1978,4324,150,82]:
+                  - img "Used Cars in Kanpur" [ref=e1732] [box=2009,4324,88,50]
+                  - link "Kanpur" [ref=e1733] [box=1986,4389,134,17]:
+                    - /url: used/kanpur/
+                - generic [ref=e1734] [box=1978,4406,150,43]:
+                  - paragraph [ref=e1735] [box=1986,4414,134,17]: 700+ Cars
+                  - paragraph [ref=e1736] [box=1986,4435,134,15]: From Rs. 70,000
+              - generic [ref=e1740] [cursor=pointer] [box=2144,4307,151,159]:
+                - generic [ref=e1741] [box=2145,4324,150,82]:
+                  - img "Used Cars in Chandigarh" [ref=e1743] [box=2176,4324,88,50]
+                  - link "Chandigarh" [ref=e1744] [box=2153,4389,134,17]:
+                    - /url: used/chandigarh/
+                - generic [ref=e1745] [box=2145,4406,150,43]:
+                  - paragraph [ref=e1746] [box=2153,4414,134,17]: 900+ Cars
+                  - paragraph [ref=e1747] [box=2153,4435,134,15]: From Rs. 30,000
+              - generic [ref=e1751] [cursor=pointer] [box=2312,4307,151,159]:
+                - generic [ref=e1752] [box=2312,4324,150,82]:
+                  - img "Used Cars in Patna" [ref=e1754] [box=2343,4324,88,50]
+                  - link "Patna" [ref=e1755] [box=2320,4389,134,17]:
+                    - /url: used/patna/
+                - generic [ref=e1756] [box=2312,4406,150,43]:
+                  - paragraph [ref=e1757] [box=2320,4414,134,17]: 900+ Cars
+                  - paragraph [ref=e1758] [box=2320,4435,134,15]: From Rs. 50,000
+              - generic [ref=e1762] [cursor=pointer] [box=2479,4307,151,159]:
+                - generic [ref=e1763] [box=2480,4324,150,82]:
+                  - img "Used Cars in Ranchi" [ref=e1765] [box=2511,4324,88,50]
+                  - link "Ranchi" [ref=e1766] [box=2488,4389,134,17]:
+                    - /url: used/ranchi/
+                - generic [ref=e1767] [box=2480,4406,150,43]:
+                  - paragraph [ref=e1768] [box=2488,4414,134,17]: 400+ Cars
+                  - paragraph [ref=e1769] [box=2488,4435,134,15]: From Rs. 45,000
+              - generic [ref=e1773] [cursor=pointer] [box=2646,4307,155,159]:
+                - paragraph [ref=e1776] [box=2655,4371,138,31]: Could not find city you are looking for?
+                - link "Explore Cities" [ref=e1777] [box=2655,4414,138,17]:
+                  - /url: used/
+            - generic [ref=e1778] [cursor=pointer] [box=1108,4373,32,32]
+        - generic [ref=e1780] [box=136,4490,992,361]:
+          - heading "Popular Used Cars in India" [level=2] [ref=e1782] [box=136,4510,992,27]
+          - generic [ref=e1784] [box=136,4553,992,278]:
+            - generic [ref=e1788] [box=138,4553,988,432]:
+              - generic [ref=e1792] [cursor=pointer] [box=139,4553,485,127]:
+                - img "Hyundai Verna" [ref=e1794] [box=155,4569,144,81]
+                - generic [ref=e1795] [box=299,4569,322,95]:
+                  - link "Used Hyundai Verna" [ref=e1796] [box=307,4569,314,27]:
+                    - /url: used/hyundai-verna/
+                  - generic [ref=e1797] [box=307,4597,314,19]:
+                    - text: Rs. 6.79 Lakh
+                    - generic [ref=e1798] [box=399,4601,79,15]: Average Price
+                  - generic [ref=e1799] [box=307,4616,314,48]:
+                    - generic [ref=e1800] [box=307,4633,56,15]: "Explore in:"
+                    - list [ref=e1804] [box=371,4616,250,48]:
+                      - listitem [ref=e1805] [box=371,4628,62,24]:
+                        - generic "Used Hyundai Verna Cars in Delhi NCR" [ref=e1808] [box=383,4632,33,17]: Delhi
+                      - listitem [ref=e1809] [box=437,4628,84,24]:
+                        - generic "Used Hyundai Verna Cars in Mumbai" [ref=e1812] [box=453,4632,51,17]: Mumbai
+                      - listitem [ref=e1813] [box=525,4628,92,24]:
+                        - generic "Used Hyundai Verna Cars in Bangalore" [ref=e1816] [box=541,4632,63,17]: Bangalore
+              - generic [ref=e1820] [cursor=pointer] [box=641,4553,485,127]:
+                - img "Maruti Suzuki Alto 800" [ref=e1822] [box=657,4569,144,81]
+                - generic [ref=e1823] [box=801,4569,322,95]:
+                  - link "Used Maruti Suzuki Alto 800" [ref=e1824] [box=809,4569,314,27]:
+                    - /url: used/maruti-suzuki-alto-800/
+                  - generic [ref=e1825] [box=809,4597,314,19]:
+                    - text: Rs. 2.47 Lakh
+                    - generic [ref=e1826] [box=901,4601,79,15]: Average Price
+                  - generic [ref=e1827] [box=809,4616,314,48]:
+                    - generic [ref=e1828] [box=809,4633,56,15]: "Explore in:"
+                    - list [ref=e1832] [box=873,4616,250,48]:
+                      - listitem [ref=e1833] [box=873,4628,62,24]:
+                        - generic "Used Maruti Suzuki Alto 800 Cars in Delhi NCR" [ref=e1836] [box=885,4632,33,17]: Delhi
+                      - listitem [ref=e1837] [box=939,4628,84,24]:
+                        - generic "Used Maruti Suzuki Alto 800 Cars in Mumbai" [ref=e1840] [box=955,4632,51,17]: Mumbai
+                      - listitem [ref=e1841] [box=1027,4628,92,24]:
+                        - generic "Used Maruti Suzuki Alto 800 Cars in Bangalore" [ref=e1844] [box=1043,4632,63,17]: Bangalore
+              - generic [ref=e1848] [cursor=pointer] [box=139,4697,485,127]:
+                - img "Ford Endeavour" [ref=e1850] [box=155,4713,144,81]
+                - generic [ref=e1851] [box=299,4713,322,95]:
+                  - link "Used Ford Endeavour" [ref=e1852] [box=307,4713,314,27]:
+                    - /url: used/ford-endeavour/
+                  - generic [ref=e1853] [box=307,4741,314,19]:
+                    - text: Rs. 20.11 Lakh
+                    - generic [ref=e1854] [box=408,4745,79,15]: Average Price
+                  - generic [ref=e1855] [box=307,4760,314,48]:
+                    - generic [ref=e1856] [box=307,4777,56,15]: "Explore in:"
+                    - list [ref=e1860] [box=371,4760,250,48]:
+                      - listitem [ref=e1861] [box=371,4772,62,24]:
+                        - generic "Used Ford Endeavour Cars in Delhi NCR" [ref=e1864] [box=383,4776,33,17]: Delhi
+                      - listitem [ref=e1865] [box=437,4772,84,24]:
+                        - generic "Used Ford Endeavour Cars in Mumbai" [ref=e1868] [box=453,4776,51,17]: Mumbai
+                      - listitem [ref=e1869] [box=525,4772,92,24]:
+                        - generic "Used Ford Endeavour Cars in Bangalore" [ref=e1872] [box=541,4776,63,17]: Bangalore
+              - generic [ref=e1876] [cursor=pointer] [box=641,4697,485,127]:
+                - img "BMW 3-Series" [ref=e1878] [box=657,4713,144,81]
+                - generic [ref=e1879] [box=801,4713,322,95]:
+                  - link "Used BMW 3-Series" [ref=e1880] [box=809,4713,314,27]:
+                    - /url: used/bmw-3-series/
+                  - generic [ref=e1881] [box=809,4741,314,19]:
+                    - text: Rs. 18.71 Lakh
+                    - generic [ref=e1882] [box=910,4745,79,15]: Average Price
+                  - generic [ref=e1883] [box=809,4760,314,48]:
+                    - generic [ref=e1884] [box=809,4777,56,15]: "Explore in:"
+                    - list [ref=e1888] [box=873,4760,250,48]:
+                      - listitem [ref=e1889] [box=873,4772,62,24]:
+                        - generic "Used BMW 3-Series Cars in Delhi NCR" [ref=e1892] [box=885,4776,33,17]: Delhi
+                      - listitem [ref=e1893] [box=939,4772,84,24]:
+                        - generic "Used BMW 3-Series Cars in Mumbai" [ref=e1896] [box=955,4776,51,17]: Mumbai
+                      - listitem [ref=e1897] [box=1027,4772,92,24]:
+                        - generic "Used BMW 3-Series Cars in Bangalore" [ref=e1900] [box=1043,4776,63,17]: Bangalore
+              - generic [ref=e1904] [cursor=pointer] [box=139,4841,485,127]:
+                - img "Volkswagen Polo" [ref=e1906] [box=155,4857,144,81]
+                - generic [ref=e1907] [box=299,4857,322,95]:
+                  - link "Used Volkswagen Polo" [ref=e1908] [box=307,4857,314,27]:
+                    - /url: used/volkswagen-polo/
+                  - generic [ref=e1909] [box=307,4885,314,19]:
+                    - text: Rs. 4.43 Lakh
+                    - generic [ref=e1910] [box=399,4889,79,15]: Average Price
+                  - generic [ref=e1911] [box=307,4904,314,48]:
+                    - generic [ref=e1912] [box=307,4921,56,15]: "Explore in:"
+                    - list [ref=e1916] [box=371,4904,250,48]:
+                      - listitem [ref=e1917] [box=371,4916,62,24]:
+                        - generic "Used Volkswagen Polo Cars in Delhi NCR" [ref=e1920] [box=383,4920,33,17]: Delhi
+                      - listitem [ref=e1921] [box=437,4916,84,24]:
+                        - generic "Used Volkswagen Polo Cars in Mumbai" [ref=e1924] [box=453,4920,51,17]: Mumbai
+                      - listitem [ref=e1925] [box=525,4916,92,24]:
+                        - generic "Used Volkswagen Polo Cars in Bangalore" [ref=e1928] [box=541,4920,63,17]: Bangalore
+            - button "View More Used Cars" [ref=e1929] [cursor=pointer] [box=136,4813,992,18]
+        - generic [ref=e1932] [box=136,4851,992,523]:
+          - heading "Latest Car Updates" [level=2] [ref=e1934] [box=136,4871,992,27]
+          - generic [ref=e1936] [box=136,4905,992,449]:
+            - list [ref=e1939] [box=136,4905,992,51]:
+              - listitem [ref=e1940] [box=136,4905,84,51]:
+                - generic [ref=e1941] [cursor=pointer] [box=136,4905,80,51]: Car News
+              - listitem [ref=e1944] [box=225,4905,140,51]:
+                - generic [ref=e1945] [cursor=pointer] [box=229,4905,132,51]: Expert Reviews
+              - listitem [ref=e1947] [box=369,4905,64,51]:
+                - generic [ref=e1948] [cursor=pointer] [box=373,4905,60,51]: Videos
+            - generic [ref=e1953] [box=136,4973,992,381]:
+              - generic [ref=e1954] [box=136,4973,992,345]:
+                - generic [ref=e1957] [box=130,4973,335,341]:
+                  - link "Volkswagen Virtus facelift India Launch Tomorrow Volkswagen Virtus facelift India Launch Tomorrow By Desirazu Venkat 10 Dec 2026 This is a mid-life update for the Virtus sedan" [ref=e1961] [cursor=pointer] [box=137,4974,321,340]:
+                    - /url: news/volkswagen-virtus-facelift-india-launch-tomorrow/
+                    - img "Volkswagen Virtus facelift India Launch Tomorrow" [ref=e1963] [box=137,4974,321,181]
+                    - generic [ref=e1964] [box=137,5171,321,46]: Volkswagen Virtus facelift India Launch Tomorrow
+                    - paragraph [ref=e1965] [box=137,5225,321,15]:
+                      - generic [ref=e1966] [box=149,5225,111,15]: By Desirazu Venkat
+                      - time [ref=e1967] [box=373,5225,73,15]: 10 Dec 2026
+                    - generic [ref=e1968] [box=137,5252,321,46]: This is a mid-life update for the Virtus sedan
+                  - link "Tata Curvv Prices Hiked by Rs. 10,000 Tata Curvv Prices Hiked by Rs. 10,000 By Dwij Bhandut 10 Dec 2026 Lately, the Curvv has been updated with the Series X model lineup." [ref=e1972] [cursor=pointer] [box=472,4974,321,318]:
+                    - /url: news/tata-curvv-prices-hiked-by-rs-10000/
+                    - img "Tata Curvv Prices Hiked by Rs. 10,000" [ref=e1974] [box=472,4974,321,181]
+                    - generic [ref=e1975] [box=472,5171,321,24]: Tata Curvv Prices Hiked by Rs. 10,000
+                    - paragraph [ref=e1976] [box=472,5203,321,15]:
+                      - generic [ref=e1977] [box=484,5203,95,15]: By Dwij Bhandut
+                      - time [ref=e1978] [box=708,5203,73,15]: 10 Dec 2026
+                    - generic [ref=e1979] [box=472,5230,321,46]: Lately, the Curvv has been updated with the Series X model lineup.
+                  - link "BMW iX Production to End After Five Years BMW iX Production to End After Five Years By Jay Shah 10 Dec 2026 Production stops in December with no new orders undertaken." [ref=e1983] [cursor=pointer] [box=806,4974,321,340]:
+                    - /url: news/bmw-ix-production-to-end-after-five-years/
+                    - img "BMW iX Production to End After Five Years" [ref=e1985] [box=806,4974,321,181]
+                    - generic [ref=e1986] [box=806,5171,321,46]: BMW iX Production to End After Five Years
+                    - paragraph [ref=e1987] [box=806,5225,321,15]:
+                      - generic [ref=e1988] [box=818,5225,67,15]: By Jay Shah
+                      - time [ref=e1989] [box=1043,5225,73,15]: 10 Dec 2026
+                    - generic [ref=e1990] [box=806,5252,321,46]: Production stops in December with no new orders undertaken.
+                  - link "Kia Sorento Secures 5 Stars In Bharat NCAP Kia Sorento Secures 5 Stars In Bharat NCAP By Jay Shah 09 Dec 2026 Scores full marks in adult and child occupancy protection" [ref=e1994] [cursor=pointer] [box=1141,4974,321,340]:
+                    - /url: news/kia-sorento-secures-5-stars-in-bharat-ncap/
+                    - img "Kia Sorento Secures 5 Stars In Bharat NCAP" [ref=e1996] [box=1141,4974,321,181]
+                    - generic [ref=e1997] [box=1141,5171,321,46]: Kia Sorento Secures 5 Stars In Bharat NCAP
+                    - paragraph [ref=e1998] [box=1141,5225,321,15]:
+                      - generic [ref=e1999] [box=1153,5225,67,15]: By Jay Shah
+                      - time [ref=e2000] [box=1377,5225,73,15]: 09 Dec 2026
+                    - generic [ref=e2001] [box=1141,5252,321,46]: Scores full marks in adult and child occupancy protection
+                  - 'link "ICOTY 2027 Final 10 Revealed: Who Could Take Home the Crown? ICOTY 2027 Final 10 Revealed: Who Could Take Home the Crown? By CarWale Team 09 Dec 2026 ICOTY 2027 Final 10 Revealed: Who Could Take Home the Crown?" [ref=e2005] [cursor=pointer] [box=1476,4974,321,340]':
+                    - /url: news/icoty-2027-final-10-revealed-who-could-take-home-the-crown/
+                    - 'img "ICOTY 2027 Final 10 Revealed: Who Could Take Home the Crown?" [ref=e2007] [box=1476,4974,321,181]'
+                    - generic [ref=e2008] [box=1476,5171,321,46]: "ICOTY 2027 Final 10 Revealed: Who Could Take Home the Crown?"
+                    - paragraph [ref=e2009] [box=1476,5225,321,15]:
+                      - generic [ref=e2010] [box=1488,5225,101,15]: By CarWale Team
+                      - time [ref=e2011] [box=1712,5225,73,15]: 09 Dec 2026
+                    - generic [ref=e2012] [box=1476,5252,321,46]: "ICOTY 2027 Final 10 Revealed: Who Could Take Home the Crown?"
+                - generic [ref=e2013] [cursor=pointer] [box=1108,5130,32,32]
+              - button "All News" [ref=e2016] [cursor=pointer] [box=136,5335,79,19]
+  - contentinfo [ref=e2020] [box=0,5374,1265,380]:
+    - generic [ref=e2021] [box=128,5374,1008,205]:
+      - generic [ref=e2022] [box=136,5374,992,91]:
+        - generic [ref=e2024] [box=136,5416,190,15]:
+          - text: Language:English
+          - link "हिंदी" [ref=e2025] [cursor=pointer] [box=248,5416,39,15]:
+            - /url: hi/
+        - generic [ref=e2026] [box=342,5406,721,35]:
+          - link "About Us" [ref=e2028] [cursor=pointer] [box=403,5406,73,35]:
+            - /url: about-us/
+          - link "Careers" [ref=e2030] [cursor=pointer] [box=580,5406,65,35]:
+            - /url: career/
+          - link "Terms & Conditions" [ref=e2032] [cursor=pointer] [box=749,5406,131,35]:
+            - /url: used/sell/terms/
+          - link "Advertise" [ref=e2034] [cursor=pointer] [box=984,5406,75,35]:
+            - /url: contactus/
+      - generic [ref=e2036] [box=136,5466,992,113]:
+        - generic [ref=e2037] [box=136,5490,496,65]:
+          - generic [ref=e2038] [box=136,5490,496,15]: Connect with us
+          - generic [ref=e2039] [box=136,5505,496,40]:
+            - link "Facebook" [ref=e2040] [cursor=pointer] [box=136,5521,24,24]:
+              - /url: https://www.facebook.com/CarWale/
+            - link "Twitter" [ref=e2042] [cursor=pointer] [box=208,5521,24,24]:
+              - /url: https://twitter.com/carwale/
+            - link "YouTube" [ref=e2044] [cursor=pointer] [box=280,5521,24,24]:
+              - /url: https://www.youtube.com/user/CARWALE/featured
+            - link "LinkedIn" [ref=e2046] [cursor=pointer] [box=352,5521,24,24]:
+              - /url: https://in.linkedin.com/company/automotive-exchange-private-limited-carwale-com-
+            - link "Instagram" [ref=e2048] [cursor=pointer] [box=424,5521,24,24]:
+              - /url: https://www.instagram.com/carwaleindia/?hl=en
+        - generic [ref=e2050] [box=632,5490,496,65]:
+          - generic [ref=e2051] [box=632,5490,496,15]: Download Mobile App
+          - list [ref=e2052] [box=632,5521,496,34]:
+            - listitem [ref=e2053] [box=632,5521,100,34]:
+              - link [ref=e2054] [cursor=pointer] [box=632,5521,100,34]:
+                - /url: https://apps.apple.com/in/app/carwale-buy-new-used-cars/id910137745
+                - text: CarWale Android App
+                - img "Download CarWale iOS App" [ref=e2056] [box=632,5521,100,34]
+            - listitem [ref=e2057] [box=760,5521,112,34]:
+              - link [ref=e2058] [cursor=pointer] [box=760,5521,112,34]:
+                - /url: https://play.google.com/store/apps/details?id=com.carwale&referrer=utm_source%3DCarWaleMsite%26utm_medium%3DFooter%26utm_campaign=CarWale%2520MobilesiteFooter
+                - text: CarWale Android App
+                - img "Download CarWale Android App" [ref=e2060] [box=760,5521,112,34]
+    - list [ref=e2065] [box=318,5613,802,56]:
+      - listitem [ref=e2066] [box=318,5613,100,56]:
+        - generic [ref=e2067] [box=318,5613,100,56]: CarWale
+      - listitem [ref=e2068] [box=459,5613,100,56]:
+        - link "BikeWale" [ref=e2069] [cursor=pointer] [box=459,5613,100,56]:
+          - /url: https://www.bikewale.com/
+      - listitem [ref=e2070] [box=599,5613,100,56]:
+        - link "CarTrade" [ref=e2071] [cursor=pointer] [box=599,5613,100,56]:
+          - /url: https://www.cartrade.com/
+      - listitem [ref=e2072] [box=740,5613,100,56]:
+        - link "Mobility Outlook" [ref=e2073] [cursor=pointer] [box=740,5613,100,56]:
+          - /url: https://www.mobilityoutlook.com/
+      - listitem [ref=e2074] [box=880,5613,100,56]:
+        - link "OLX" [ref=e2075] [cursor=pointer] [box=880,5613,100,56]:
+          - /url: https://www.olx.in/
+      - listitem [ref=e2076] [box=1021,5613,100,56]:
+        - generic [ref=e2077] [box=1021,5613,100,56]: abSure
+    - generic [ref=e2079] [box=136,5707,992,47]:
+      - generic [ref=e2080] [box=136,5723,95,15]: ©CarTrade Tech.
+      - generic [ref=e2081] [box=930,5723,198,15]:
+        - link "Visitor Agreement" [ref=e2082] [cursor=pointer] [box=930,5723,105,15]:
+          - /url: visitor-agreement/
+        - text: "&"
+        - link "Privacy Policy" [ref=e2083] [cursor=pointer] [box=1049,5723,79,15]:
+          - /url: privacy-policy/

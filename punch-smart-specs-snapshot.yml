@@ -1,0 +1,1025 @@
+- generic [ref=f22e2] [box=0,0,1265,8766]:
+  - banner [ref=f22e4] [box=0,0,1265,56]:
+    - generic [ref=f22e5] [box=0,0,1265,56]:
+      - link [ref=f22e8] [cursor=pointer] [box=24,16,136,25]:
+        - /url: /
+        - img "CarWale" [ref=f22e9] [box=24,16,136,22]
+      - navigation [ref=f22e10] [box=272,0,480,56]:
+        - list [ref=f22e11] [box=272,0,404,56]:
+          - listitem [ref=f22e12] [box=272,0,77,56]:
+            - generic [ref=f22e13] [cursor=pointer] [box=272,2,77,54]: NEW CARS
+          - listitem [ref=f22e14] [box=409,0,80,56]:
+            - generic [ref=f22e15] [cursor=pointer] [box=409,2,80,54]: USED CARS
+          - listitem [ref=f22e16] [box=549,0,126,56]:
+            - generic [ref=f22e17] [cursor=pointer] [box=549,2,126,54]: REVIEWS & NEWS
+      - generic [ref=f22e18] [box=776,6,465,45]:
+        - generic "Search" [ref=f22e19] [cursor=pointer] [box=776,6,317,45]:
+          - textbox "Input field" [ref=f22e24] [box=776,6,317,45]:
+            - /placeholder: Search
+        - button "Theme" [ref=f22e2974] [cursor=pointer] [box=1117,15,24,27]
+        - generic "Location" [ref=f22e29] [cursor=pointer] [box=1165,15,24,27]
+        - generic [ref=f22e33] [cursor=pointer] [box=1217,15,24,27]
+  - main [ref=f22e35] [box=0,84,1265,8302]:
+    - generic [ref=f22e38] [box=136,84,992,8302]:
+      - iframe [ref=f22e3068] [box=268,84,728,90]:
+        - /baseURI: https://d508d7684d7dd5a8902a6ade54f27f39.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html
+        - generic [ref=f35e2] [box=0,0,728,90]:
+          - link [ref=f35e4] [cursor=pointer] [box=0,0,728,90]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsuKxJt8weeBQlfAasP2D_gtjKoC8YvCPFAz0JFCOgprv0iLFFlJbWdFm0B-QJCwdrLY0n_tXRlM2gxa8YAM5kG_Y2Mhyq76lJ-n4tZr-_ishES4CCUgPAErS9hpnCneJt8C6KWyAyFHi9Th5_y_t3N4I__7ljPEb9sbYR0xGERsyHH0jiX_rGkQXtd6UT8mwTzIcChPd49_yIwDG7oid1HRvbSxnJqtNk8ZG7Oh2tRxdn5GXMadS4WKErGczD45_VEjD_QL0_SBbMH1sgbvkP_cVBmOBfPnH0-rCAo-E-JRPmxabxdEnsvCeVsIbv5KjqvtP1OnjaNp1iRFepxbhriAhyq6jXpPXEBHP2segXfD6nbdSsQHTUMMX3s2nmV6DoRsq6-lYERzPg6UmwuAKWQ4SMTN264Sxya0BXDPic-WpYiDaA-nuZC0zJG9Qu5IgCAFBbzk06x0pFWNZpTTjFyOVEkHsc4MNdSzVO4SfXwNTn7kU7udmWOhuLnxOS2fpRY24UcjhdzPUEXrTbb9ki6kGiBSgglm6hqywX3fIVIKfc3Rrgo2fPzZG9cIykHwwtPRutpiJ7euVXspuB7ohsWYjt4rXjeWw7X2A4u7Mmj9vumNp5SYf3czwrE-KntGbGfRnC3HgOdEjWqpVVgurHwtWvIfQBXvLiKmcx1xhw3oLPYS9qGfDe-p9uKN-h3XYVTXo3OuYZZg92x7rr1esD1fclM9MegOaSwZP0F5mR0in-5DYOeh3zq8iwf_PqfkdrzlzlydQBpwkeGfPxGnGsdLglCuQQWfOosU1jvpLIGTCNbc7pc51zrJ85KvuUp60fTbAXTfL9VSvewC3DoETIikLvKi2Ov0Vkq3vo6vARSludGlkd94YTueO110W8JhgOSH67tHxUeSZSbkcAAgezYtL9Q3Vv6jnH4I2AeosJDTtf9M5FIK4-6sThzPJQffaHVurtL2iLsjR6skHTiK-L3gF9eSUdmDM_0PS273wQnllIt-C0byuYNGo4Mb7ALr9Qrk4AaE7sXz9QYetFvYRndm3W3FOWViA-yAAN25NlWNv0nxpTzo734pCSQtSbh5ewfdwKhCz5vPwvc6vv6d4o1IHqCVGkMKkY6cqG0dB8y1nqItbmAxLqcpCQ_qfhW8bYLvYTosoyeJ4SDnT_VsEAt94sJa8RMnbpSC2rahMJEPf6MZdVjlYsPfdqPVweJ2zj2reBrxGNkuC73basQG4kK7E3EkkiS3zDDRRbXpn8-VGnAqwzlU68QWm_vjRP0eMafnr8ExwnPrBP51up1o0flDntn7rP5pE0t3DZ_wvotL8BzX3mPvL3Zm4ZGHJspLdUgAdvQFzxzxYHB2PQhte95OpnIHe_DfWo2z_uYpOUJlphk-UrOCWYqtFDzj59VyH4k_0116yvxWTmWJ_SP5HKlfkx6z6fG4KfkCVYCPLiJGGqmfD4jjZPyWdJSetMv5xqN7aj8ejMnDM-1FMvrthMUEnDLQPIeNYxF88GRaTUnHPslJonDdTAXqrLbKSPY9qBM9mNSAUWyZuFHMTI5bEZI-5B3VT669ar7hbZ-rbKcSRMu8EbK_3tHiMAvVfaFFIa98bUFmPsMMJFGbVLDOYfwm-h5l0v6ukImqwL9IlLIt24gbu2TQdQ4IG0XzRH7ftxW5zHtTo6vZXifuADX0Lu1qE2QrkAT41crZCO4GXGM4fF-MZXBi3JcCbmArbXxfagqdarjKu1FM93r1hLO4ZdfOU3ojJ7bWHVNglmurD_Q4oF5XpYrNb959b2soZG3iIDcSi7TiHcvy99ZM0jdotNSPe26I2wtdBnjXjobqH52fxgi0JaY93KBNi4wB8AoFhAzlJVftSTrXGkbTOXEi1XEtpYQ0rI-Hr4tACxJsEF6-HpKYcUupkjRvm1FTdCda4VKb7TYF_QXyWbvK8rcsQoULjalzrpEHzpnpH4AYK9phVjvXwy2uhCFweMBb7-7UEqfJkP62grt75H8y7L1rb6iBsqPqY4rtlxx2CA2ocutXyZj3wkv7VaXAtLa_zCWFE2suwnKsP4SGD8jnvK_vmyNwGq1hQqRF_yqxmsqZIrtn_S3QP5Pa-m-P8v7-eI11JmTAzYkkYbILEA&sai=AMfl-YTlwd_jYzeWofqosU2pBF8D7rtoynnnAjRXYjgV-PoTPbs8mpdtVdagdDL5suYJ5KkxC6jQWeMfTcutyaR9DKM0x6ztLXjAaQPfhTgX1l9srkDhR2y0bGi2fIwAdFg__9ORpW58GXpt9Tt0w6h_fLIKBw_I8_nUzb08Dyp0c9koer2DNrUHX6RP-TN3yKeDNGHr8N-z1yFFt6_DvFskmPeKC0ydHOFe2Gp6dhFckLGQ0FYtn2Nbdv4aGgdf571pMcKJYxHpp1-79JsEPTRmiJ-KQGxG1mF7HWV3Hdc65oyu-HGS9xSR3DgZasupmMV9n9zPsEmpGni_xVkVnNMd6Rao3GSamc2lv6c_Vxf3dEb10LmVnOyI4gyanPFPRF6BFP5M8W7NIZk0AKZJkmpDxT87WY07lzljX_EscGVxL6qhgQg_SHpu-lLnLbLgDzNPo0MA38vk6M9eAe-gCozb6FOmemDV_S6IN6qgMAQ1PAT2Dp2qTPzVvlwD-bzAuXRO1hQ548i1JqDD2qwN8ojkjXBWvIq7CZJ12OQX4IcpS4kScUrpymKS5X4Kzr-Td0fNpbpIgZNd6b33IFIgUM0G8tO4qOK2OelxdXROCBLpzXDo6OQ4wLz-9w_9h_yQdPCSjRHh5iBPXjAQN5Kh_YYGjoBC2ZkrdDifc43vT04NnGd1uGcraN5iHLq8CW7mnb7LL8NjHo6LE8IOtO0kCYyGMmw9IuVFtgCaiFtXB1b53oPLbfC6EDzDHagtr2iIRV3WS4sAHjKkIEk6f2CxCem8V83mOsRqDMj8m5WlrM-2JGLGv48h3rM3uOCltOeOM55aW9X3V-lnXtjjYz-fXfcBkkm7iH0bW6co5WNfHrtLPd3UZX5xpJhMpgm67_aHbf02CFgGYvw1-dikNeoTS6HBy8XlWZAUwGGVDqF5AqI&sig=Cg0ArKJSzFvvZKqV-L-2&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://business.google.com/in/start/google-ads/lg/test/sfa/%3Fsubid%3Din-en-adon-awa-dis-a-ahns!o3~AMsySZaUrwdxB-FWEogKDDPPoPHo~437188663~630630012~244706449~OPTID-8073248%26utm_source%3Dawa%26utm_medium%3Ddv360%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23404342702
+            - img "Advertisement" [ref=f35e5] [box=0,0,728,90]
+          - generic [ref=f35e6] [box=687,0,41,25]:
+            - generic [box=727,1,0,15]:
+              - generic [ref=f35e7] [cursor=pointer] [box=696,1,15,15]
+              - button [ref=f35e12] [cursor=pointer] [box=712,1,15,15]
+      - region "Tata Punch Smart" [ref=f22e42] [box=136,174,992,519]:
+        - generic [ref=f22e43] [box=136,186,992,39]:
+          - heading "Tata Punch Smart" [level=1] [ref=f22e48] [box=136,194,203,31]
+          - generic [ref=f22e52] [box=905,196,210,19]:
+            - generic [ref=f22e53] [box=905,196,130,19]:
+              - generic [ref=f22e54] [box=909,196,22,19]: "4.6"
+              - generic [ref=f22e56] [box=931,198,104,15]: User Rating (106)
+            - button "Rate & Win" [ref=f22e57] [cursor=pointer] [box=1051,198,65,15]
+        - generic [ref=f22e61] [box=136,233,992,39]:
+          - generic [ref=f22e63] [box=136,233,992,39]:
+            - generic [ref=f22e64] [box=136,233,992,39]: The base variant of Tata Punch is Punch Smart. Punch Smart is available in 2 variants offered in Petrol and CNG with Manual transmission. Punch Smart price starts at Rs. 6.86 Lakh and goes up to Rs. 7.91 Lakh. The EMI for Punch Smart starts from Rs. 13,119. The key features available in Punch Smart are 7-inch touchscreen, LED DRLs, Steering audio controls, All power windows, Rear parcel tray. Punch Smart delivers a mileage of 18 kmpl for Petrol Manual 1199 cc and 24 km/kg for CNG Manual 1199 cc as per the owners.
+            - generic [ref=f22e65] [box=136,283,992,22]:
+              - text: "Punch Smart Price and Specs:"
+              - table "Punch Smart Price and Specs:" [ref=f22e68] [box=137,314,991,396]:
+                - caption [ref=f22e69] [box=136,357,1,1]: "Punch Smart Price and Specs:"
+                - rowgroup [ref=f22e70] [box=137,314,991,44]:
+                  - row "Variant Smart Petrol 5 Speed Manual Smart CNG 5 Speed Manual" [ref=f22e71] [box=137,314,991,44]:
+                    - columnheader "Variant" [ref=f22e72] [box=137,314,318,44]
+                    - columnheader "Smart Petrol 5 Speed Manual" [ref=f22e73] [box=455,314,343,44]
+                    - columnheader "Smart CNG 5 Speed Manual" [ref=f22e74] [box=798,314,330,44]
+                - rowgroup [ref=f22e75] [box=137,358,991,352]:
+                  - row "Transmission Manual Manual" [ref=f22e76] [box=137,358,991,44]:
+                    - rowheader "Transmission" [ref=f22e77] [box=137,358,318,44]
+                    - cell "Manual" [ref=f22e78] [box=455,358,343,44]
+                    - cell "Manual" [ref=f22e79] [box=798,358,330,44]
+                  - row "Fuel type Petrol CNG" [ref=f22e80] [box=137,402,991,44]:
+                    - rowheader "Fuel type" [ref=f22e81] [box=137,402,318,44]
+                    - cell "Petrol" [ref=f22e82] [box=455,402,343,44]
+                    - cell "CNG" [ref=f22e83] [box=798,402,330,44]
+                  - row "Engine 1199 cc 1199 cc" [ref=f22e84] [box=137,446,991,44]:
+                    - rowheader "Engine" [ref=f22e85] [box=137,446,318,44]
+                    - cell "1199 cc" [ref=f22e86] [box=455,446,343,44]
+                    - cell "1199 cc" [ref=f22e87] [box=798,446,330,44]
+                  - row "Ex-Showroom Price Rs. 5.80 Lakh Rs. 6.90 Lakh" [ref=f22e88] [box=137,490,991,44]:
+                    - rowheader "Ex-Showroom Price" [ref=f22e89] [box=137,490,318,44]
+                    - cell "Rs. 5.80 Lakh" [ref=f22e90] [box=455,490,343,44]
+                    - cell "Rs. 6.90 Lakh" [ref=f22e91] [box=798,490,330,44]
+                  - row "On-Road Price, Mumbai Rs. 6.86 Lakh Rs. 7.91 Lakh" [ref=f22e92] [box=137,534,991,44]:
+                    - rowheader "On-Road Price, Mumbai" [ref=f22e93] [box=137,534,318,44]
+                    - cell "Rs. 6.86 Lakh" [ref=f22e94] [box=455,534,343,44]
+                    - cell "Rs. 7.91 Lakh" [ref=f22e95] [box=798,534,330,44]
+                  - row "On-Road Price, Delhi Rs. 6.48 Lakh Rs. 7.87 Lakh" [ref=f22e96] [box=137,578,991,44]:
+                    - rowheader "On-Road Price, Delhi" [ref=f22e97] [box=137,578,318,44]
+                    - cell "Rs. 6.48 Lakh" [ref=f22e98] [box=455,578,343,44]
+                    - cell "Rs. 7.87 Lakh" [ref=f22e99] [box=798,578,330,44]
+                  - row "On-Road Price, Bangalore Rs. 7.03 Lakh Rs. 8.33 Lakh" [ref=f22e100] [box=137,622,991,44]:
+                    - rowheader "On-Road Price, Bangalore" [ref=f22e101] [box=137,622,318,44]
+                    - cell "Rs. 7.03 Lakh" [ref=f22e102] [box=455,622,343,44]
+                    - cell "Rs. 8.33 Lakh" [ref=f22e103] [box=798,622,330,44]
+                  - row "On-Road Price, Hyderabad Rs. 7.02 Lakh Rs. 8.32 Lakh" [ref=f22e104] [box=137,666,991,44]:
+                    - rowheader "On-Road Price, Hyderabad" [ref=f22e105] [box=137,666,318,44]
+                    - cell "Rs. 7.02 Lakh" [ref=f22e106] [box=455,666,343,44]
+                    - cell "Rs. 8.32 Lakh" [ref=f22e107] [box=798,666,330,44]
+          - button "...more" [ref=f22e2981] [cursor=pointer] [box=1035,255,93,17]
+        - list [ref=f22e111] [box=136,279,992,51]:
+          - listitem [ref=f22e112] [box=136,279,60,51]:
+            - link "Punch" [ref=f22e113] [cursor=pointer] [box=136,279,56,51]:
+              - /url: /tata-cars/punch/
+              - generic "Tata Punch" [ref=f22e115] [box=136,279,56,51]: Punch
+          - listitem [ref=f22e116] [box=200,279,105,51]:
+            - link "360° View" [ref=f22e117] [cursor=pointer] [box=204,279,97,51]:
+              - /url: /tata-cars/punch/360-view/
+              - generic "360° View" [ref=f22e119] [box=204,279,97,51]
+          - listitem [ref=f22e121] [box=309,279,77,51]:
+            - generic "Punch Smart Petrol 5 Speed Manual Offers" [ref=f22e123] [cursor=pointer] [box=313,279,69,51]: Offers
+          - listitem [ref=f22e124] [box=391,279,151,51]:
+            - generic "Punch Smart Petrol 5 Speed Manual Specs & Features" [ref=f22e126] [cursor=pointer] [box=395,279,143,51]: Specs & Features
+          - listitem [ref=f22e127] [box=546,279,91,51]:
+            - generic "Punch Smart Petrol 5 Speed Manual Variants" [ref=f22e129] [cursor=pointer] [box=550,279,83,51]: Variants
+          - listitem [ref=f22e130] [box=640,279,87,51]:
+            - generic "Punch Smart Petrol 5 Speed Manual Colours" [ref=f22e132] [cursor=pointer] [box=644,279,79,51]: Colours
+          - listitem [ref=f22e134] [box=731,279,111,51]:
+            - generic "Punch Smart Petrol 5 Speed Manual User Reviews" [ref=f22e136] [cursor=pointer] [box=735,279,107,51]: User Reviews
+        - generic [ref=f22e137] [box=136,347,992,333]:
+          - generic [ref=f22e138] [box=137,348,495,332]:
+            - generic [ref=f22e140] [box=137,348,483,272]:
+              - generic [ref=f22e143] [box=137,348,483,272]:
+                - img "Tata Punch Smart Petrol 5 Speed Manual" [ref=f22e150] [cursor=pointer] [box=137,348,483,272]
+                - generic [ref=f22e154] [cursor=pointer] [box=620,348,483,272]:
+                  - img "Tata Punch Right Front Three Quarter" [ref=f22e157] [box=620,348,483,272]
+                  - generic [ref=f22e158] [box=640,597,92,23]: Shot for Smart
+                - generic [ref=f22e168] [cursor=pointer] [box=1587,348,483,272]:
+                  - img "Tata Punch Left Rear Three Quarter" [ref=f22e171] [box=1587,348,483,272]
+                  - generic [ref=f22e172] [box=1607,597,92,23]: Shot for Smart
+                - generic [ref=f22e177] [box=2070,348,483,272]:
+                  - img "Tata Punch Facelift Turbo Petrol & CNG AMT Driven" [ref=f22e179] [box=2070,348,483,272]
+                  - generic [box=2312,484,0,0]:
+                    - generic [box=2312,484,0,0]:
+                      - img "youtube-icon" [box=2312,484,0,0]
+                - generic [ref=f22e183] [cursor=pointer] [box=2554,348,483,272]:
+                  - img "Tata Punch Dashboard" [ref=f22e186] [box=2554,348,483,272]
+                  - generic [ref=f22e187] [box=2574,597,92,23]: Shot for Smart
+                - generic [ref=f22e191] [cursor=pointer] [box=3037,348,483,272]:
+                  - img "Tata Punch Front Row Seats" [ref=f22e194] [box=3037,348,483,272]
+                  - generic [ref=f22e195] [box=3057,597,92,23]: Shot for Smart
+                - img "Tata Punch Facelift Bootspace" [ref=f22e202] [cursor=pointer] [box=3520,348,483,272]
+              - generic [ref=f22e203] [cursor=pointer] [box=600,468,32,32]
+            - generic [ref=f22e206] [box=157,636,463,44]:
+              - link "Colours" [ref=f22e207] [cursor=pointer] [box=157,636,116,24]:
+                - /url: /tata-cars/punch/colours/
+              - link "Images" [ref=f22e211] [cursor=pointer] [box=273,636,116,24]:
+                - /url: /tata-cars/punch/images/
+              - link "View" [ref=f22e215] [cursor=pointer] [box=389,636,116,24]:
+                - /url: /tata-cars/punch/360-view/
+          - generic [ref=f22e219] [box=632,348,495,312]:
+            - generic [ref=f22e220] [box=644,348,483,238]:
+              - generic [ref=f22e224] [cursor=pointer] [box=665,364,207,47]:
+                - generic [ref=f22e225] [box=665,364,207,19]: Variant
+                - generic [ref=f22e226] [box=665,391,207,19]: Smart Petrol 5 Speed Manual
+              - generic [ref=f22e229] [box=644,447,483,53]:
+                - generic [ref=f22e230] [box=660,447,282,27]:
+                  - generic [ref=f22e231] [box=660,447,128,27]: Rs. 6.86 Lakh
+                  - link "Punch On Road Price" [ref=f22e233] [cursor=pointer] [box=805,455,138,18]:
+                    - /url: /tata-cars/punch/price-in-mumbai/
+                - generic [ref=f22e236] [box=660,482,174,19]:
+                  - text: On-Road Price,
+                  - generic [ref=f22e237] [cursor=pointer] [box=764,482,70,19]: Mumbai
+              - generic [ref=f22e240] [box=644,521,463,65]:
+                - generic [ref=f22e241] [box=656,533,145,41]:
+                  - generic [ref=f22e242] [box=668,533,133,19]: Calculate your EMI
+                  - button "EMI Calculator" [ref=f22e244] [cursor=pointer] [box=668,552,100,22]
+                - button "Get EMI Offers" [ref=f22e2988] [cursor=pointer] [box=954,533,141,32]:
+                  - button "Get EMI Offers" [ref=f22e2989] [box=954,533,141,32]
+            - button "Get Year End Offers" [ref=f22e2990] [cursor=pointer] [box=644,606,314,48]
+      - generic [ref=f22e249] [box=130,693,1004,7660]:
+        - generic [ref=f22e250] [box=130,709,669,7644]:
+          - region "Contact Carwale Dealer" [ref=f22e251] [box=138,721,653,142]:
+            - generic [ref=f22e252] [box=138,721,653,142]:
+              - generic [ref=f22e253] [box=159,741,424,100]:
+                - img "Get Assistance" [ref=f22e256] [box=159,767,48,48]
+                - generic [ref=f22e257] [box=207,741,376,100]:
+                  - generic [ref=f22e258] [box=215,741,368,22]: Contact Carwale Dealer
+                  - generic [ref=f22e259] [box=215,763,368,26]: 022-41357346
+                  - generic [ref=f22e262] [box=215,793,368,48]: Get in touch for the best buying option from your authorized dealer
+              - button "Get Year End Offers" [ref=f22e2992] [cursor=pointer] [box=599,771,172,40]
+          - region "Choose the New Aircross X!" [ref=f22e2993] [box=138,894,653,429]:
+            - generic [ref=f22e2994] [box=138,894,653,429]:
+              - generic [ref=f22e2995] [box=763,903,20,15]: Ad
+              - link "Choose the New Aircross X! Citroen Aircross X Citroen Aircross X Rs. 8.89 Lakh onwards Avg. Ex-Showroom price" [ref=f22e2996] [cursor=pointer] [box=159,911,612,116]:
+                - /url: /citroen-cars/aircross-x/
+                - generic [ref=f22e2997] [box=159,911,612,19]: Choose the New Aircross X!
+                - generic [ref=f22e2998] [box=159,942,612,68]:
+                  - img "Citroen Aircross X" [ref=f22e3001] [box=159,942,120,68]
+                  - generic [ref=f22e3002] [box=299,942,140,68]:
+                    - generic [ref=f22e3003] [box=299,942,140,18]: Citroen Aircross X
+                    - paragraph [ref=f22e3005] [box=299,968,140,18]:
+                      - text: Rs. 8.89 Lakh
+                      - generic [ref=f22e3006] [box=390,970,49,15]: onwards
+                    - generic [ref=f22e3007] [box=299,990,140,15]: Avg. Ex-Showroom price
+              - paragraph [ref=f22e3008] [box=159,1042,612,18]: More Space, Safety & Value in 1 SUV
+              - generic [ref=f22e3009] [box=159,1068,632,182]:
+                - generic [ref=f22e3012] [box=153,1068,277,182]:
+                  - generic [ref=f22e3016] [box=160,1069,264,181]:
+                    - img "https://imgd.aeplcdn.com/0x0/media/cw/m8dpl7b_2038204.jpg" [ref=f22e3018] [box=160,1069,264,149]
+                    - generic [ref=f22e3019] [box=160,1218,264,32]: Up to ₹3.45L in Benefits Today*
+                  - generic [ref=f22e3023] [box=437,1069,264,181]:
+                    - img "https://imgd.aeplcdn.com/0x0/media/cw/a79pl7b_2038206.jpg" [ref=f22e3025] [box=437,1069,264,149]
+                    - generic [ref=f22e3026] [box=437,1218,264,32]: Get ₹70K via CarWale Kawach*
+                  - generic [ref=f22e3030] [box=714,1069,264,180]:
+                    - img "https://imgd.aeplcdn.com/0x0/media/cw/3ygpl7b_2038208.jpg" [ref=f22e3032] [box=714,1069,264,149]
+                    - generic [ref=f22e3033] [box=714,1218,264,31]: 200 mm Ground Clearance
+                  - generic [ref=f22e3037] [box=992,1069,264,180]:
+                    - img "https://imgd.aeplcdn.com/0x0/media/cw/f9ipl7b_2038210.jpg" [ref=f22e3039] [box=992,1069,264,149]
+                    - generic [ref=f22e3040] [box=992,1218,264,31]: 6 Airbags Standard
+                  - generic [ref=f22e3044] [box=1269,1069,264,180]:
+                    - img "https://imgd.aeplcdn.com/0x0/media/cw/jujpl7b_2038212.jpg" [ref=f22e3046] [box=1269,1069,264,149]
+                    - generic [ref=f22e3047] [box=1269,1218,264,31]: "5 or 7 Seats: Space for Everyone"
+                - generic [ref=f22e3048] [cursor=pointer] [box=771,1143,32,32]
+              - button "Get Offers" [ref=f22e3052] [cursor=pointer] [box=151,1262,628,40]
+          - generic [ref=f22e302] [box=138,1351,653,2627]:
+            - heading "Punch Smart Specifications & Features" [level=2] [ref=f22e306] [box=138,1371,653,27]
+            - generic [ref=f22e307] [box=138,1398,653,2560]:
+              - generic [ref=f22e311] [box=138,1406,261,18]:
+                - generic [ref=f22e312] [box=138,1406,245,18]: "Variant: Smart Petrol 5 Speed Manual"
+                - img [aria-hidden] [ref=f22e313] [cursor=pointer] [box=388,1412,12,12]
+              - generic [ref=f22e316] [box=138,1426,653,2532]:
+                - list [ref=f22e319] [box=138,1426,653,52]:
+                  - listitem [ref=f22e320] [box=138,1426,100,52]:
+                    - generic [ref=f22e321] [cursor=pointer] [box=138,1426,96,52]: Specification
+                  - listitem [ref=f22e325] [box=239,1426,74,52]:
+                    - generic [ref=f22e326] [cursor=pointer] [box=243,1426,66,52]: Safety
+                  - listitem [ref=f22e329] [box=312,1426,74,52]:
+                    - generic [ref=f22e330] [cursor=pointer] [box=316,1426,70,52]: Features
+                - textbox "Input field" [ref=f22e340] [box=138,1492,653,45]:
+                  - /placeholder: Search a spec or feature e.g.- Sunroof
+                - generic [ref=f22e341] [box=138,1550,653,1233]:
+                  - heading "Specification" [level=3] [ref=f22e345] [box=146,1550,171,60]
+                  - generic [ref=f22e347] [box=138,1610,653,685]:
+                    - generic [ref=f22e348] [cursor=pointer] [box=138,1610,653,62]: Engine Performance (11)
+                    - generic [ref=f22e354] [box=138,1676,653,619]:
+                      - generic [ref=f22e355] [box=154,1676,621,572]:
+                        - generic [ref=f22e357] [box=163,1689,580,19]
+                        - generic [ref=f22e363] [box=163,1738,580,19]
+                        - generic [ref=f22e369] [box=163,1786,580,19]
+                        - generic [ref=f22e375] [box=163,1835,580,19]
+                        - generic [ref=f22e381] [box=163,1884,580,19]
+                        - generic [ref=f22e387] [box=163,1932,580,19]
+                        - generic [ref=f22e393] [box=163,1981,580,36]
+                        - generic [ref=f22e399] [box=163,2042,580,36]
+                        - generic [ref=f22e405] [box=163,2102,580,19]
+                        - generic [ref=f22e411] [box=163,2151,580,36]
+                        - generic [ref=f22e417] [box=163,2212,580,19]
+                      - generic [ref=f22e423] [box=154,2248,637,47]:
+                        - img "Report Incorrect Specs or Features" [ref=f22e426] [box=154,2268,12,12]
+                        - generic [ref=f22e427] [box=170,2264,174,15]: Report incorrect specifications
+                  - generic [ref=f22e429] [box=138,2296,653,175]:
+                    - generic [ref=f22e430] [cursor=pointer] [box=138,2296,653,62]: Battery Charging & Range (1)
+                    - generic [ref=f22e436] [box=138,2362,653,109]:
+                      - generic [ref=f22e439] [box=163,2374,580,36]:
+                        - generic [ref=f22e440] [box=163,2374,160,36]: Pure Electric Driving Mode
+                        - generic [ref=f22e441] [box=343,2383,400,19]: "No"
+                      - generic [ref=f22e445] [box=154,2423,637,47]:
+                        - img "Report Incorrect Specs or Features" [ref=f22e448] [box=154,2442,12,12]
+                        - generic [ref=f22e449] [box=170,2439,174,15]: Report incorrect specifications
+                  - generic [ref=f22e451] [box=138,2470,653,63]:
+                    - generic [ref=f22e452] [cursor=pointer] [box=138,2470,653,62]: Transmission & Drivetrain (5)
+                    - generic [ref=f22e457] [box=138,2536,653,291]:
+                      - generic [ref=f22e458] [box=154,2536,621,244]:
+                        - generic [ref=f22e460] [box=163,2549,580,19]
+                        - generic [ref=f22e466] [box=163,2598,580,19]
+                        - generic [ref=f22e472] [box=163,2646,580,19]
+                        - generic [ref=f22e478] [box=163,2695,580,19]
+                        - generic [ref=f22e484] [box=163,2744,580,19]
+                      - generic [ref=f22e489] [box=138,2780,653,47]: Report incorrect specifications
+                  - generic [ref=f22e496] [box=138,2533,653,63]:
+                    - generic [ref=f22e497] [cursor=pointer] [box=138,2533,653,62]: Suspension (3)
+                    - generic [ref=f22e502] [box=138,2599,653,235]:
+                      - generic [ref=f22e503] [box=154,2599,621,188]:
+                        - generic [ref=f22e505] [box=163,2612,580,39]
+                        - generic [ref=f22e511] [box=163,2675,580,39]
+                        - generic [ref=f22e517] [box=163,2738,580,36]
+                      - generic [ref=f22e522] [box=138,2787,653,47]: Report incorrect specifications
+                  - generic [ref=f22e529] [box=138,2596,653,63]:
+                    - generic [ref=f22e530] [cursor=pointer] [box=138,2596,653,62]: Capacity & Dimensions (7)
+                    - generic [ref=f22e535] [box=138,2662,653,401]:
+                      - generic [ref=f22e536] [box=154,2662,621,353]:
+                        - generic [ref=f22e538] [box=163,2674,580,19]
+                        - generic [ref=f22e544] [box=163,2723,580,19]
+                        - generic [ref=f22e550] [box=163,2772,580,19]
+                        - generic [ref=f22e556] [box=163,2820,580,19]
+                        - generic [ref=f22e562] [box=163,2869,580,19]
+                        - generic [ref=f22e568] [box=163,2918,580,19]
+                        - generic [ref=f22e574] [box=163,2966,580,36]
+                      - generic [ref=f22e579] [box=138,3015,653,47]: Report incorrect specifications
+                  - generic [ref=f22e586] [box=138,2658,653,63]:
+                    - generic [ref=f22e587] [cursor=pointer] [box=138,2658,653,62]: Tyre & Wheels (5)
+                    - generic [ref=f22e592] [box=138,2724,653,291]:
+                      - generic [ref=f22e593] [box=154,2724,621,244]:
+                        - generic [ref=f22e595] [box=163,2737,580,19]
+                        - generic [ref=f22e601] [box=163,2786,580,19]
+                        - generic [ref=f22e607] [box=163,2834,580,19]
+                        - generic [ref=f22e613] [box=163,2883,580,19]
+                        - generic [ref=f22e619] [box=163,2932,580,19]
+                      - generic [ref=f22e624] [box=138,2968,653,47]: Report incorrect specifications
+                  - generic [ref=f22e631] [box=138,2721,653,63]:
+                    - generic [ref=f22e632] [cursor=pointer] [box=138,2721,653,62]: Warranty (1)
+                    - generic [ref=f22e637] [box=138,2787,653,97]:
+                      - generic [ref=f22e640] [box=163,2800,580,19]:
+                        - generic [ref=f22e641] [box=163,2800,160,18]: Vehicle Warranty
+                        - generic [ref=f22e642] [box=343,2800,400,19]: 3 Year / 100,000 Km
+                      - generic [ref=f22e645] [box=138,2836,653,47]: Report incorrect specifications
+                - generic [ref=f22e651] [box=138,2784,653,296]:
+                  - heading "Safety" [level=3] [ref=f22e655] [box=146,2784,97,64]
+                  - generic [ref=f22e657] [box=138,2848,653,85]:
+                    - generic [ref=f22e659] [cursor=pointer] [box=158,2868,585,44]:
+                      - generic [ref=f22e660] [box=158,2868,585,22]: ADAS & Active Safety (12)
+                      - generic [ref=f22e661] [box=158,2890,585,22]: Features that help prevent accidents
+                    - generic [ref=f22e664] [box=138,2932,653,717]:
+                      - generic [ref=f22e665] [box=154,2932,621,327]:
+                        - generic [ref=f22e666] [box=154,2932,621,30]: ADAS
+                        - generic [ref=f22e667] [box=154,2966,621,293]
+                      - generic [ref=f22e706] [box=154,3274,621,327]:
+                        - generic [ref=f22e707] [box=154,3274,621,30]: Other Active Safety
+                        - generic [ref=f22e708] [box=154,3308,621,293]
+                      - generic [ref=f22e745] [box=138,3601,653,47]: Report incorrect features
+                  - generic [ref=f22e752] [box=138,2932,653,85]:
+                    - generic [ref=f22e754] [cursor=pointer] [box=158,2952,585,44]:
+                      - generic [ref=f22e755] [box=158,2952,585,22]: Passive Safety (Airbags, NCAP Ratings, etc.) (13)
+                      - generic [ref=f22e756] [box=158,2974,585,22]: Features that protect after an accident
+                    - generic [ref=f22e759] [box=138,3016,653,996]:
+                      - generic [ref=f22e760] [box=154,3016,621,359]:
+                        - generic [ref=f22e761] [box=154,3016,621,30]: Ratings & Airbags
+                        - generic [ref=f22e762] [box=154,3050,621,325]
+                      - generic [ref=f22e805] [box=154,3391,621,181]:
+                        - generic [ref=f22e806] [box=154,3391,621,30]: Headrest & Seatbelt Safety
+                        - generic [ref=f22e807] [box=154,3425,621,147]
+                      - generic [ref=f22e826] [box=154,3588,621,132]:
+                        - generic [ref=f22e827] [box=154,3588,621,30]: Child Safety
+                        - generic [ref=f22e828] [box=154,3622,621,98]
+                      - generic [ref=f22e841] [box=154,3736,621,229]:
+                        - generic [ref=f22e842] [box=154,3736,621,30]: Other Passive Safety
+                        - generic [ref=f22e843] [box=154,3770,621,195]
+                      - generic [ref=f22e868] [box=138,3965,653,47]: Report incorrect features
+                  - generic [ref=f22e875] [box=138,3017,653,63]:
+                    - generic [ref=f22e876] [cursor=pointer] [box=138,3017,653,62]: Brakes (10)
+                    - generic [ref=f22e881] [box=138,3083,653,535]:
+                      - generic [ref=f22e882] [box=154,3083,621,487]:
+                        - generic [ref=f22e883] [box=155,3084,620,48]: Disc Brake (Front), Drum Brake (Rear)
+                        - generic [ref=f22e889] [box=155,3132,620,49]: Anti-Lock Braking System (ABS)
+                        - generic [ref=f22e895] [box=155,3180,620,49]: Electronic Brake-force Distribution (EBD)
+                        - generic [ref=f22e901] [box=155,3229,620,49]: Electronic Stability Program (ESP)
+                        - generic [ref=f22e907] [box=155,3278,620,49]: Traction Control System (TC/TCS)
+                        - generic [ref=f22e913] [box=155,3326,620,49]: Hill Hold Control
+                        - generic [ref=f22e919] [box=155,3375,620,49]: Brake Disc Wiping
+                        - generic [ref=f22e925] [box=155,3424,620,49]: Hill Descent Control
+                        - generic [ref=f22e931] [box=155,3472,620,49]: Cornering Brake Control (CBC)
+                        - generic [ref=f22e937] [box=155,3521,620,49]: Torque Vectoring Brake Assist
+                      - generic [ref=f22e943] [box=138,3570,653,47]: Report incorrect features
+                - generic [ref=f22e949] [box=138,3080,653,878]:
+                  - heading "Features" [level=3] [ref=f22e953] [box=146,3080,121,64]
+                  - generic [ref=f22e955] [box=138,3144,653,63]:
+                    - generic [ref=f22e956] [cursor=pointer] [box=138,3144,653,62]: AC & Climate Control (3)
+                    - generic [ref=f22e961] [box=138,3210,653,245]:
+                      - generic [ref=f22e962] [box=154,3210,621,198]:
+                        - generic [ref=f22e967] [box=183,3222,560,71]
+                        - generic [ref=f22e978] [box=155,3310,620,49]: Heater
+                        - generic [ref=f22e984] [box=155,3358,620,49]: Air Purifier
+                      - generic [ref=f22e990] [box=138,3408,653,47]: Report incorrect features
+                  - generic [ref=f22e997] [box=138,3206,653,63]:
+                    - generic [ref=f22e998] [cursor=pointer] [box=138,3206,653,62]: Doors, Mirrors & Wipers (18)
+                    - generic [ref=f22e1003] [box=138,3268,653,1110]:
+                      - generic [ref=f22e1004] [box=154,3268,621,278]:
+                        - generic [ref=f22e1005] [box=154,3268,621,30]: Doors
+                        - generic [ref=f22e1006] [box=154,3302,621,244]
+                      - generic [ref=f22e1037] [box=154,3562,621,181]:
+                        - generic [ref=f22e1038] [box=154,3562,621,30]: Inside Mirror
+                        - generic [ref=f22e1039] [box=154,3596,621,147]
+                      - generic [ref=f22e1058] [box=154,3759,621,327]:
+                        - generic [ref=f22e1059] [box=154,3759,621,30]: Outside Mirror
+                        - generic [ref=f22e1060] [box=154,3793,621,293]
+                      - generic [ref=f22e1097] [box=154,4102,621,229]:
+                        - generic [ref=f22e1098] [box=154,4102,621,30]: Wiper
+                        - generic [ref=f22e1099] [box=154,4136,621,195]
+                      - generic [ref=f22e1124] [box=138,4331,653,47]: Report incorrect features
+                  - generic [ref=f22e1131] [box=138,3269,653,63]:
+                    - generic [ref=f22e1132] [cursor=pointer] [box=138,3269,653,62]: Sunroof & Windows (4)
+                    - generic [ref=f22e1137] [box=138,3331,653,353]:
+                      - generic [ref=f22e1138] [box=154,3331,621,132]:
+                        - generic [ref=f22e1139] [box=154,3331,621,30]: Sunroof
+                        - generic [ref=f22e1140] [box=154,3365,621,98]
+                      - generic [ref=f22e1153] [box=154,3479,621,157]:
+                        - generic [ref=f22e1154] [box=154,3479,621,30]: Windows & Blinds
+                        - generic [ref=f22e1155] [box=154,3513,621,123]
+                      - generic [ref=f22e1174] [box=138,3636,653,47]: Report incorrect features
+                  - generic [ref=f22e1181] [box=138,3332,653,63]:
+                    - generic [ref=f22e1182] [cursor=pointer] [box=138,3332,653,62]: Driver Assistance (Park Assist, Cruise Control, etc.) (7)
+                    - generic [ref=f22e1187] [box=138,3394,653,473]:
+                      - generic [ref=f22e1188] [box=154,3394,621,181]:
+                        - generic [ref=f22e1189] [box=154,3394,621,30]: Driver's Aid
+                        - generic [ref=f22e1190] [box=154,3428,621,147]
+                      - generic [ref=f22e1209] [box=154,3590,621,229]:
+                        - generic [ref=f22e1210] [box=154,3590,621,30]: Parking
+                        - generic [ref=f22e1211] [box=154,3624,621,195]
+                      - generic [ref=f22e1236] [box=138,3820,653,47]: Report incorrect features
+                  - generic [ref=f22e1243] [box=138,3394,653,63]:
+                    - generic [ref=f22e1244] [cursor=pointer] [box=138,3394,653,62]: Storage (13)
+                    - generic [ref=f22e1249] [box=138,3456,653,765]:
+                      - generic [ref=f22e1250] [box=154,3456,621,181]:
+                        - generic [ref=f22e1251] [box=154,3456,621,30]: Boot
+                        - generic [ref=f22e1252] [box=154,3490,621,147]
+                      - generic [ref=f22e1271] [box=154,3653,621,521]:
+                        - generic [ref=f22e1272] [box=154,3653,621,30]: Cabin Storage
+                        - generic [ref=f22e1273] [box=154,3687,621,487]
+                      - generic [ref=f22e1334] [box=138,4174,653,47]: Report incorrect features
+                  - generic [ref=f22e1341] [box=138,3457,653,63]:
+                    - generic [ref=f22e1342] [cursor=pointer] [box=138,3457,653,62]: Seating & Ergonomics (15)
+                    - generic [ref=f22e1347] [box=138,3519,653,1017]:
+                      - generic [ref=f22e1348] [box=154,3519,621,287]:
+                        - generic [ref=f22e1349] [box=154,3519,621,30]: Seat Adjustment
+                        - generic [ref=f22e1350] [box=154,3553,621,253]
+                      - generic [ref=f22e1388] [box=154,3822,621,667]:
+                        - generic [ref=f22e1389] [box=154,3822,621,30]: Comfort & Ergonomics
+                        - generic [ref=f22e1390] [box=154,3856,621,633]
+                      - generic [ref=f22e1469] [box=138,4489,653,47]: Report incorrect features
+                  - generic [ref=f22e1476] [box=138,3520,653,63]:
+                    - generic [ref=f22e1477] [cursor=pointer] [box=138,3520,653,62]: Infotainment & Entertainment (15)
+                    - generic [ref=f22e1482] [box=138,3582,653,964]:
+                      - generic [ref=f22e1483] [box=154,3582,621,278]:
+                        - generic [ref=f22e1484] [box=154,3582,621,30]: Display
+                        - generic [ref=f22e1485] [box=154,3616,621,244]
+                      - generic [ref=f22e1516] [box=154,3876,621,181]:
+                        - generic [ref=f22e1517] [box=154,3876,621,30]: Connectivity
+                        - generic [ref=f22e1518] [box=154,3910,621,147]
+                      - generic [ref=f22e1537] [box=154,4072,621,278]:
+                        - generic [ref=f22e1538] [box=154,4072,621,30]: Audio & Sound Experience
+                        - generic [ref=f22e1539] [box=154,4106,621,244]
+                      - generic [ref=f22e1570] [box=154,4366,621,132]:
+                        - generic [ref=f22e1571] [box=154,4366,621,30]: Device Charging
+                        - generic [ref=f22e1572] [box=154,4400,621,98]
+                      - generic [ref=f22e1585] [box=138,4498,653,47]: Report incorrect features
+                  - generic [ref=f22e1592] [box=138,3582,653,63]:
+                    - generic [ref=f22e1593] [cursor=pointer] [box=138,3582,653,62]: Instrument Cluster (12)
+                    - generic [ref=f22e1598] [box=138,3644,653,871]:
+                      - generic [ref=f22e1599] [box=154,3644,621,375]:
+                        - generic [ref=f22e1600] [box=154,3644,621,30]: Display
+                        - generic [ref=f22e1601] [box=154,3678,621,341]
+                      - generic [ref=f22e1644] [box=154,4036,621,83]:
+                        - generic [ref=f22e1645] [box=154,4036,621,30]: Driving Info
+                        - generic [ref=f22e1646] [box=154,4070,621,49]: Low Battery Warning
+                      - generic [ref=f22e1653] [box=154,4135,621,333]:
+                        - generic [ref=f22e1654] [box=154,4135,621,30]: Trip & Fuel Data
+                        - generic [ref=f22e1655] [box=154,4169,621,299]
+                      - generic [ref=f22e1695] [box=138,4468,653,47]: Report incorrect features
+                  - generic [ref=f22e1702] [box=138,3645,653,63]:
+                    - generic [ref=f22e1703] [cursor=pointer] [box=138,3645,653,62]: Steering (3)
+                    - generic [ref=f22e1708] [box=138,3711,653,194]:
+                      - generic [ref=f22e1709] [box=154,3711,621,147]:
+                        - generic [ref=f22e1710] [box=155,3712,620,48]: Power-assisted (Electric) Steering with 2-Spokes Steering Wheel
+                        - generic [ref=f22e1716] [box=155,3760,620,49]: Steering-Mounted Controls
+                        - generic [ref=f22e1722] [box=155,3808,620,49]: Additional Steering Features
+                      - generic [ref=f22e1728] [box=138,3858,653,47]: Report incorrect features
+                  - generic [ref=f22e1735] [box=138,3708,653,63]:
+                    - generic [ref=f22e1736] [cursor=pointer] [box=138,3708,653,62]: Lighting & Visibilty (15)
+                    - generic [ref=f22e1741] [box=138,3770,653,964]:
+                      - generic [ref=f22e1742] [box=154,3770,621,424]:
+                        - generic [ref=f22e1743] [box=154,3770,621,30]: Headlamp
+                        - generic [ref=f22e1744] [box=154,3804,621,390]
+                      - generic [ref=f22e1793] [box=154,4210,621,181]:
+                        - generic [ref=f22e1794] [box=154,4210,621,30]: Indicators & Puddle Lamp
+                        - generic [ref=f22e1795] [box=154,4244,621,147]
+                      - generic [ref=f22e1814] [box=154,4406,621,181]:
+                        - generic [ref=f22e1815] [box=154,4406,621,30]: Taillight
+                        - generic [ref=f22e1816] [box=154,4440,621,147]
+                      - generic [ref=f22e1835] [box=154,4603,621,83]:
+                        - generic [ref=f22e1836] [box=154,4603,621,30]: Cabin Lights
+                        - generic [ref=f22e1837] [box=154,4637,621,49]: Ambient Interior Lighting
+                      - generic [ref=f22e1844] [box=138,4686,653,47]: Report incorrect features
+                  - generic [ref=f22e1851] [box=138,3770,653,63]:
+                    - generic [ref=f22e1852] [cursor=pointer] [box=138,3770,653,62]: Mobile App & Remote Controls (9)
+                    - generic [ref=f22e1857] [box=138,3832,653,571]:
+                      - generic [ref=f22e1858] [box=154,3832,621,181]:
+                        - generic [ref=f22e1859] [box=154,3832,621,30]: Mobile App
+                        - generic [ref=f22e1860] [box=154,3866,621,147]
+                      - generic [ref=f22e1879] [box=154,4029,621,327]:
+                        - generic [ref=f22e1880] [box=154,4029,621,30]: Remote Controls
+                        - generic [ref=f22e1881] [box=154,4063,621,293]
+                      - generic [ref=f22e1918] [box=138,4356,653,47]: Report incorrect features
+                  - generic [ref=f22e1925] [box=138,3833,653,63]:
+                    - generic [ref=f22e1926] [cursor=pointer] [box=138,3833,653,62]: Design & Styling (12)
+                    - generic [ref=f22e1931] [box=138,3895,653,717]:
+                      - generic [ref=f22e1932] [box=154,3895,621,473]:
+                        - generic [ref=f22e1933] [box=154,3895,621,30]: Exterior
+                        - generic [ref=f22e1934] [box=154,3929,621,439]
+                      - generic [ref=f22e1989] [box=154,4384,621,181]:
+                        - generic [ref=f22e1990] [box=154,4384,621,30]: Interior
+                        - generic [ref=f22e1991] [box=154,4418,621,147]
+                      - generic [ref=f22e2010] [box=138,4564,653,47]: Report incorrect features
+                  - generic [ref=f22e2017] [box=138,3896,653,62]:
+                    - generic [ref=f22e2018] [cursor=pointer] [box=138,3896,653,62]: Warning & Alerts (7)
+                    - generic [ref=f22e2023] [box=138,3962,653,389]:
+                      - generic [ref=f22e2024] [box=154,3962,621,341]:
+                        - generic [ref=f22e2025] [box=155,3962,620,48]: Overspeed Warning with 1 beep over 80kmph, Continuous beeps over 120kmph
+                        - generic [ref=f22e2031] [box=155,4010,620,49]: Door Ajar Warning
+                        - generic [ref=f22e2037] [box=155,4059,620,49]: Seat Belt Warning
+                        - generic [ref=f22e2043] [box=155,4108,620,49]: Boot Open Warning
+                        - generic [ref=f22e2049] [box=155,4156,620,49]: Headlight and Ignition on Reminder
+                        - generic [ref=f22e2055] [box=155,4205,620,49]: Perimetric Alarm System
+                        - generic [ref=f22e2061] [box=155,4254,620,49]: Dual Tone Horn
+                      - generic [ref=f22e2067] [box=138,4303,653,47]: Report incorrect features
+          - generic [ref=f22e2076] [box=138,3978,653,1111]:
+            - heading "Other Punch Variants" [level=2] [ref=f22e2078] [box=138,3990,653,27]
+            - generic [ref=f22e2079] [box=138,4036,653,996]:
+              - generic [ref=f22e2080] [box=138,4036,653,137]:
+                - generic [ref=f22e2081] [box=139,4037,652,32]: Filter by Fuel Type, Transmission & Features
+                - generic [ref=f22e2084] [box=139,4073,652,100]:
+                  - list [ref=f22e2089] [box=139,4073,652,51]:
+                    - listitem [ref=f22e2090] [box=139,4073,47,51]:
+                      - generic [ref=f22e2091] [cursor=pointer] [box=143,4073,39,51]: All
+                    - listitem [ref=f22e2095] [box=190,4073,71,51]:
+                      - generic [ref=f22e2096] [cursor=pointer] [box=194,4073,63,51]: Petrol
+                    - listitem [ref=f22e2099] [box=265,4073,116,51]:
+                      - generic [ref=f22e2100] [cursor=pointer] [box=269,4073,108,51]: Petrol Turbo
+                    - listitem [ref=f22e2103] [box=385,4073,63,51]:
+                      - generic [ref=f22e2104] [cursor=pointer] [box=389,4073,55,51]: CNG
+                  - generic [ref=f22e2109] [box=159,4133,632,32]:
+                    - generic [ref=f22e2111] [box=159,4133,149,32]:
+                      - button "Manual" [ref=f22e2115] [cursor=pointer] [box=162,4134,64,31]:
+                        - button "Manual" [ref=f22e2117] [box=166,4138,56,23]
+                      - button "Automatic" [ref=f22e2123] [cursor=pointer] [box=226,4134,79,31]:
+                        - button "Automatic" [ref=f22e2125] [box=230,4138,71,23]
+                    - button "Features Features options" [ref=f22e2130] [cursor=pointer] [box=316,4133,84,32]:
+                      - generic [ref=f22e2131] [box=321,4138,74,23]:
+                        - button "Features" [ref=f22e2132] [box=321,4138,58,23]
+                        - button "Features options" [ref=f22e2133] [box=379,4141,16,16]
+              - table "Tata Punch Other Variants" [ref=f22e2136] [box=139,4174,652,858]:
+                - caption [ref=f22e2137] [box=158,4173,1,1]: Tata Punch Other Variants
+                - rowgroup [ref=f22e2138] [box=159,4174,612,62]:
+                  - row "Variants On-Road Price, Mumbai" [ref=f22e2139] [box=159,4194,612,21]:
+                    - columnheader "Variants" [ref=f22e2140] [box=159,4195,306,19]
+                    - columnheader "On-Road Price, Mumbai" [ref=f22e2141] [box=465,4194,306,20]:
+                      - generic [ref=f22e2142] [box=465,4194,306,20]:
+                        - generic [ref=f22e2143] [box=583,4195,108,19]: On-Road Price,
+                        - button "Mumbai" [ref=f22e2144] [cursor=pointer] [box=696,4194,75,20]
+                - rowgroup [ref=f22e2149] [box=159,4235,612,797]:
+                  - row "Punch Pure Compare Rs. 7.89 - 8.85 Lakh Get Offers Features over Smart:Rear AC vents|Centre console with armrest|Steering-mounted controls|Four speakers|Rear defogger|Anti-glare IRVM|Electrically adjustable ORVMs|Rear grab handles (fixed)|Smart digital steering wheel View 2 Variants" [ref=f22e2150] [box=159,4235,612,168]:
+                    - cell "Punch Pure Compare" [ref=f22e2151] [box=159,4235,337,74]:
+                      - generic "Punch Pure Petrol 5 Speed Manual" [ref=f22e2152] [box=159,4255,337,22]:
+                        - link "Punch Pure" [ref=f22e2153] [cursor=pointer] [box=159,4255,92,22]:
+                          - /url: /tata-cars/punch/pure/
+                      - generic [ref=f22e2155] [cursor=pointer] [box=159,4289,97,20]:
+                        - checkbox "Compare" [ref=f22e2157] [box=159,4289,20,20]
+                        - generic [ref=f22e2159] [box=179,4289,77,20]: Compare
+                    - cell "Rs. 7.89 - 8.85 Lakh Get Offers" [ref=f22e2160] [box=496,4235,275,72]:
+                      - generic [ref=f22e2161] [box=496,4255,275,34]: Rs. 7.89 - 8.85 Lakh
+                      - generic [ref=f22e2163] [box=496,4289,275,18]: Get Offers
+                    - cell "Features over Smart:Rear AC vents|Centre console with armrest|Steering-mounted controls|Four speakers|Rear defogger|Anti-glare IRVM|Electrically adjustable ORVMs|Rear grab handles (fixed)|Smart digital steering wheel View 2 Variants" [ref=f22e2166] [box=159,4309,612,94]:
+                      - generic [ref=f22e2167] [box=159,4317,612,70]:
+                        - generic [ref=f22e2170] [box=159,4317,612,60]
+                        - button "View 2 Variants" [ref=f22e2172] [cursor=pointer] [box=159,4339,612,48]
+                  - row "Punch Pure Plus Compare Rs. 8.49 - 10.11 Lakh Get Offers Features over Pure:Eight-inch touchscreen infotainment system|Wireless Apple CarPlay and Android Auto|Reverse parking camera|Cruise control|Height-adjustable driver seat|65W type-C charging port for the front row|15W type-C charging port for the second row|Shark-fin antenna|15-inch steel wheels with wheel covers|Spare wheel View 4 Variants" [ref=f22e2178] [box=159,4403,612,169]:
+                    - cell "Punch Pure Plus Compare" [ref=f22e2179] [box=159,4404,337,74]:
+                      - generic "Punch Pure Plus Petrol 5 Speed Manual" [ref=f22e2180] [box=159,4424,337,22]:
+                        - link "Punch Pure Plus" [ref=f22e2181] [cursor=pointer] [box=159,4424,130,22]:
+                          - /url: /tata-cars/punch/pure-plus/
+                      - generic [ref=f22e2183] [cursor=pointer] [box=159,4458,97,20]:
+                        - checkbox "Compare" [ref=f22e2185] [box=159,4458,20,20]
+                        - generic [ref=f22e2187] [box=179,4458,77,20]: Compare
+                    - cell "Rs. 8.49 - 10.11 Lakh Get Offers" [ref=f22e2188] [box=496,4404,275,72]:
+                      - generic [ref=f22e2189] [box=496,4424,275,34]: Rs. 8.49 - 10.11 Lakh
+                      - generic [ref=f22e2191] [box=496,4458,275,18]: Get Offers
+                    - cell "Features over Pure:Eight-inch touchscreen infotainment system|Wireless Apple CarPlay and Android Auto|Reverse parking camera|Cruise control|Height-adjustable driver seat|65W type-C charging port for the front row|15W type-C charging port for the second row|Shark-fin antenna|15-inch steel wheels with wheel covers|Spare wheel View 4 Variants" [ref=f22e2194] [box=159,4478,612,94]:
+                      - generic [ref=f22e2195] [box=159,4486,612,70]:
+                        - generic [ref=f22e2198] [box=159,4486,612,80]
+                        - button "View 4 Variants" [ref=f22e2200] [cursor=pointer] [box=159,4508,612,48]
+                  - row "Punch Pure Plus (S) Compare Rs. 8.89 - 9.86 Lakh Get Offers Features over Pure Plus:Voice-assisted electric sunroof|Automatic headlamps|Rain-sensing wipers|Roof rails View 3 Variants" [ref=f22e2206] [box=159,4572,612,169]:
+                    - cell "Punch Pure Plus (S) Compare" [ref=f22e2207] [box=159,4572,337,74]:
+                      - generic "Punch Pure Plus (S) Petrol 5 Speed Manual" [ref=f22e2208] [box=159,4592,337,22]:
+                        - link "Punch Pure Plus (S)" [ref=f22e2209] [cursor=pointer] [box=159,4592,154,22]:
+                          - /url: /tata-cars/punch/pure-plus-s/
+                      - generic [ref=f22e2211] [cursor=pointer] [box=159,4626,97,20]:
+                        - checkbox "Compare" [ref=f22e2213] [box=159,4626,20,20]
+                        - generic [ref=f22e2215] [box=179,4626,77,20]: Compare
+                    - cell "Rs. 8.89 - 9.86 Lakh Get Offers" [ref=f22e2216] [box=496,4572,275,72]:
+                      - generic [ref=f22e2217] [box=496,4592,275,34]: Rs. 8.89 - 9.86 Lakh
+                      - generic [ref=f22e2219] [box=496,4626,275,18]: Get Offers
+                    - cell "Features over Pure Plus:Voice-assisted electric sunroof|Automatic headlamps|Rain-sensing wipers|Roof rails View 3 Variants" [ref=f22e2222] [box=159,4646,612,94]:
+                      - generic [ref=f22e2223] [box=159,4654,612,70]:
+                        - generic [ref=f22e2226] [box=159,4654,612,40]
+                        - button "View 3 Variants" [ref=f22e2228] [cursor=pointer] [box=159,4676,612,48]
+                  - row "Punch Adventure Compare Rs. 9.18 - 10.78 Lakh Get Offers Features over Pure Plus:Blind spot monitor|360-degree camera|Automatic climate control|Push-button start|Auto-folding ORVMs|Rear wiper and washer|Air purifier|15-inch styled steel wheels View 5 Variants" [ref=f22e2234] [box=159,4740,612,169]:
+                    - cell "Punch Adventure Compare" [ref=f22e2235] [box=159,4741,337,74]:
+                      - generic "Punch Adventure Petrol 5 Speed Manual" [ref=f22e2236] [box=159,4761,337,22]:
+                        - link "Punch Adventure" [ref=f22e2237] [cursor=pointer] [box=159,4761,140,22]:
+                          - /url: /tata-cars/punch/adventure/
+                      - generic [ref=f22e2239] [cursor=pointer] [box=159,4795,97,20]:
+                        - checkbox "Compare" [ref=f22e2241] [box=159,4795,20,20]
+                        - generic [ref=f22e2243] [box=179,4795,77,20]: Compare
+                    - cell "Rs. 9.18 - 10.78 Lakh Get Offers" [ref=f22e2244] [box=496,4741,275,72]:
+                      - generic [ref=f22e2245] [box=496,4761,275,34]: Rs. 9.18 - 10.78 Lakh
+                      - generic [ref=f22e2247] [box=496,4795,275,18]: Get Offers
+                    - cell "Features over Pure Plus:Blind spot monitor|360-degree camera|Automatic climate control|Push-button start|Auto-folding ORVMs|Rear wiper and washer|Air purifier|15-inch styled steel wheels View 5 Variants" [ref=f22e2250] [box=159,4815,612,94]:
+                      - generic [ref=f22e2251] [box=159,4823,612,70]:
+                        - generic [ref=f22e2254] [box=159,4823,612,60]
+                        - button "View 5 Variants" [ref=f22e2256] [cursor=pointer] [box=159,4845,612,48]
+                  - row "Punch Adventure (S) Compare Rs. 9.61 - 11.18 Lakh Get Offers View 3 Variants" [ref=f22e2262] [box=159,4909,612,123]:
+                    - cell "Punch Adventure (S) Compare" [ref=f22e2263] [box=159,4910,337,74]:
+                      - generic "Punch Adventure (S) Petrol 5 Speed Manual" [ref=f22e2264] [box=159,4930,337,22]:
+                        - link "Punch Adventure (S)" [ref=f22e2265] [cursor=pointer] [box=159,4930,164,22]:
+                          - /url: /tata-cars/punch/adventure-s/
+                      - generic [ref=f22e2267] [cursor=pointer] [box=159,4964,97,20]:
+                        - checkbox "Compare" [ref=f22e2269] [box=159,4964,20,20]
+                        - generic [ref=f22e2271] [box=179,4964,77,20]: Compare
+                    - cell "Rs. 9.61 - 11.18 Lakh Get Offers" [ref=f22e2272] [box=496,4910,275,72]:
+                      - generic [ref=f22e2273] [box=496,4930,275,34]: Rs. 9.61 - 11.18 Lakh
+                      - generic [ref=f22e2275] [box=496,4964,275,18]: Get Offers
+                    - cell "View 3 Variants" [ref=f22e2278] [box=159,4984,612,48]:
+                      - button "View 3 Variants" [ref=f22e2280] [cursor=pointer] [box=159,4984,612,48]
+            - generic [ref=f22e2286] [box=138,5032,653,44]: View More Variants
+          - generic [ref=f22e2291] [box=138,5088,653,447]:
+            - heading "Punch Alternatives" [level=2] [ref=f22e2293] [box=138,5108,653,27]
+            - generic [ref=f22e2296] [box=138,5151,653,364]:
+              - generic [ref=f22e2299] [box=132,5151,333,360]:
+                - generic [ref=f22e2303] [box=138,5151,321,360]:
+                  - generic "Hyundai Exter" [ref=f22e2304] [box=139,5152,319,180]:
+                    - img "Hyundai Exter" [ref=f22e2306] [box=139,5152,319,180]
+                  - generic [ref=f22e2307] [box=139,5331,319,179]:
+                    - link "Hyundai Exter" [ref=f22e2308] [cursor=pointer] [box=151,5347,113,22]:
+                      - /url: /hyundai-cars/exter/
+                    - generic [ref=f22e2311] [box=151,5377,149,19]:
+                      - text: Rs. 5.81 Lakh
+                      - generic [ref=f22e2312] [box=251,5381,49,15]: onwards
+                    - generic [ref=f22e2313] [box=151,5405,160,18]: Avg. Ex-Showroom price
+                    - generic [ref=f22e2314] [cursor=pointer] [box=151,5435,128,17]: Show price in my city
+                    - separator [ref=f22e2315] [box=151,5463,295,1]
+                    - link "Compare with Punch" [ref=f22e2316] [cursor=pointer] [box=151,5476,161,18]:
+                      - /url: /compare-cars/hyundai-exter-vs-tata-punch/?source=8
+                - generic [ref=f22e2322] [box=471,5151,321,360]:
+                  - generic "Nissan Magnite" [ref=f22e2323] [box=472,5152,319,180]:
+                    - img "Nissan Magnite" [ref=f22e2325] [box=472,5152,319,180]
+                  - generic [ref=f22e2326] [box=472,5331,319,179]:
+                    - link "Nissan Magnite" [ref=f22e2327] [cursor=pointer] [box=484,5347,122,22]:
+                      - /url: /nissan-cars/magnite/
+                    - generic [ref=f22e2330] [box=484,5377,149,19]:
+                      - text: Rs. 5.69 Lakh
+                      - generic [ref=f22e2331] [box=583,5381,49,15]: onwards
+                    - generic [ref=f22e2332] [box=484,5405,160,18]: Avg. Ex-Showroom price
+                    - generic [ref=f22e2333] [cursor=pointer] [box=484,5435,128,17]: Show price in my city
+                    - separator [ref=f22e2334] [box=484,5463,295,1]
+                    - link "Compare with Punch" [ref=f22e2335] [cursor=pointer] [box=484,5476,161,18]:
+                      - /url: /compare-cars/nissan-magnite-vs-tata-punch/?source=8
+                - generic [ref=f22e2341] [box=804,5151,321,360]:
+                  - generic "Renault Kiger" [ref=f22e2342] [box=804,5152,319,180]:
+                    - img "Renault Kiger" [ref=f22e2344] [box=804,5152,319,180]
+                  - generic [ref=f22e2345] [box=804,5331,319,179]:
+                    - link "Renault Kiger" [ref=f22e2346] [cursor=pointer] [box=816,5347,108,22]:
+                      - /url: /renault-cars/kiger/
+                    - generic [ref=f22e2349] [box=816,5377,149,19]:
+                      - text: Rs. 5.81 Lakh
+                      - generic [ref=f22e2350] [box=916,5381,49,15]: onwards
+                    - generic [ref=f22e2351] [box=816,5405,160,18]: Avg. Ex-Showroom price
+                    - generic [ref=f22e2352] [cursor=pointer] [box=816,5435,128,17]: Show price in my city
+                    - separator [ref=f22e2353] [box=816,5463,295,1]
+                    - link "Compare with Punch" [ref=f22e2354] [cursor=pointer] [box=816,5476,161,18]:
+                      - /url: /compare-cars/renault-kiger-vs-tata-punch/?source=8
+                - generic [ref=f22e2360] [box=1136,5151,321,360]:
+                  - generic "Maruti Suzuki Fronx" [ref=f22e2361] [box=1137,5152,319,180]:
+                    - img "Maruti Suzuki Fronx" [ref=f22e2363] [box=1137,5152,319,180]
+                  - generic [ref=f22e2364] [box=1137,5331,319,179]:
+                    - link "Maruti Fronx" [ref=f22e2365] [cursor=pointer] [box=1149,5347,104,22]:
+                      - /url: /maruti-suzuki-cars/fronx/
+                    - generic [ref=f22e2368] [box=1149,5377,149,19]:
+                      - text: Rs. 6.95 Lakh
+                      - generic [ref=f22e2369] [box=1249,5381,49,15]: onwards
+                    - generic [ref=f22e2370] [box=1149,5405,160,18]: Avg. Ex-Showroom price
+                    - generic [ref=f22e2371] [cursor=pointer] [box=1149,5435,128,17]: Show price in my city
+                    - separator [ref=f22e2372] [box=1149,5463,295,1]
+                    - link "Compare with Punch" [ref=f22e2373] [cursor=pointer] [box=1149,5476,161,18]:
+                      - /url: /compare-cars/tata-punch-vs-maruti-suzuki-fronx/?source=8
+                - generic [ref=f22e2379] [box=1469,5151,321,360]:
+                  - generic "Maruti Suzuki Brezza" [ref=f22e2380] [box=1470,5152,319,180]:
+                    - img "Maruti Suzuki Brezza" [ref=f22e2382] [box=1470,5152,319,180]
+                  - generic [ref=f22e2383] [box=1470,5331,319,179]:
+                    - link "Maruti Brezza" [ref=f22e2384] [cursor=pointer] [box=1482,5347,112,22]:
+                      - /url: /maruti-suzuki-cars/brezza/
+                    - generic [ref=f22e2387] [box=1482,5377,149,19]:
+                      - text: Rs. 7.55 Lakh
+                      - generic [ref=f22e2388] [box=1581,5381,49,15]: onwards
+                    - generic [ref=f22e2389] [box=1482,5405,160,18]: Avg. Ex-Showroom price
+                    - generic [ref=f22e2390] [cursor=pointer] [box=1482,5435,128,17]: Show price in my city
+                    - separator [ref=f22e2391] [box=1482,5463,295,1]
+                    - link "Compare with Punch" [ref=f22e2392] [cursor=pointer] [box=1482,5476,161,18]:
+                      - /url: /compare-cars/maruti-suzuki-brezza-vs-tata-punch/?source=8
+                - generic [ref=f22e2398] [box=1802,5151,321,360]:
+                  - generic "Skoda Kylaq" [ref=f22e2399] [box=1802,5152,319,180]:
+                    - img "Skoda Kylaq" [ref=f22e2401] [box=1802,5152,319,180]
+                  - generic [ref=f22e2402] [box=1802,5331,319,179]:
+                    - link "Skoda Kylaq" [ref=f22e2403] [cursor=pointer] [box=1814,5347,96,22]:
+                      - /url: /skoda-cars/kylaq/
+                    - generic [ref=f22e2406] [box=1814,5377,149,19]:
+                      - text: Rs. 7.59 Lakh
+                      - generic [ref=f22e2407] [box=1914,5381,49,15]: onwards
+                    - generic [ref=f22e2408] [box=1814,5405,160,18]: Avg. Ex-Showroom price
+                    - generic [ref=f22e2409] [cursor=pointer] [box=1814,5435,128,17]: Show price in my city
+                    - separator [ref=f22e2410] [box=1814,5463,295,1]
+                    - link "Compare with Punch" [ref=f22e2411] [cursor=pointer] [box=1814,5476,161,18]:
+                      - /url: /compare-cars/tata-punch-vs-skoda-kylaq/?source=8
+                - generic [ref=f22e2417] [box=2134,5151,321,360]:
+                  - generic "Mahindra XUV 3XO" [ref=f22e2418] [box=2135,5152,319,180]:
+                    - img "Mahindra XUV 3XO" [ref=f22e2420] [box=2135,5152,319,180]
+                  - generic [ref=f22e2421] [box=2135,5331,319,179]:
+                    - link "Mahindra XUV 3XO" [ref=f22e2422] [cursor=pointer] [box=2147,5347,156,22]:
+                      - /url: /mahindra-cars/xuv-3xo/
+                    - generic [ref=f22e2425] [box=2147,5377,149,19]:
+                      - text: Rs. 7.79 Lakh
+                      - generic [ref=f22e2426] [box=2247,5381,49,15]: onwards
+                    - generic [ref=f22e2427] [box=2147,5405,160,18]: Avg. Ex-Showroom price
+                    - generic [ref=f22e2428] [cursor=pointer] [box=2147,5435,128,17]: Show price in my city
+                    - separator [ref=f22e2429] [box=2147,5463,295,1]
+                    - link "Compare with Punch" [ref=f22e2430] [cursor=pointer] [box=2147,5476,161,18]:
+                      - /url: /compare-cars/tata-punch-vs-mahindra-xuv-3xo/?source=8
+                - generic [ref=f22e2436] [box=2467,5151,321,360]:
+                  - generic "Toyota Urban Cruiser Taisor" [ref=f22e2437] [box=2468,5152,319,180]:
+                    - img "Toyota Urban Cruiser Taisor" [ref=f22e2439] [box=2468,5152,319,180]
+                  - generic [ref=f22e2440] [box=2468,5331,319,179]:
+                    - link "Toyota Urban Cruiser Taisor" [ref=f22e2441] [cursor=pointer] [box=2480,5347,219,22]:
+                      - /url: /toyota-cars/taisor/
+                    - generic [ref=f22e2444] [box=2480,5377,149,19]:
+                      - text: Rs. 7.43 Lakh
+                      - generic [ref=f22e2445] [box=2579,5381,49,15]: onwards
+                    - generic [ref=f22e2446] [box=2480,5405,160,18]: Avg. Ex-Showroom price
+                    - generic [ref=f22e2447] [cursor=pointer] [box=2480,5435,128,17]: Show price in my city
+                    - separator [ref=f22e2448] [box=2480,5463,295,1]
+                    - link "Compare with Punch" [ref=f22e2449] [cursor=pointer] [box=2480,5476,161,18]:
+                      - /url: /compare-cars/tata-punch-vs-toyota-taisor/?source=8
+                - generic [ref=f22e2455] [box=2800,5151,321,360]:
+                  - generic "Kia Sonet" [ref=f22e2456] [box=2800,5152,319,180]:
+                    - img "Kia Sonet" [ref=f22e2458] [box=2800,5152,319,180]
+                  - generic [ref=f22e2459] [box=2800,5331,319,179]:
+                    - link "Kia Sonet" [ref=f22e2460] [cursor=pointer] [box=2812,5347,75,22]:
+                      - /url: /kia-cars/sonet/
+                    - generic [ref=f22e2463] [box=2812,5377,149,19]:
+                      - text: Rs. 7.45 Lakh
+                      - generic [ref=f22e2464] [box=2912,5381,49,15]: onwards
+                    - generic [ref=f22e2465] [box=2812,5405,160,18]: Avg. Ex-Showroom price
+                    - generic [ref=f22e2466] [cursor=pointer] [box=2812,5435,128,17]: Show price in my city
+                    - separator [ref=f22e2467] [box=2812,5463,295,1]
+                    - link "Compare with Punch" [ref=f22e2468] [cursor=pointer] [box=2812,5476,161,18]:
+                      - /url: /compare-cars/kia-sonet-vs-tata-punch/?source=8
+                - generic [ref=f22e2474] [box=3132,5151,321,360]:
+                  - img "View similar cars" [ref=f22e2478] [box=3249,5198,86,86]
+                  - generic [ref=f22e2479] [box=3133,5330,319,181]:
+                    - generic [ref=f22e2480] [box=3150,5354,285,48]: Couldn’t find what you were looking for?
+                    - generic [ref=f22e2481] [box=3150,5422,271,25]: More similar cars available from multiple brands
+                    - separator [ref=f22e2482] [box=3150,5467,285,1]
+                    - button "View All Similar Cars" [ref=f22e2484] [cursor=pointer] [box=3150,5480,136,18]
+              - generic [ref=f22e2485] [cursor=pointer] [box=772,5317,32,32]
+          - generic [ref=f22e2489] [box=138,5547,653,105]:
+            - img "Download Brochure" [ref=f22e2492] [box=159,5576,48,48]
+            - generic [ref=f22e2493] [box=223,5568,350,64]:
+              - heading "Punch Smart Brochure" [level=2] [ref=f22e2494] [box=223,5573,350,27]
+              - link "Check Other Brochures" [ref=f22e2497] [cursor=pointer] [box=223,5611,153,15]:
+                - /url: /tata-cars/punch/brochure/#checkOtherBrochure
+            - link "Download Brochure" [ref=f22e2499] [cursor=pointer] [box=589,5580,182,40]:
+              - /url: https://stc.aeplcdn.com/f/brochure/16/2789/ayr0ldn.pdf
+          - generic [ref=f22e2502] [box=138,5664,653,638]:
+            - generic [ref=f22e2503] [box=138,5676,653,99]:
+              - heading "Punch Smart Colours" [level=2] [ref=f22e2504] [box=138,5684,653,27]
+              - paragraph [ref=f22e2505] [box=138,5719,653,48]: Punch Smart is offered in 4 colours, including Pristine White, Bengal Rouge, Daytona Grey and Coorg Clouds.
+            - generic [ref=f22e2507] [box=138,5783,653,499]:
+              - generic [ref=f22e2508] [box=138,5783,653,367]:
+                - link "Pristine White Shot for another variant" [ref=f22e2515] [cursor=pointer] [box=139,5784,652,367]:
+                  - /url: /tata-cars/punch/colours/pristine-white-30349/
+                  - img "Pristine White" [ref=f22e2517] [box=139,5784,652,367]
+                  - generic [ref=f22e2518] [box=159,5761,142,23]: Shot for another variant
+                - generic [ref=f22e2519] [cursor=pointer] [box=772,5951,32,32]
+              - generic [ref=f22e2522] [box=305,6151,320,131]:
+                - generic [ref=f22e2526] [box=377,6175,44,41]:
+                  - generic [ref=f22e2529] [cursor=pointer] [box=383,6179,32,33]
+                  - generic [ref=f22e2535] [cursor=pointer] [box=427,6179,32,33]
+                  - generic [ref=f22e2540] [cursor=pointer] [box=471,6179,32,33]
+                  - generic [ref=f22e2545] [cursor=pointer] [box=515,6179,32,33]
+                - generic [ref=f22e2548] [box=305,6232,320,22]: Pristine White
+          - generic [ref=f22e2551] [box=138,6303,653,257]:
+            - heading "Explore Used Punch in India" [level=2] [ref=f22e2553] [box=138,6323,653,27]
+            - generic [ref=f22e2556] [box=138,6365,653,174]:
+              - generic [ref=f22e2557] [box=159,6386,612,98]:
+                - img "Used Punch in India" [ref=f22e2560] [box=159,6386,174,98]
+                - generic [ref=f22e2561] [box=353,6386,192,97]:
+                  - link "699 Used Punch in India" [ref=f22e2562] [cursor=pointer] [box=353,6386,192,22]:
+                    - /url: /used/tata-punch/
+                  - generic [ref=f22e2563] [box=353,6416,192,19]:
+                    - paragraph [ref=f22e2564] [box=353,6416,71,19]: Rs. 3 Lakh
+                    - generic [ref=f22e2565] [box=432,6420,52,15]: Onwards
+                  - button "Explore Used Punch" [ref=f22e2566] [cursor=pointer] [box=353,6452,155,32]
+              - separator [ref=f22e2567] [box=159,6500,612,1]
+              - link "Explore All Used Cars" [ref=f22e2569] [cursor=pointer] [box=159,6509,620,18]:
+                - /url: /used/
+          - link "Car loan offers Need a Car Loan? Apply to get Instant Pre-qualified Offers" [ref=f22e2574] [cursor=pointer] [box=159,6600,612,48]:
+            - /url: /car-loan/?origin=1&pageId=940&propertyId=57&newPageId=93
+            - img "Car loan offers" [ref=f22e2577] [box=159,6600,48,48]
+            - generic [ref=f22e2578] [box=223,6600,233,48]:
+              - generic [ref=f22e2579] [box=223,6600,233,22]: Need a Car Loan?
+              - generic [ref=f22e2580] [box=223,6630,233,15]: Apply to get Instant Pre-qualified Offers
+          - generic [ref=f22e2581] [box=138,6681,653,955]:
+            - region "Write & Win" [ref=f22e2583] [box=138,6681,653,125]:
+              - generic [ref=f22e2585] [box=138,6693,653,101]:
+                - img "Write Review" [ref=f22e2588] [box=167,6718,84,63]
+                - generic [ref=f22e2589] [box=271,6724,500,40]:
+                  - generic [ref=f22e2590] [box=273,6726,297,36]: Write a detailed review and you can win Amazon voucher worth Rs. 2,000
+                  - button "Write & Win" [ref=f22e2591] [cursor=pointer] [box=586,6724,185,40]
+            - generic [ref=f22e2593] [box=138,6806,653,830]:
+              - heading "Tata Punch Smart Reviews" [level=2] [ref=f22e2595] [box=138,6826,653,27]
+              - generic [ref=f22e2596] [box=138,6861,653,763]:
+                - list [ref=f22e2597] [box=138,6869,653,712]:
+                  - listitem [ref=f22e2598] [box=139,6870,652,48]:
+                    - generic [ref=f22e2599] [box=139,6870,652,48]:
+                      - generic [ref=f22e2601] [box=155,6886,52,19]:
+                        - generic [ref=f22e2602] [box=155,6888,15,14]
+                        - paragraph [ref=f22e2603] [box=170,6886,37,19]: 4.6/5
+                      - generic [ref=f22e2604] [box=207,6888,100,15]: (106 Ratings)
+                      - generic [ref=f22e2605] [box=320,6888,65,15]: 15 Reviews
+                  - listitem [ref=f22e2606] [box=139,6918,652,211]:
+                    - generic [ref=f22e2607] [box=159,6918,612,211]:
+                      - generic [ref=f22e2608] [box=159,6934,612,154]:
+                        - generic [ref=f22e2609] [box=159,6934,612,19]: Great
+                        - generic [ref=f22e2611] [box=159,6961,612,67]
+                        - generic [ref=f22e2630] [box=159,7028,612,48]: Good mileage and great performance and a comfortable seat with great feature and best pickup good leg space, budget-friendly and like the safety features of the car
+                      - generic [ref=f22e2635] [box=159,7079,89,18]:
+                        - generic [ref=f22e2636] [cursor=pointer] [box=159,7079,29,18]
+                        - generic [ref=f22e2641] [cursor=pointer] [box=220,7079,29,18]
+                  - listitem [ref=f22e2646] [box=139,7128,652,211]:
+                    - generic [ref=f22e2647] [box=159,7128,612,211]:
+                      - generic [ref=f22e2648] [box=159,7144,612,154]:
+                        - generic [ref=f22e2649] [box=159,7144,612,19]: Stylish, Comfortable and Fun to Drive
+                        - generic [ref=f22e2651] [box=159,7172,612,67]
+                        - generic [ref=f22e2669] [box=159,7238,612,48]
+                      - generic [ref=f22e2716] [box=159,7289,89,18]:
+                        - generic [ref=f22e2717] [cursor=pointer] [box=159,7289,29,18]
+                        - generic [ref=f22e2722] [cursor=pointer] [box=220,7289,29,18]
+                  - listitem [ref=f22e2727] [box=139,7339,652,241]:
+                    - generic [ref=f22e2728] [box=159,7339,612,241]:
+                      - generic [ref=f22e2729] [box=159,7355,612,185]:
+                        - generic [ref=f22e2730] [box=159,7355,612,19]: Good car overall
+                        - generic [ref=f22e2732] [box=159,7382,612,98]
+                        - generic [ref=f22e2754] [box=159,7480,612,48]: The car is of a good brand. I like the design and particularity of the car. Good fit finish and overall a very useful car and helps a lot to good Overall drive including mileage, performance is great, even features are also enough in the money they are demanding. But the main drawback is comfort, drive posture and seat comfort is not that great. Also the front profile of car is not catchy or up to date its more like out fashioned.
+                      - generic [ref=f22e2759] [box=159,7531,89,18]:
+                        - generic [ref=f22e2760] [cursor=pointer] [box=159,7531,29,18]
+                        - generic [ref=f22e2765] [cursor=pointer] [box=220,7531,29,18]
+                - link "Read All User Reviews" [ref=f22e2771] [cursor=pointer] [box=138,7597,156,19]:
+                  - /url: /tata-cars/punch/reviews/?versionId=23115
+          - generic [ref=f22e2776] [box=138,7636,653,716]:
+            - heading "Punch Smart FAQs" [level=2] [ref=f22e2778] [box=138,7656,653,27]
+            - generic [ref=f22e2780] [box=138,7699,653,633]:
+              - generic [ref=f22e2781] [box=151,7712,628,78]:
+                - generic [ref=f22e2782] [box=151,7712,628,27]: "Q: What is the Punch base model price?"
+                - generic [ref=f22e2783] [box=151,7751,628,23]: Punch Smart price starts from Rs. 6.86 Lakh.
+              - separator [ref=f22e2784] [box=151,7789,628,1]
+              - generic [ref=f22e2785] [box=151,7790,628,116]:
+                - generic [ref=f22e2786] [box=151,7806,628,27]: "Q: How is the Punch base model performance?"
+                - generic [ref=f22e2787] [box=151,7846,628,45]: Punch Smart offers a 1199 cc Petrol engine mated to a 5 Gears speed Manual gearbox which generates 87 bhp of power & 115 Nm of torque and a 1199 cc CNG engine mated to a 5 Gears speed Manual gearbox which generates 72 bhp of power & 103 Nm of torque.
+              - separator [ref=f22e2791] [box=151,7907,628,1]
+              - generic [ref=f22e2792] [box=151,7908,628,144]:
+                - generic [ref=f22e2793] [box=151,7924,628,54]: "Q: What is the standard tyre size and ground clearance for the Punch base model?"
+                - generic [ref=f22e2794] [box=151,7990,628,45]: The standard tyre size for the Punch base model is 185 / 70 R15 and the ground clearance is 193 mm.
+              - separator [ref=f22e2795] [box=151,8051,628,1]
+              - generic [ref=f22e2796] [box=151,8052,628,94]:
+                - generic [ref=f22e2797] [box=151,8068,628,27]: "Q: What is the fuel tank capacity of Punch base model?"
+                - generic [ref=f22e2798] [box=151,8107,628,23]: The fuel tank capacity of Punch base model is 37 litres.
+              - separator [ref=f22e2799] [box=151,8146,628,1]
+              - generic [ref=f22e2800] [box=151,8147,628,94]:
+                - generic [ref=f22e2801] [box=151,8163,628,27]: "Q: How much bootspace does Punch offer?"
+                - generic [ref=f22e2802] [box=151,8202,628,23]: Tata Punch boot space is 366 litres.
+              - separator [ref=f22e2803] [box=151,8241,628,1]
+              - generic [ref=f22e2804] [box=151,8242,628,78]:
+                - generic [ref=f22e2805] [box=151,8258,628,27]: "Q: What is the Punch safety rating for the base model?"
+                - generic [ref=f22e2806] [box=151,8297,628,23]: Tata Punch safety rating for the base model is 5 Star (Bharat NCAP).
+        - generic [ref=f22e2807] [box=800,693,335,7660]:
+          - iframe [ref=f22e3071] [box=817,721,300,250]:
+            - /baseURI: https://www.carwale.com/tata-cars/punch/smart/
+            - link [ref=f32e3] [cursor=pointer] [box=0,0,300,250]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click%253Fxai%253DAKAOjsthyHcpPCXyH-F5DVVxkFKdCYijOcKjKfgUOFY_d4SRkvIbsnnqVfYcC6HDmMjpyKByBTj_ok4JCbDSqw4KwTYM1VPc-wf3AJO4a6hxcsrqnXgKcT3hFxdNl9CZlHok_bjOjYWnbXnw5SngrqFcnLLzA6Kzo98yLpA01n4PUNIPRIRk4hWYBrjmumH4_dMnAG6ixIr7uaz-N-Do0tjn4oAIkQMyqF3N3Vzu8YgU1h0tN2PrbudYFek1j7x5EaU_ftoqG2cfzODK1XgXrE5v1I6SYhF4jSPSKwtKiJz2V3Vg552TAdNRRwTGbd565HruRbk43kdQD0BHCknxCE0dJFv6qwlT4IPEIS7gdfHCkgrcQUmZzfnA3hMm-7QRcrcRkyYINL21QTmcFMLx66U7n0MmNye2iFbMRMgOs8PYYFDI%2526sai%253DAMfl-YRa9WWaR58nLVAubZbj80WwTVL6Qc0xmKm4qAMYT1SQqu366o4gRX_bPPhvNu568DLpNU53HF5ShIhbXCvr88PQPRvdein3VUHJR20p4OOeAXdDZPd_l29E_5vu3_59rUPtNFBYox8OP2OWcSQI0X_umrt4BJP5uC04jL5kggIH9xxBuyRwQddblb5rsnMS-smNuRhnrj9jd9AMQXVc6Ivp9XVJM1OiFxBcunsGV3wF0quTBVIgpoqUxlz-YnXCnwGmMCQ1Ox7OVoLvKJ6R9_9cSWcJ28xL9AQ7C0-vUVDlLXFRh3CMbneLekQk7XGDapA9-CUuSTC3ojFg8Z4Zi4PCyz-R3JJ36zVVxItmUzKqLhpJ2X3XGFkdC_BNJmbIDTES4Cub8q9i-Cw%2526sig%253DCg0ArKJSzE77qov52-iaEAE%2526fbs_aeid%253D%25255Bgw_fbsaeid%25255D%2526urlfix%253D1%2526adurl%253Dhttps://www.nexaexperience.com/fronx?utm_source=carwale_display&utm_medium=cpm_ros_banners&utm_campaign=fronx_tactical_nov26_ho
+          - region "Exclusive Offers" [ref=f22e2813] [box=808,979,319,396]:
+            - generic [ref=f22e2815] [box=808,979,319,396]:
+              - img "Best deal" [ref=f22e2818] [box=844,1007,37,37]
+              - generic [ref=f22e2819] [box=820,1032,295,323]:
+                - generic [ref=f22e2821] [box=832,1066,271,84]:
+                  - text: Carwale Dealer
+                  - link "022-41357346" [ref=f22e2822] [cursor=pointer] [box=832,1097,271,36]:
+                    - /url: "tel: 022-41357346"
+                    - paragraph [ref=f22e2825] [box=860,1097,104,36]: 022-41357346
+                - generic [ref=f22e2826] [box=832,1150,271,139]:
+                  - paragraph [ref=f22e2827] [box=832,1166,271,50]: "Get in touch with Authorized Tata Dealership on call for best buying options like:"
+                  - generic [ref=f22e2828] [box=832,1240,271,49]:
+                    - generic [ref=f22e2829] [box=832,1240,271,17]:
+                      - generic [ref=f22e2830] [box=832,1240,135,17]: Doorstep Demo
+                      - generic [ref=f22e2831] [box=967,1240,135,17]: Offers & Discounts
+                    - generic [ref=f22e2832] [box=832,1272,271,17]:
+                      - generic [ref=f22e2833] [box=832,1272,135,17]: Lowest EMI
+                      - generic [ref=f22e2834] [box=967,1272,135,17]: Exchange Benefits
+                - generic [ref=f22e2835] [box=832,1313,271,42]: Get The Best Deal
+          - generic [ref=f22e2839] [box=808,1375,319,389]:
+            - heading "Punch Smart Price in India" [level=2] [ref=f22e2841] [box=808,1395,319,27]
+            - generic [ref=f22e2843] [box=808,1438,319,306]:
+              - table "Punch Smart Price in India" [ref=f22e2847] [box=808,1438,317,519]:
+                - caption [ref=f22e2848] [box=807,1489,1,1]: Punch Smart Price in India
+                - rowgroup [ref=f22e2849] [box=808,1438,317,52]:
+                  - row "City On-Road Prices" [ref=f22e2850] [box=808,1438,317,52]:
+                    - columnheader "City" [ref=f22e2851] [box=808,1438,134,52]
+                    - columnheader "On-Road Prices" [ref=f22e2852] [box=942,1438,183,52]
+                - rowgroup [ref=f22e2853] [box=808,1490,317,467]:
+                  - row "Mumbai Rs. 6.86 - 7.91 Lakh" [ref=f22e2854] [box=808,1490,317,52]:
+                    - cell "Mumbai" [ref=f22e2855] [box=808,1490,134,52]:
+                      - link "Mumbai" [ref=f22e2856] [cursor=pointer] [box=820,1506,58,19]:
+                        - /url: /tata-cars/punch/price-in-mumbai/
+                    - cell "Rs. 6.86 - 7.91 Lakh" [ref=f22e2857] [box=942,1490,183,52]
+                  - row "Bangalore Rs. 7.03 - 8.33 Lakh" [ref=f22e2858] [box=808,1542,317,52]:
+                    - cell "Bangalore" [ref=f22e2859] [box=808,1542,134,52]:
+                      - link "Bangalore" [ref=f22e2860] [cursor=pointer] [box=820,1558,71,19]:
+                        - /url: /tata-cars/punch/price-in-bangalore/
+                    - cell "Rs. 7.03 - 8.33 Lakh" [ref=f22e2861] [box=942,1542,183,52]
+                  - row "Delhi Rs. 6.48 - 7.87 Lakh" [ref=f22e2862] [box=808,1594,317,52]:
+                    - cell "Delhi" [ref=f22e2863] [box=808,1594,134,52]:
+                      - link "Delhi" [ref=f22e2864] [cursor=pointer] [box=820,1610,38,19]:
+                        - /url: /tata-cars/punch/price-in-delhi/
+                    - cell "Rs. 6.48 - 7.87 Lakh" [ref=f22e2865] [box=942,1594,183,52]
+                  - row "Pune Rs. 6.86 - 7.91 Lakh" [ref=f22e2866] [box=808,1646,317,52]:
+                    - cell "Pune" [ref=f22e2867] [box=808,1646,134,52]:
+                      - link "Pune" [ref=f22e2868] [cursor=pointer] [box=820,1662,36,19]:
+                        - /url: /tata-cars/punch/price-in-pune/
+                    - cell "Rs. 6.86 - 7.91 Lakh" [ref=f22e2869] [box=942,1646,183,52]
+                  - row "Navi Mumbai Rs. 6.85 - 7.91 Lakh" [ref=f22e2870] [box=808,1698,317,52]:
+                    - cell "Navi Mumbai" [ref=f22e2871] [box=808,1698,134,52]:
+                      - link "Navi Mumbai" [ref=f22e2872] [cursor=pointer] [box=820,1714,93,19]:
+                        - /url: /tata-cars/punch/price-in-navi-mumbai/
+                    - cell "Rs. 6.85 - 7.91 Lakh" [ref=f22e2873] [box=942,1698,183,52]
+                  - row "Hyderabad Rs. 7.02 - 8.32 Lakh" [ref=f22e2874] [box=808,1750,317,52]:
+                    - cell "Hyderabad" [ref=f22e2875] [box=808,1750,134,52]:
+                      - link "Hyderabad" [ref=f22e2876] [cursor=pointer] [box=820,1766,78,19]:
+                        - /url: /tata-cars/punch/price-in-hyderabad/
+                    - cell "Rs. 7.02 - 8.32 Lakh" [ref=f22e2877] [box=942,1750,183,52]
+                  - row "Ahmedabad Rs. 6.69 - 7.92 Lakh" [ref=f22e2878] [box=808,1802,317,52]:
+                    - cell "Ahmedabad" [ref=f22e2879] [box=808,1802,134,52]:
+                      - link "Ahmedabad" [ref=f22e2880] [cursor=pointer] [box=820,1818,84,19]:
+                        - /url: /tata-cars/punch/price-in-ahmedabad/
+                    - cell "Rs. 6.69 - 7.92 Lakh" [ref=f22e2881] [box=942,1802,183,52]
+                  - row "Chennai Rs. 6.98 - 8.28 Lakh" [ref=f22e2882] [box=808,1854,317,52]:
+                    - cell "Chennai" [ref=f22e2883] [box=808,1854,134,52]:
+                      - link "Chennai" [ref=f22e2884] [cursor=pointer] [box=820,1870,58,19]:
+                        - /url: /tata-cars/punch/price-in-chennai/
+                    - cell "Rs. 6.98 - 8.28 Lakh" [ref=f22e2885] [box=942,1854,183,52]
+                  - row "Kolkata Rs. 6.79 - 8.04 Lakh" [ref=f22e2886] [box=808,1906,317,52]:
+                    - cell "Kolkata" [ref=f22e2887] [box=808,1906,134,52]:
+                      - link "Kolkata" [ref=f22e2888] [cursor=pointer] [box=820,1922,54,19]:
+                        - /url: /tata-cars/punch/price-in-kolkata/
+                    - cell "Rs. 6.79 - 8.04 Lakh" [ref=f22e2889] [box=942,1906,183,52]
+              - button "View More Cities" [ref=f22e2890] [cursor=pointer] [box=808,1692,317,51]
+          - generic [ref=f22e2892] [box=808,1764,319,6589]: AD
+      - list [ref=f22e2895] [box=136,8352,992,34]:
+        - listitem [ref=f22e2896] [box=136,8352,44,34]:
+          - link "Home" [ref=f22e2897] [cursor=pointer] [box=136,8352,40,34]:
+            - /url: /
+        - listitem [ref=f22e2899] [box=180,8352,69,34]:
+          - link "Tata Cars" [ref=f22e2900] [cursor=pointer] [box=180,8352,65,34]:
+            - /url: /tata-cars/
+        - listitem [ref=f22e2902] [box=249,8352,53,34]:
+          - link "Punch" [ref=f22e2903] [cursor=pointer] [box=249,8352,49,34]:
+            - /url: /tata-cars/punch/
+        - listitem [ref=f22e2905] [box=302,8354,52,31]:
+          - generic [ref=f22e2906] [box=302,8354,48,31]: Smart
+    - generic [ref=f22e3058] [cursor=pointer] [box=1127,336,138,72]:
+      - generic [ref=f22e3059] [box=1127,336,138,15]: Buying a New Car?
+      - generic [ref=f22e3060] [box=1127,353,138,15]: Ask the Experts
+      - generic [ref=f22e3061] [box=1127,372,138,19]: "02241357346"
+      - generic [ref=f22e3062] [box=1127,393,138,15]: (Toll free)
+  - contentinfo [ref=f22e2908] [box=0,8386,1265,380]:
+    - generic [ref=f22e2909] [box=128,8386,1008,205]:
+      - generic [ref=f22e2910] [box=136,8386,992,91]:
+        - generic [ref=f22e2912] [box=136,8428,190,15]:
+          - text: Language:English
+          - link "हिंदी" [ref=f22e2913] [cursor=pointer] [box=248,8428,39,15]:
+            - /url: /hi/tata-cars/punch/smart/
+        - generic [ref=f22e2914] [box=342,8418,721,35]:
+          - link "About Us" [ref=f22e2916] [cursor=pointer] [box=403,8418,73,35]:
+            - /url: /about-us/
+          - link "Careers" [ref=f22e2918] [cursor=pointer] [box=580,8418,65,35]:
+            - /url: /career/
+          - link "Terms & Conditions" [ref=f22e2920] [cursor=pointer] [box=749,8418,131,35]:
+            - /url: /used/sell/terms/
+          - link "Advertise" [ref=f22e2922] [cursor=pointer] [box=984,8418,75,35]:
+            - /url: /contactus/
+      - generic [ref=f22e2924] [box=136,8478,992,113]:
+        - generic [ref=f22e2925] [box=136,8502,496,65]:
+          - generic [ref=f22e2926] [box=136,8502,496,15]: Connect with us
+          - generic [ref=f22e2927] [box=136,8517,496,40]:
+            - link "Facebook" [ref=f22e2928] [cursor=pointer] [box=136,8533,24,24]:
+              - /url: https://www.facebook.com/CarWale/
+            - link "Twitter" [ref=f22e2930] [cursor=pointer] [box=208,8533,24,24]:
+              - /url: https://twitter.com/carwale/
+            - link "YouTube" [ref=f22e2932] [cursor=pointer] [box=280,8533,24,24]:
+              - /url: https://www.youtube.com/user/CARWALE/featured
+            - link "LinkedIn" [ref=f22e2934] [cursor=pointer] [box=352,8533,24,24]:
+              - /url: https://in.linkedin.com/company/automotive-exchange-private-limited-carwale-com-
+            - link "Instagram" [ref=f22e2936] [cursor=pointer] [box=424,8533,24,24]:
+              - /url: https://www.instagram.com/carwaleindia/?hl=en
+        - generic [ref=f22e2938] [box=632,8502,496,65]:
+          - generic [ref=f22e2939] [box=632,8502,496,15]: Download Mobile App
+          - list [ref=f22e2940] [box=632,8533,496,34]:
+            - listitem [ref=f22e2941] [box=632,8533,100,34]:
+              - link [ref=f22e2942] [cursor=pointer] [box=632,8533,100,34]:
+                - /url: https://apps.apple.com/in/app/carwale-buy-new-used-cars/id910137745
+                - text: CarWale Android App
+                - img "Download CarWale iOS App" [ref=f22e2944] [box=632,8533,100,34]
+            - listitem [ref=f22e2945] [box=760,8533,112,34]:
+              - link [ref=f22e2946] [cursor=pointer] [box=760,8533,112,34]:
+                - /url: https://play.google.com/store/apps/details?id=com.carwale&referrer=utm_source%3DCarWaleMsite%26utm_medium%3DFooter%26utm_campaign=CarWale%2520MobilesiteFooter
+                - text: CarWale Android App
+                - img "Download CarWale Android App" [ref=f22e2948] [box=760,8533,112,34]
+    - list [ref=f22e2953] [box=318,8625,802,56]:
+      - listitem [ref=f22e2954] [box=318,8625,100,56]:
+        - generic [ref=f22e2955] [box=318,8625,100,56]: CarWale
+      - listitem [ref=f22e2956] [box=459,8625,100,56]:
+        - link "BikeWale" [ref=f22e2957] [cursor=pointer] [box=459,8625,100,56]:
+          - /url: https://www.bikewale.com/
+      - listitem [ref=f22e2958] [box=599,8625,100,56]:
+        - link "CarTrade" [ref=f22e2959] [cursor=pointer] [box=599,8625,100,56]:
+          - /url: https://www.cartrade.com/
+      - listitem [ref=f22e2960] [box=740,8625,100,56]:
+        - link "Mobility Outlook" [ref=f22e2961] [cursor=pointer] [box=740,8625,100,56]:
+          - /url: https://www.mobilityoutlook.com/
+      - listitem [ref=f22e2962] [box=880,8625,100,56]:
+        - link "OLX" [ref=f22e2963] [cursor=pointer] [box=880,8625,100,56]:
+          - /url: https://www.olx.in/
+      - listitem [ref=f22e2964] [box=1021,8625,100,56]:
+        - generic [ref=f22e2965] [box=1021,8625,100,56]: abSure
+    - generic [ref=f22e2967] [box=136,8719,992,47]:
+      - generic [ref=f22e2968] [box=136,8735,95,15]: ©CarTrade Tech.
+      - generic [ref=f22e2969] [box=930,8735,198,15]:
+        - link "Visitor Agreement" [ref=f22e2970] [cursor=pointer] [box=930,8735,105,15]:
+          - /url: /visitor-agreement/
+        - text: "&"
+        - link "Privacy Policy" [ref=f22e2971] [cursor=pointer] [box=1049,8735,79,15]:
+          - /url: /privacy-policy/
