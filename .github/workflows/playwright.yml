@@ -1,82 +1,63 @@
-name: 🎭 Playwright Tests
+name: Playwright Tests
 
-on:
-  push:
-    branches: [master]
-  pull_request:
-    branches: [master]
+'on':
   workflow_dispatch:
-    inputs:
-      test_suite:
-        description: "Select test suite"
-        type: choice
-        options:
-          - test:master
-          - test:sanity
-          - test:regression
-          - test:e2e
-          - test:api
-          - test:web
-          - test:datadriven
-        default: "test:e2e"
-      browser:
-        description: "Select browser"
-        type: choice
-        options:
-          - chromium
-          - firefox
-          - webkit
-        default: "chromium"
-      mode:
-        description: "Run mode"
-        type: choice
-        options:
-          - headless
-          - headed
-        default: "headless"
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  schedule:
+    - cron: '0 16 * * *'
+
+permissions:
+  contents: read
 
 jobs:
   test:
     timeout-minutes: 60
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
 
     steps:
-      - name:  Checkout Repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name:  Set up Node.js
+      - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: lts/*
+          cache: npm
 
-      - name:  Install Dependencies
+      - name: Install dependencies
         run: npm ci
 
-      - name:  Install Playwright Browsers
-        run: npx playwright install --with-deps
+      - name: Install Playwright browser
+        run: npx playwright install --with-deps ${{ matrix.browser }}
 
-      - name:  Create .env File
-        shell: pwsh
-        run: |
-          $envTemplate = if (Test-Path .env.example) {
-            '.env.example'
-          } elseif (Test-Path tests/.env.example) {
-            'tests/.env.example'
-          } else {
-            throw 'No .env.example template found in the repository root or tests directory.'
-          }
-          Copy-Item -Path $envTemplate -Destination .env -Force
-
-      - name:  Run Playwright Tests
-        run: |
-          $suite = "${{ github.event.inputs.test_suite || 'test:e2e' }}"
-          $browser = "${{ github.event.inputs.browser || 'chromium' }}"
-          $mode = "${{ github.event.inputs.mode || 'headless' }}"
-          $tag = $suite -replace 'test:', ''
-          $browserFlag = "--project=$browser"
-          $modeFlag = if ($mode -eq 'headed') { '--headed' } else { '' }
-          npx playwright test --grep "@$tag" $browserFlag $modeFlag --output=test-results
+      - name: Run Playwright tests
+        run: npx playwright test --project=${{ matrix.browser }}
         env:
-          CI: "1"
+          CARWALA_KIACARENSFORM_PHONENUM: ${{ secrets.CARWALA_KIACARENSFORM_PHONENUM }}
 
-      
+      - name: Upload HTML report
+        uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: playwright-report-${{ matrix.browser }}
+          path: playwright-report/
+          retention-days: 30
+          if-no-files-found: ignore
+
+      - name: Upload test results
+        uses: actions/upload-artifact@v4
+        if: ${{ failure() }}
+        with:
+          name: test-results-${{ matrix.browser }}
+          path: test-results/
+          retention-days: 14
+          if-no-files-found: ignore
+
